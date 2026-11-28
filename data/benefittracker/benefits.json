@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-11-28.3",
-  "updatedAt": "2026-11-28",
+  "dataVersion": "2026-11-29.1",
+  "updatedAt": "2026-11-29",
   "categories": [
     "外食",
     "小売",
@@ -13828,6 +13828,194 @@
         "auditedAt": "2026-11-28",
         "auditScope": "株数区分・継続保有・年回数・権利月（公式IRページと突き合わせ）"
       }
+    },
+    {
+      "company": "ヤマハ発動機",
+      "companyKana": "やまははつどうき",
+      "title": "株主優待ポイント",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "7272",
+      "usableStores": "ヤマハ発動機の株主優待申込（当社やグループ会社の所在地の名産品、関連商品などから選ぶ）",
+      "description": "【基本情報】\nヤマハ発動機の株主優待。保有株数と保有期間でもらえるポイントが決まり、ポイントの範囲内で優待品を選んで申し込む。\n\n【もらえる条件】\n12月末基準の年1回。100株以上を1年以上継続保有（2026年12月期から1年未満は対象外）。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "ポイント",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "12月31日基準の年1回。1年以上の継続保有が必要（12月末の名簿に同一の株主番号で2回以上連続・2026年12月期から）。3年以上は4回以上連続。3月に「株主優待のご案内」を郵送。ポイントの範囲内で優待品を選んで申し込む。2026年12月期の分の申込期限は未掲載（2025年12月期の分は2026年6月30日17時まで・ポイントは繰り越し不可・優待品によって期限が早いものあり）。6月末基準の中間優待（カレンダー）は2026年に廃止",
+      "shipMonths": "3",
+      "auditedAt": "2026-11-29",
+      "auditScope": "基準日・株数区分・ポイント数・継続保有の定義・年回数・案内の郵送月・中間優待の廃止・上場市場（公式IRページと2025-12-04の開示PDFで確認）。申込期限は2025年12月期の案内PDFで確認",
+      "auditSource": "official",
+      "sourceUrl": "https://global.yamaha-motor.com/jp/ir/individual/yutai/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 12,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 36,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 12,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 36,
+          "amount": 6000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "1年未満は対象外（2026年12月期から）"
+    },
+    {
+      "company": "ミルボン",
+      "companyKana": "みるぼん",
+      "title": "自社製品（コース別に選択）",
+      "balance": 1,
+      "category": "自社商品",
+      "ticker": "4919",
+      "usableStores": "ミルボンの株主優待申込（自社製品のセットから選ぶ。寄付も選べる）",
+      "description": "【基本情報】\n美容室向けヘア化粧品のミルボンの株主優待。保有株数と保有期間で決まるコースの中から、自社製品を選んで申し込む。\n\n【もらえる条件】\n12月末基準の年1回、100株以上。500株以上と3年以上の保有でコースが変わる。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "回",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "12月31日基準の年1回、100株以上。株数（500株が区切り）と保有期間（3年が区切り）でコースが決まる。2026年度分は2027年3月末に案内を発送予定・申込期限は2027年5月末日。寄付も選べる（100株コース3,000円・100株長期保有コース6,000円・500株コース12,000円・500株長期保有コース15,000円）。3年の区切りは2025年度の案内の表による。3年の数え方は公式に記載なし",
+      "shipMonths": "3",
+      "auditedAt": "2026-11-29",
+      "auditScope": "基準日・対象株数・コースと株数区分・寄付額・案内の発送時期・申込期限（公式IRページと2026-11-13の開示PDFで確認）。保有3年の区切りは2025-11-14の開示PDF、基準日は有価証券報告書、上場市場は公式の株式情報ページで確認",
+      "auditSource": "official",
+      "sourceUrl": "https://www.milbon.com/ja/ir/stock_bond/shareholder_incentives.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "100株保有コース"
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "100株長期保有コース"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "500株保有コース"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "500株長期保有コース"
+        }
+      ],
+      "tiersNote": "届くのはコースの中から選ぶ自社製品。3年の区切りは2025年度の案内の表による"
+    },
+    {
+      "company": "シンシア",
+      "companyKana": "しんしあ",
+      "title": "公式通販サイト割引券",
+      "balance": 4,
+      "category": "自社商品",
+      "ticker": "7782",
+      "usableStores": "FAIRY REPUBLIC（当社ブランド商品の公式販売サイト）",
+      "description": "【基本情報】\nコンタクトレンズのシンシアの株主優待。自社ブランド商品の公式販売サイトで使える割引券（クーポンコード）が届く。200株以上には別にデジタルギフトがある。\n\n【もらえる条件】\n12月末基準の年1回。100株以上を1年以上継続保有（2026年12月期だけは1年未満でも対象）。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "12月31日基準の年1回。割引券は税込10,000円以上の購入で3,000円引き（500株以上は4,000円引き）が4枚・1回の注文に1枚。1年以上の継続保有が条件（12月末・6月末の名簿に同一の株主番号で3回以上連続）。2026年12月期だけは1年未満の100株以上にも3,000円引きが4枚。200株以上は別にデジタルギフト（1年以上1,000円相当・3年以上〔7回以上連続〕3,000円相当）。2026年12月31日基準は今回限りの上場10周年記念で、割引券3枚（500株以上は4,000円引き）とデジタルギフト（100〜199株1,000円相当・200株以上2,000円相当）が追加。記念の割引券は家族や友人に譲渡できる。3月の定時株主総会後に発送予定。割引券の有効期限と記念分の発送時期は公式に記載なし",
+      "shipMonths": "3",
+      "auditedAt": "2026-11-29",
+      "auditScope": "基準日・株数区分・割引額と枚数・継続保有の定義・適用開始・2026年12月期の特例・デジタルギフト・発送時期・上場市場（公式IRページと2026-06-15の開示PDFで確認）。記念優待は2026-11-13の開示PDF（会社のIRの置き場）で確認",
+      "auditSource": "official",
+      "sourceUrl": "https://www.sincere-vision.com/ir/benefit/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 4,
+          "timesPerYear": 1,
+          "validUntil": "2027-04",
+          "note": "2026年12月期だけの特例（1年未満も3,000円引き×4枚）"
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 4,
+          "timesPerYear": 1,
+          "note": "10,000円以上の購入で3,000円引き"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 4,
+          "timesPerYear": 1,
+          "note": "10,000円以上の購入で4,000円引き"
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 3,
+          "timesPerYear": 1,
+          "additive": true,
+          "validUntil": "2027-04",
+          "note": "上場10周年記念（2026年12月31日基準のみ・今回限り）3,000円引き"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 3,
+          "timesPerYear": 1,
+          "additive": true,
+          "validUntil": "2027-04",
+          "note": "上場10周年記念（2026年12月31日基準のみ・今回限り）4,000円引き"
+        }
+      ],
+      "tiersNote": "通常の割引券は1年以上の継続保有が条件。10周年記念の分は2026年12月31日基準の1回だけ。デジタルギフトは段に入れていない"
     }
   ],
   "siteOnly": [
