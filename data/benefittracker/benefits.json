@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-11-29.1",
-  "updatedAt": "2026-11-29",
+  "dataVersion": "2026-11-30.1",
+  "updatedAt": "2026-11-30",
   "categories": [
     "外食",
     "小売",
@@ -14016,6 +14016,174 @@
         }
       ],
       "tiersNote": "通常の割引券は1年以上の継続保有が条件。10周年記念の分は2026年12月31日基準の1回だけ。デジタルギフトは段に入れていない"
+    },
+    {
+      "company": "MRT",
+      "companyKana": "えむあーるてぃー",
+      "title": "MRTプレミアム優待倶楽部ポイント",
+      "balance": 3000,
+      "category": "カタログ",
+      "ticker": "6034",
+      "usableStores": "MRTプレミアム優待倶楽部（株主限定の特設サイトでグルメ、電化製品、体験ギフト、Amazonギフトカードなどから交換）",
+      "description": "【基本情報】\nMRTの株主優待。保有株数に応じたポイントが付き、株主限定の特設サイトで優待品と交換する。\n\n【もらえる条件】\n12月末基準の年1回（2026年12月から）、400株以上。600株以上と1,000株以上でポイントが増える。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "ポイント",
+      "quantityUnit": "回",
+      "exchange": "東証グロース",
+      "usageNotes": "12月末日基準の年1回（2026年12月から）。400株以上が対象。ポイントは1ポイント約1円相当で、他社のプレミアム優待倶楽部と合算できるWILLsCoinにも交換できる。繰り越しは12月末の名簿に同一の株主番号で2回以上連続して400株以上の場合だけ（最大2回分）。案内は2027年2月上旬の予定。申込期限は公式に記載なし",
+      "shipMonths": "2",
+      "tiers": [
+        {
+          "minShares": 400,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        }
+      ],
+      "auditedAt": "2026-11-30",
+      "auditScope": "基準日・株数区分・ポイント数・繰越条件・案内の時期・上場市場（会社のIRニュースからリンクされた2026-11-19の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://ssl4.eir-parts.net/doc/6034/tdnet/2920241/00.pdf"
+    },
+    {
+      "company": "エラン",
+      "companyKana": "えらん",
+      "title": "デジタルギフト",
+      "balance": 5000,
+      "category": "カタログ",
+      "ticker": "6099",
+      "usableStores": "デジタルギフト（Amazonギフトカード、PayPayマネーライト、楽天ポイントギフト、dポイント、QUOカードPayなどから選ぶ）",
+      "description": "【基本情報】\nエランの株主優待。デジタルギフト5,000円分が届き、WEBで交換先を選んで受け取る。\n\n【もらえる条件】\n12月末基準の年1回。300株以上を1年以上継続保有（2026年12月末の初回は継続保有の条件なし）。",
+      "rating": 3,
+      "unitPrice": 5000,
+      "balanceUnit": "円",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "12月31日基準の年1回。300株以上を1年以上継続保有（6月末・12月末の名簿に同一の株主番号で100株以上が3回以上連続）。初回の2026年12月31日基準だけは継続保有の条件なし。何株でも1人1口。3月下旬に受取方法の案内を郵送（初回は2027年3月下旬の予定）し、WEBで交換先を選んで受け取る。受取期限あり（日付は公式に記載なし）。PayPayマネーライト・Pontaポイント・nanacoギフトへの交換は手数料5%",
+      "shipMonths": "3",
+      "tiers": [
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1,
+          "validUntil": "2027-04",
+          "note": "初回（2026年12月31日基準）は継続保有の条件なし"
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 12,
+          "amount": 5000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2027年12月31日基準からは1年以上の継続保有が条件",
+      "auditedAt": "2026-11-30",
+      "auditScope": "基準日・株数・金額・継続保有の定義・初回の特例・贈呈時期・交換先と手数料（公式IRページと2026-11-19の開示PDFで確認）。上場市場は開示PDF",
+      "auditSource": "official",
+      "sourceUrl": "https://www.kkelan.com/ir/yutai/"
+    },
+    {
+      "company": "アステナホールディングス",
+      "companyKana": "あすてなほーるでぃんぐす",
+      "title": "株主優待（自社商品などから選択）",
+      "balance": 3000,
+      "category": "自社商品",
+      "ticker": "8095",
+      "usableStores": "アステナホールディングスの優待カタログ（グループ会社の化粧品などの自社商品、その他の商品、寄付から1つ選ぶ）",
+      "description": "【基本情報】\nアステナホールディングスの株主優待。優待カタログから自社商品などを1つ選んで申し込む。\n\n【もらえる条件】\n11月末基準の年1回。500株以上を1年以上継続保有。株数と3年以上の保有で内容が変わる。",
+      "rating": 3,
+      "unitPrice": 3000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "11月末日基準の年1回。500株以上を1年以上継続保有（11月末・5月末の名簿に同一の株主番号で3回以上連続）。3年以上は7回以上連続。金額は自社商品を選んだ場合で、その他の商品・寄付は少ない額（500〜999株・1年以上3年未満は1,000円相当）。2027年11月末基準からは、株数の区分を5月末と11月末の保有株数（少ない方）で判定（2026年11月末から確認を開始）。2月下旬から案内を発送。2025年11月期の分は2026年4月30日までの申込みが5月下旬頃、5月29日までの申込みが6月下旬頃にお届け",
+      "shipMonths": "5,6",
+      "tiers": [
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 12,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 36,
+          "amount": 15000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "金額は自社商品を選んだ場合",
+      "auditedAt": "2026-11-30",
+      "auditScope": "基準日・株数区分・金額・継続保有の定義・判定方法の変更・案内の発送時期・上場市場（公式IRページ、優待カタログ2025年版、2026-10-28の開示PDFで確認）。申込期限とお届け時期は2025年版カタログ",
+      "auditSource": "official",
+      "sourceUrl": "https://www.astena-hd.com/ir/ir_treatment.html"
+    },
+    {
+      "company": "三菱鉛筆",
+      "companyKana": "みつびしえんぴつ",
+      "title": "自社グループ製品セット",
+      "balance": 5000,
+      "category": "自社商品",
+      "ticker": "7976",
+      "usableStores": "優待品の当社グループ製品（初回はジェットストリームとユニボール ゼントのボールペン4本セット）",
+      "description": "【基本情報】\n三菱鉛筆の株主優待。5,000円相当の自社グループ製品が届く。初回はボールペン4本セット。\n\n【もらえる条件】\n12月末基準の年1回、200株以上を1年以上継続保有（初回は条件の特例あり）。",
+      "rating": 3,
+      "unitPrice": 5000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "12月末日基準の年1回（初回は2026年12月末の予定）。200株以上を同一の株主番号で1年以上継続保有（前年12月末・3月末・6月末・9月末・12月末の5回連続）。初回だけは、2025年12月末に100株以上を持ち、2026年12月末に200株以上で、その間の5回が同じ株主番号なら対象。初回の発送は2027年4月〜5月頃",
+      "shipMonths": "4,5",
+      "tiers": [
+        {
+          "minShares": 200,
+          "minHoldMonths": 12,
+          "amount": 5000,
+          "timesPerYear": 1
+        }
+      ],
+      "auditedAt": "2026-11-30",
+      "auditScope": "基準日・株数・金額・継続保有の定義・初回の特例・初回の内容と発送時期・上場市場（会社のIRニュースからリンクされた2026-07-30と2026-10-29の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://ssl4.eir-parts.net/doc/7976/tdnet/2900315/00.pdf"
     }
   ],
   "siteOnly": [
