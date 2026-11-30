@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-11-30.1",
-  "updatedAt": "2026-11-30",
+  "dataVersion": "2026-12-01.1",
+  "updatedAt": "2026-12-01",
   "categories": [
     "外食",
     "小売",
@@ -1359,17 +1359,17 @@
       "category": "外食",
       "ticker": "7630",
       "usableStores": "CoCo壱番屋全店",
-      "description": "【基本情報】\nカレー専門店の王者。辛さやトッピング、量も自由自在。\n\n【見て楽しくなる情報】\n自分好みのカレーを優待で。トッピングを一つ増やしても優待券があるから大丈夫。\n\n【お得情報】\n500円単位。日本全国どこでも見つかる安定感。\n\n【裏技】\nテイクアウトでも利用可能。カレーハウスCoCo壱番屋の他に、パスタ・デ・ココ等でも使えます。\n\n【もらえる条件】\n100株=1回1,000円分（500円券2枚）×年2回・計2,000円分。",
+      "description": "【基本情報】\nカレー専門店の王者。辛さやトッピング、量も自由自在。\n\n【見て楽しくなる情報】\n自分好みのカレーを優待で。トッピングを一つ増やしても優待券があるから大丈夫。\n\n【お得情報】\n500円単位。日本全国どこでも見つかる安定感。\n\n【裏技】\nテイクアウトでも利用可能。カレーハウスCoCo壱番屋の他に、パスタ・デ・ココ等でも使えます。\n\n【もらえる条件】\n100株=1回1,000円分（500円券2枚）。2月末・8月末基準の年2回だったが、2027年2月末基準から廃止すると発表された（2026年8月31日基準の分が最後。公開買付けの成立が条件）。",
       "rating": 4,
       "unitPrice": 500,
       "balanceUnit": "円分",
       "quantityUnit": "枚",
       "exchange": "東証",
-      "usageNotes": "500円券・お釣り不可",
-      "auditedAt": "2026-10-02",
-      "auditScope": "券種・金額・株数区分・基準日・発送月・使える範囲（持ち帰り・宅配）・商品配送の選択（公式IRページで確認）",
+      "usageNotes": "500円券・お釣り不可。【優待廃止の発表（2026-11-30）】2027年2月末基準から廃止し、2026年8月31日基準の券が最後。券は2026年2月28日基準の分が2027年5月31日まで、2026年8月31日基準の分が2027年11月30日まで使える。この廃止は公開買付け（2027年1月下旬の開始を目指すと発表）を前提にした決議で、買付者の発表は公開買付けの成立が条件としている",
+      "auditedAt": "2026-12-01",
+      "auditScope": "優待の廃止・最後の基準日・券の利用期限（会社のIRニュースに掲載の2026-11-30の廃止のお知らせPDF）、廃止の条件（同日掲載の公開買付者の開示PDF）、券種・金額・株数区分・基準日・発送月・使える範囲・商品配送の選択（公式IRの優待ページ。廃止はまだ載っていない）（公式IRページで確認）",
       "auditSource": "official",
-      "sourceUrl": "https://www.ichibanya.co.jp/comp/ir/stockholder/preferential/",
+      "sourceUrl": "https://ssl4.eir-parts.net/doc/7630/tdnet/2924106/00.pdf",
       "tiers": [
         {
           "minShares": 100,
@@ -1400,8 +1400,9 @@
           "note": "500円券24枚"
         }
       ],
-      "tiersNote": "継続保有条件なし。2月末・8月末基準の年2回（2月末基準は5月中旬、8月末基準は11月中旬に発送）で、金額は1回ぶん。店内飲食のほか持ち帰り弁当・宅配弁当・店内商品にも使える。券に代えてレトルトカレーやギフトセットの配送も選べる",
-      "shipMonths": "5,11"
+      "tiersNote": "【2027年2月末基準から廃止の発表・公開買付けの成立が条件。2026年8月31日基準の分が最後】継続保有条件なし。2月末・8月末基準の年2回（2月末基準は5月中旬、8月末基準は11月中旬に発送）で、金額は1回ぶん。店内飲食のほか持ち帰り弁当・宅配弁当・店内商品にも使える。券に代えてレトルトカレーやギフトセットの配送も選べる",
+      "shipMonths": "5,11",
+      "validUntil": "2027-03"
     },
     {
       "company": "幸楽苑",
@@ -14184,6 +14185,111 @@
       "auditScope": "基準日・株数・金額・継続保有の定義・初回の特例・初回の内容と発送時期・上場市場（会社のIRニュースからリンクされた2026-07-30と2026-10-29の開示PDFで確認）",
       "auditSource": "official",
       "sourceUrl": "https://ssl4.eir-parts.net/doc/7976/tdnet/2900315/00.pdf"
+    },
+    {
+      "company": "ZETA",
+      "companyKana": "ぜーた",
+      "title": "デジタルギフト",
+      "balance": 500,
+      "category": "カタログ",
+      "ticker": "6031",
+      "usableStores": "Amazonギフトカード、QUOカードPayなど（デジタルギフトの交換先の例。開示は予定と記載）",
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証スタンダード",
+      "usageNotes": "6月末・12月末基準の年2回で、金額は1回ぶん。500株以上。半年以上は、直前の基準日と今回の両方で同じ株主番号のまま、今回の区分の下限株数（500・1,000・2,000株）以上を持っている場合。2026年12月末基準に限り、500〜999株は保有期間にかかわらず1,000円分。基準日から3か月以内（9月・3月頃が目安）に案内を郵送し、手続きして受け取る",
+      "shipMonths": "3,9",
+      "tiers": [
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 6,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 6,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 6,
+          "amount": 4000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2026年12月末基準に限り、500〜999株は保有期間にかかわらず1,000円分",
+      "auditedAt": "2026-12-01",
+      "auditScope": "基準日・株数区分・金額・継続保有の定義・経過措置・交換先の予定・上場市場（2026-11-30の開示PDF）と案内の時期・交換先の例（公式IRの優待ページ。ページの区分表は拡充前のまま）",
+      "auditSource": "official",
+      "sourceUrl": "https://zeta.inc/wp-content/uploads/2026/11/becffb22b344004091af67693fce76bc.pdf",
+      "rating": 3,
+      "description": "【基本情報】\n2026年11月に拡充を決めた株主優待。対象が500株以上に広がった。内容はデジタルギフト。\n\n【もらえる条件】\n6月末・12月末基準の年2回。半年以上の継続保有で増額。拡充は2026年12月末基準から。"
+    },
+    {
+      "company": "日華化学",
+      "companyKana": "にっかかがく",
+      "title": "ヘアケア・スタイリング商品セット",
+      "balance": 6500,
+      "category": "自社商品",
+      "ticker": "4463",
+      "usableStores": "優待品のヘアケア・スタイリング商品セット（デミ コスメティクスの美容室専売品から1つ選ぶ）",
+      "unitPrice": 6500,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証スタンダード",
+      "usageNotes": "12月末日基準の年1回、500株以上（2026年12月31日基準から商品セットの選択制）。金額はメーカー希望小売価格（税込）で、500〜999株は6,500〜8,500円相当、1,000〜2,999株は10,000〜14,000円相当、3,000株以上は17,000〜20,000円相当。3月末に発送予定の案内を見て、はがきかWEBで申し込む。申込期限と商品のお届け時期は公式に記載なし",
+      "shipMonths": "3",
+      "tiers": [
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 6500,
+          "timesPerYear": 1,
+          "note": "6,500〜8,500円相当"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1,
+          "note": "10,000〜14,000円相当"
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 17000,
+          "timesPerYear": 1,
+          "note": "17,000〜20,000円相当"
+        }
+      ],
+      "tiersNote": "金額は各区分の下の額（メーカー希望小売価格・税込）",
+      "auditedAt": "2026-12-01",
+      "auditScope": "基準日・株数区分・金額・申込の方法と案内の時期（公式IRの株主還元ページと2026-11-26の開示PDFで確認）。上場市場は開示PDF",
+      "auditSource": "official",
+      "sourceUrl": "https://www.nicca.co.jp/ir/devidend.html",
+      "rating": 3,
+      "description": "【基本情報】\n美容室専売のヘアケア・スタイリング商品のセットから1つを選ぶ株主優待。2026年11月に内容の変更を発表した。\n\n【もらえる条件】\n12月末基準の年1回、500株以上。株数が多いほど選べるセットが上がる。"
     }
   ],
   "siteOnly": [
@@ -17210,6 +17316,96 @@
       "auditScope": "対象株主・基準日・株数・金額・継続保有の条件と判定・受け取りの手続き・上場市場（会社サイトからリンクされた適時開示PDFで確認）",
       "auditSource": "official",
       "sourceUrl": "https://ssl4.eir-parts.net/doc/7689/tdnet/2923091/00.pdf"
+    },
+    {
+      "company": "セイファート",
+      "companyKana": "せいふぁーと",
+      "title": "QUOカード",
+      "balance": 21000,
+      "category": "その他",
+      "ticker": "9213",
+      "usableStores": "コンビニ、書店",
+      "description": "【基本情報】\n2026年11月に導入を決めた株主優待。200株以上で21,000円分のQUOカード。\n\n【もらえる条件】\n12月末基準の年1回。継続保有の条件は記載なし。初回は2026年12月末。",
+      "rating": 3,
+      "unitPrice": 21000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "12月末日基準の年1回、200株以上でQUOカード21,000円分。初回は2026年12月末基準。基準日から3か月以内を目処に発送（定時株主総会の招集通知に同封の予定）",
+      "siteGroup": "QUOカード",
+      "shipMonths": "3",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 200,
+            "minHoldMonths": 0,
+            "amountYen": 21000,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "12",
+        "note": "初回は2026年12月末基準",
+        "auditedAt": "2026-12-01",
+        "auditScope": "株数区分・年回数・権利月（適時開示PDF原文と突き合わせ）"
+      },
+      "auditedAt": "2026-12-01",
+      "auditScope": "基準日・株数・金額・贈呈の方法と時期・上場市場（会社の開示配信に置かれた2026-11-30の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS81038/5d75bd7e/88da/48f1/9e34/2ae3b2ff1466/140120261130588481.pdf"
+    },
+    {
+      "company": "中央発條",
+      "companyKana": "ちゅうおうはつじょう",
+      "title": "QUOカード",
+      "balance": 2000,
+      "category": "その他",
+      "ticker": "5992",
+      "usableStores": "コンビニ、書店",
+      "description": "【基本情報】\n2026年11月に導入を決めた株主優待。100株以上で2,000円分からのQUOカード。\n\n【もらえる条件】\n3月末基準の年1回。1年以上の継続保有で増額。初回は2027年3月末。",
+      "rating": 3,
+      "unitPrice": 2000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "3月31日基準の年1回、100株以上。初回は2027年3月31日基準。QUOカードは100〜299株が2,000円分（1年以上は3,000円分）、300株以上が4,000円分（1年以上は5,000円分）。1年以上は3月末・9月末の名簿に同一の株主番号で100株以上が3回以上連続。6月上旬発送の定時株主総会の招集通知に同封の予定",
+      "siteGroup": "QUOカード",
+      "shipMonths": "6",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 0,
+            "amountYen": 2000,
+            "timesPerYear": 1
+          },
+          {
+            "minShares": 100,
+            "minHoldMonths": 12,
+            "amountYen": 3000,
+            "timesPerYear": 1
+          },
+          {
+            "minShares": 300,
+            "minHoldMonths": 0,
+            "amountYen": 4000,
+            "timesPerYear": 1
+          },
+          {
+            "minShares": 300,
+            "minHoldMonths": 12,
+            "amountYen": 5000,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "3",
+        "note": "1年以上は3月末・9月末の名簿に同一の株主番号で100株以上が3回以上連続",
+        "auditedAt": "2026-12-01",
+        "auditScope": "株数区分・継続保有・年回数・権利月（適時開示PDF原文と突き合わせ）"
+      },
+      "auditedAt": "2026-12-01",
+      "auditScope": "基準日・株数区分・金額・継続保有の判定・贈呈の方法と時期・上場市場（会社の開示配信に置かれた2026-11-30の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS04152/21a9e58e/17c3/4ee4/ac51/cc5e1b8ab43c/140120261126587057.pdf"
     }
   ]
 }
