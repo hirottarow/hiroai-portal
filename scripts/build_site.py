@@ -175,7 +175,7 @@ APPS = [
     {
         "slug": "connectshelf", "name": "ConnectShelf", "sub": "いつもの機器を見守る相棒",
         "pkg": "com.hiroai.btdeviceshelf", "privacy": "privacy_connectshelf.html",
-        "status": "wip", "badge": "クローズドテスト中", "category": "UtilitiesApplication",
+        "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "イヤホンや車がどこで切れたかを覚えておく相棒アプリ。置き忘れても、最後の場所を地図で開けます。",
         "feats": [
             ("location_on", "切れた場所を記録", "接続が切れた瞬間の場所を1回だけ記録。地図アプリで開けます（初期はオフ）。"),
