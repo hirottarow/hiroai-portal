@@ -65,6 +65,6 @@ def footer_html(prefix=""):
     return (
         f'{FOOTER_BEGIN}\n'
         f'<div class="sf" role="contentinfo"><div class="sf-links">{links}</div>'
-        f'<div class="sf-copy">&copy; 2026 Hiro @ AI Playground. All Rights Reserved.</div></div>\n'
+        f'<div class="sf-copy">&copy; 2026 Hiro\'s AI Playground. All Rights Reserved.</div></div>\n'
         f'{FOOTER_END}'
     )
