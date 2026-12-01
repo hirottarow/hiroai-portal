@@ -9,7 +9,7 @@ prefix はページから見たサイト直下への相対パス（直下のペ�
 from site_icons import icon
 
 BASE_URL = "https://hirottarow.github.io/hiroai-portal/"
-SITE_NAME = "ひろ@AI遊び場"
+SITE_NAME = "ひろのAI遊び場"
 CONTACT = "hiro.ai.playground@gmail.com"
 
 # (表示名, アイコンの名前＝site_icons.PATHS の鍵, リンク, 印を付けるキー)

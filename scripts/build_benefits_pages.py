@@ -418,7 +418,7 @@ APP_BANNER_SITE_ONLY = """        <div class="app-banner">
 def build_page(t, updated_at, is_site_only=False):
     ticker = t["ticker"]
     company = t["company"]
-    title = f"{company}（{ticker}）の株主優待 | ひろ@AI遊び場"
+    title = f"{company}（{ticker}）の株主優待 | ひろのAI遊び場"
     description = build_description(t)
     canonical = f"{BASE_URL}benefits/{ticker}.html"
 
@@ -481,7 +481,7 @@ QUO_DESCRIPTION_PREFIX = "QUOカードがもらえる株主優待"
 
 def build_quo_page(quo_items, updated_at):
     canonical = f"{BASE_URL}benefits/{QUO_FILENAME}"
-    title = "QUOカード優待の銘柄一覧 | ひろ@AI遊び場"
+    title = "QUOカード優待の銘柄一覧 | ひろのAI遊び場"
     description = f"{QUO_DESCRIPTION_PREFIX}{len(quo_items)}銘柄の一覧。保有条件や長期優遇の違いを比較できます。"
 
     jsonld = {
