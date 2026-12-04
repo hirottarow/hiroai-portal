@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-04.1",
-  "updatedAt": "2026-12-04",
+  "dataVersion": "2026-12-05.1",
+  "updatedAt": "2026-12-05",
   "categories": [
     "外食",
     "小売",
@@ -14652,6 +14652,102 @@
       ],
       "tiersNote": "500株未満は対象外。基準日は2月末日の年1回。金額は優待券を選んだ場合で、天然水・炭酸水を選ぶと優待券は付かない",
       "shipMonths": "7"
+    },
+    {
+      "company": "ベルク",
+      "companyKana": "べるく",
+      "title": "ベルクペイ（選択制の株主優待）",
+      "balance": 2500,
+      "category": "小売",
+      "ticker": "9974",
+      "usableStores": "ベルク",
+      "description": "【基本情報】\nスーパーマーケットのベルクの株主優待。お米・自社商品の詰め合わせ・ベルクペイ（店で使える電子マネーカード）・JCBギフトカード・寄付から1つを選ぶ。\n\n【お得情報】\n2027年2月末の分から、100株でお米2kgか2,500円分のベルクペイ、2,000株以上でお米10kgか7,000円分。\n\n【もらえる条件】\n毎年2月末日基準の年1回。2027年2月末の分からは、100株以上を1年以上続けて持つことが必要。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "お米・自社商品詰め合わせ・ベルクペイ・JCBギフトカード・寄付から1つを選ぶ。ベルクペイと今の区分の額は2027年2月末の分から。残高の目安はベルクペイを選んだ場合の額（JCBギフトカードと寄付は区分により500円か1,000円少ない）。ベルクペイはベルク店内で使える電子マネーカード。有効期限と発送月は公式に記載なし。2027年2月末の分からは1年以上の継続保有（2月末と8月末の名簿に同じ株主番号で3回以上続けて載る）が必要",
+      "auditedAt": "2026-12-05",
+      "auditScope": "基準日・株数区分・継続保有の条件・選べる品・上場市場（公式IRページと開示PDF。区分表は画像で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.belc.jp/company/stock/benefit",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 2500,
+          "timesPerYear": 1,
+          "note": "お米なら2kg・JCBギフトカードなら2,000円"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 3500,
+          "timesPerYear": 1,
+          "note": "お米なら3kg・JCBギフトカードなら3,000円"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 5000,
+          "timesPerYear": 1,
+          "note": "お米なら5kg・JCBギフトカードなら4,000円"
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 12,
+          "amount": 7000,
+          "timesPerYear": 1,
+          "note": "お米なら10kg・JCBギフトカードなら6,000円"
+        }
+      ],
+      "tiersNote": "毎年2月末日基準の年1回。2027年2月末の分から、区分の額が上がりベルクペイが選べるようになる代わりに、1年以上の継続保有が必要"
+    },
+    {
+      "company": "エコス",
+      "companyKana": "えこす",
+      "title": "株主ご優待券（100円券）",
+      "balance": 6000,
+      "category": "小売",
+      "ticker": "7520",
+      "usableStores": "エコス、TAIRAYA、たいらや、マスダ、フードガーデン、ワイ・バリュー、ココスナカムラ、ベンガベンガ",
+      "description": "【基本情報】\nスーパーマーケットのエコスグループの株主優待。グループの店で使える100円の優待券か、お米（コシヒカリ）のどちらかを選ぶ。\n\n【お得情報】\n100株で6,000円分かお米4kg、1,000株以上で20,000円分か8kg、10,000株以上で40,000円分か16kg。\n\n【もらえる条件】\n毎年2月末日基準の年1回。100株以上を1年以上続けて持つことが必要。5月上旬に申込案内が届く。",
+      "rating": 3,
+      "unitPrice": 100,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "100円券。エコスグループ全店で、税込1,000円の買物ごとに1枚使える。有効期限は翌年6月30日まで。お米（コシヒカリ）との選択制。5月上旬に届く案内で申し込むと券は随時発送、お米は9月下旬～10月中旬ごろ。2月末と8月末の名簿に同じ株主番号で3回以上続けて載る（1年以上）ことが必要",
+      "shipMonths": "5",
+      "auditedAt": "2026-12-05",
+      "auditScope": "基準日・年回数・株数区分・継続保有の条件・券種・使い方・有効期限・発送時期・上場市場・店の名前（公式IRページと開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.eco-s.co.jp/stockholder/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 6000,
+          "timesPerYear": 1,
+          "note": "100円券60枚。お米なら4kg"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 20000,
+          "timesPerYear": 1,
+          "note": "100円券200枚。お米なら8kg"
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 12,
+          "amount": 40000,
+          "timesPerYear": 1,
+          "note": "100円券400枚。お米なら16kg"
+        }
+      ],
+      "tiersNote": "毎年2月末日基準の年1回。区分は継続保有の期間中に下回らなかった株数で決まる"
     }
   ],
   "siteOnly": [
