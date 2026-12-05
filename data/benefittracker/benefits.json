@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-05.1",
-  "updatedAt": "2026-12-05",
+  "dataVersion": "2026-12-06.1",
+  "updatedAt": "2026-12-06",
   "categories": [
     "外食",
     "小売",
@@ -14748,6 +14748,178 @@
         }
       ],
       "tiersNote": "毎年2月末日基準の年1回。区分は継続保有の期間中に下回らなかった株数で決まる"
+    },
+    {
+      "company": "イオン九州",
+      "companyKana": "いおんきゅうしゅう",
+      "title": "株主様ご優待券（100円券）",
+      "balance": 5000,
+      "category": "小売",
+      "ticker": "2653",
+      "usableStores": "イオン、マックスバリュ、まいばすけっと、ザ・ビッグ（スーパーセンターを含むグループ会社の直営売場）",
+      "description": "【基本情報】\nイオン九州の株主優待。イオンやマックスバリュなどの直営売場で使える100円の優待券。\n\n【お得情報】\n100株で1回5,000円分（年2回で10,000円分）、3,000株以上で1回25,000円分。\n\n【もらえる条件】\n毎年2月末日と8月末日の年2回、100株以上。",
+      "rating": 3,
+      "unitPrice": 100,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "100円券。1回の買物が税込1,000円以上の時、1,000円ごとに1枚使える。有効期限と発送時期は公式の優待ページに記載なし",
+      "auditedAt": "2026-12-06",
+      "auditScope": "基準日・年回数・株数区分・券種・使い方・使える店（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.aeon-kyushu.info/ir/stock/benefit",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 7500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 25000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2月末日と8月末日の年2回"
+    },
+    {
+      "company": "マックスバリュ東海",
+      "companyKana": "まっくすばりゅとうかい",
+      "title": "株主さまご優待券（選択制の株主優待）",
+      "balance": 5000,
+      "category": "小売",
+      "ticker": "8198",
+      "usableStores": "マックスバリュ、マックスバリュグランド、マックスバリュエクスプレス、イオン、まいばすけっと、ザ・ビッグ、ダイエー、KOHYO、ピーコックストア、マルナカ、フジ",
+      "description": "【基本情報】\nスーパーマーケットのマックスバリュ東海の株主優待。100円の優待券か、お米・お茶・お肉・お酒などの品を1つ選ぶ。\n\n【お得情報】\n優待券を選ぶと100株で5,000円分、500株以上で10,000円分、1,000株以上で20,000円分。\n\n【もらえる条件】\n毎年2月末日基準の年1回、100株以上。5月上旬に届く案内のハガキで選び、指定がなければ優待券が届く。",
+      "rating": 3,
+      "unitPrice": 100,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "100円券。1回の買物が税込1,000円以上につき、1,000円ごとに1枚。お酒・たばこ・切手・書籍など一部の商品、テナント・専門店・ネットショップでは使えない。マックスバリュエクスプレス大和つきみ野店は対象外。有効期限は発行翌年の6月30日まで。残高は優待券コースを選んだ場合の額。案内は5月上旬",
+      "auditedAt": "2026-12-06",
+      "auditScope": "基準日・年回数・株数区分・券種・選べるコース・使い方・使える店・有効期限・上場市場（公式IRページとFAQで確認。区分表は画像で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.mv-tokai.co.jp/ir/shareholder/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1,
+          "note": "100円券50枚"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1,
+          "note": "100円券100枚"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1,
+          "note": "100円券200枚"
+        }
+      ],
+      "tiersNote": "毎年2月末日基準の年1回。品のコースを選ぶと優待券は届かない"
+    },
+    {
+      "company": "オークワ",
+      "companyKana": "おーくわ",
+      "title": "オークワ商品券（地域外はQUOカード）",
+      "balance": 1000,
+      "category": "小売",
+      "ticker": "8217",
+      "usableStores": "オークワ（一部店舗を除くグループ各店）",
+      "description": "【基本情報】\nスーパーマーケットのオークワの株主優待。和歌山・奈良・大阪・三重・愛知・岐阜に住む株主にはオークワ商品券、それ以外の株主にはQUOカードが届く。\n\n【お得情報】\n100株で1,000円分。500株以上を3年以上持つと額が上がる。\n\n【もらえる条件】\n毎年2月20日基準の年1回。2027年2月の分からは、100株以上を1年以上続けて持つことが必要。5月中旬～下旬に発送。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "shipMonths": "5",
+      "usageNotes": "出店エリア（和歌山・奈良・大阪・三重・愛知・岐阜）在住はオークワ商品券（一部店舗を除くオークワ・グループ各店）、それ以外はQUOカード。2027年2月20日基準の分からは1年以上の継続保有（2月20日と8月20日の名簿に同じ株主番号で3回以上）が必要。商品券の有効期限は公式に記載なし",
+      "auditedAt": "2026-12-06",
+      "auditScope": "基準日・年回数・株数区分・継続保有の条件・長期優遇の額・商品券とQUOカードの分かれ方・発送時期・上場市場（公式IRページとFAQで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.okuwa.net/ir/stocks/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 12,
+          "amount": 8000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 5000,
+          "timesPerYear": 1,
+          "note": "3年以上（名簿に7回以上）"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 10000,
+          "timesPerYear": 1,
+          "note": "3年以上（名簿に7回以上）"
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 36,
+          "amount": 20000,
+          "timesPerYear": 1,
+          "note": "3年以上（名簿に7回以上）"
+        }
+      ],
+      "tiersNote": "毎年2月20日基準の年1回。2027年2月の分から1年以上の継続保有が必要"
     }
   ],
   "siteOnly": [
