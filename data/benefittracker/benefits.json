@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-06.1",
-  "updatedAt": "2026-12-06",
+  "dataVersion": "2026-12-07.1",
+  "updatedAt": "2026-12-07",
   "categories": [
     "外食",
     "小売",
@@ -14920,6 +14920,118 @@
         }
       ],
       "tiersNote": "毎年2月20日基準の年1回。2027年2月の分から1年以上の継続保有が必要"
+    },
+    {
+      "company": "チヨダ",
+      "companyKana": "ちよだ",
+      "title": "2割引株主優待券",
+      "balance": 5,
+      "category": "小売",
+      "ticker": "8185",
+      "usableStores": "東京靴流通センター、SHOE PLAZA、Chiyoda、cloverleaf、SPC（店舗のみ。公式オンラインショップ・楽天・amazon等の通販は不可。対象店舗の明記は公式に無く、同ページの店舗情報の一覧から）",
+      "description": "【基本情報】\nチヨダの株主優待。東京靴流通センターなどの靴の専門店で使える2割引の優待券。\n\n【お得情報】\n100株以上で2割引券を1回5枚（年2回で10枚）。1枚につき1会計5点まで。\n\n【もらえる条件】\n毎年2月末日と8月31日の年2回、100株以上。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証プライム",
+      "usageNotes": "20%割引券。1枚につき1会計5点まで。店舗のみ（通販は不可）。割引商品等にも使えるが、一部の割引企画・他の割引券・クーポンとは併用できない。盗難・紛失・滅失の再発行なし。有効期限と発送時期は公式に記載なし",
+      "auditedAt": "2026-12-07",
+      "auditScope": "基準日・年回数・株数区分・枚数・使い方・使えない場面・上場市場（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.chiyodagrp.co.jp/ir/shareholder.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 5,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2月末日と8月31日の年2回。一律5枚"
+    },
+    {
+      "company": "ヤマザワ",
+      "companyKana": "やまざわ",
+      "title": "ヤマザワ買物優待券（100円券）",
+      "balance": 2000,
+      "category": "小売",
+      "ticker": "9993",
+      "usableStores": "ヤマザワ、ヤマザワ薬品（調剤薬局を除く）",
+      "description": "【基本情報】\nヤマザワの株主優待。山形・宮城のスーパー「ヤマザワ」などで使える100円の買物優待券。お住まいの地域で内容が変わる。\n\n【お得情報】\n100株以上で買物優待券2,000円分（年2回で4,000円分。山形・宮城の株主）、3,000株以上で10,000円分。\n\n【もらえる条件】\n2月末日と8月31日の両方の基準日に100株以上を連続して保有（半年以上の継続保有）。",
+      "rating": 3,
+      "unitPrice": 100,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "shipMonths": "5,11",
+      "usageNotes": "100円券。税抜1,000円以上（ヤマザワ薬品は税込1,000円以上）の買物につき1,000円ごとに1枚。たばこ・お花・地場野菜・お酒・雑誌・商品券等・100円均一商品などには使えない。現金との引換え・再発行なし。有効期限: 8月31日分（11月中に届く）は到着日から翌年5月31日、2月末日分（5月下旬に届く）は到着日から同年11月30日。山形県・宮城県・秋田県の株主は中間期（8月31日分）に買物優待券か山形の新米を選べる。期末（2月末日分）は山形・宮城は買物優待券、それ以外は全国共通ギフトカード（1,000円券を1・3・5枚）",
+      "auditedAt": "2026-12-07",
+      "auditScope": "基準日・年回数・株数区分・継続保有・券種・使い方・使えない物・有効期限・発送時期・上場市場（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://yamazawa.co.jp/ir/preferential.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 6,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 6,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 6,
+          "amount": 10000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "半年以上継続保有（2月末日と8月31日の両基準日）。額は山形県・宮城県の株主が買物優待券を選んだ場合（年2回）。それ以外の地域は中間期が山形の新米（秋田県は買物優待券も選べる）、期末が全国共通ギフトカード（秋田県を含む）"
+    },
+    {
+      "company": "カンセキ",
+      "companyKana": "かんせき",
+      "title": "株主ご優待割引券（15%割引券）",
+      "balance": 2,
+      "category": "小売",
+      "ticker": "9903",
+      "usableStores": "カンセキ（対象店舗の記載は公式に無く未確認）",
+      "description": "【基本情報】\nカンセキの株主優待。ホームセンターなどを展開するカンセキで使える15%割引券。\n\n【お得情報】\n100株以上で15%割引券を1回2枚（年2回で4枚）、1,000株以上で1回20枚。\n\n【もらえる条件】\n毎年2月末日と8月末日の年2回、100株以上。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "15%割引券。有効期限・使える店・併用条件は公式に記載なし。公式サイトに現行の優待ページは無く、確認元は2017-07-20の適時開示（以降、優待制度の変更の開示は適時開示の一覧に無い）",
+      "auditedAt": "2026-12-07",
+      "auditScope": "基準日・年回数・株数区分・枚数（2017-07-20の適時開示PDFで確認。現行の優待ページは無い）・上場市場（適時開示ページ）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.kanseki.co.jp/ir/pdf/information/info20170720.pdf",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 10,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 20,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2月末日と8月末日の年2回"
     }
   ],
   "siteOnly": [
