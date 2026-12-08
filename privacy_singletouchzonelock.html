@@ -195,9 +195,12 @@
                 <li><strong>他のアプリの上に重ねて表示（SYSTEM_ALERT_WINDOW）</strong>… 第2項の目的に使用します。</li>
                 <li><strong>通知（POST_NOTIFICATIONS）</strong>… ガード中であることの状態表示と、ガードを解除するボタンの表示に使用します。</li>
                 <li><strong>振動（VIBRATE）</strong>… 長押しで解除する時の合図に使用します。</li>
-                <li><strong>インターネット（INTERNET）</strong>… 下記の広告の取得にのみ使用します。</li>
-                <li><strong>広告 ID（com.google.android.gms.permission.AD_ID）</strong>… 下記の広告の配信と計測にのみ使用します。</li>
+                <li><strong>インターネット（INTERNET）・ネットワーク状態の確認（ACCESS_NETWORK_STATE）</strong>… 下記の広告の取得にのみ使用します。</li>
+                <li><strong>広告 ID（com.google.android.gms.permission.AD_ID・ACCESS_ADSERVICES_AD_ID・ACCESS_ADSERVICES_ATTRIBUTION・ACCESS_ADSERVICES_TOPICS）</strong>… 下記の広告の配信と計測にのみ使用します。</li>
+                <li><strong>スリープの防止・裏の処理（WAKE_LOCK・FOREGROUND_SERVICE）</strong>… 広告 SDK が通信の予約のために使う権限です。本アプリ自身は使いません。</li>
+                <li><strong>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</strong>… 利用しているライブラリ（AndroidX）が、アプリ内の受信を他のアプリから守るために定義する、本アプリ専用の権限です。</li>
             </ul>
+            <p>端末の自動バックアップ（Android のバックアップ機能）を有効にしている場合、ゾーンの位置と設定はユーザーの Google アカウントのバックアップに含まれます。これは Android 端末の機能によるもので、当開発者がその内容を受け取ることはありません。</p>
             <p>連絡先・カメラ・マイク・電話・ストレージへのアクセス権限は求めません。</p>
 
             <h2>4. 広告の配信について</h2>
