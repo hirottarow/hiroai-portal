@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-13.1",
+  "dataVersion": "2026-12-13.2",
   "updatedAt": "2026-12-13",
   "categories": [
     "外食",
@@ -15603,6 +15603,218 @@
         }
       ],
       "tiersNote": "第30期は2026年12月末日の100株以上で1回線（6か月無料）。別枠で、2027年1〜6月に新規に株主となり2027年6月末日の名簿に100株以上で記載の株主向けにも6か月無料（申込は2027年9月頃開始予定）。毎期の内容は変わるため公式の発表で確認。"
+    },
+    {
+      "company": "ピックルスホールディングス",
+      "companyKana": "ぴっくるすほーるでぃんぐす ぴっくるす",
+      "title": "選べる株主優待",
+      "balance": 1,
+      "category": "自社商品",
+      "ticker": "2935",
+      "usableStores": "OH!!!（商品券を選んだ場合の当社グループ施設。ほかは品物の送付か寄付）",
+      "description": "【基本情報】\n漬物のピックルスの株主優待。自社グループの商品詰め合わせ、グループ施設の商品券、寄付から1つを選ぶ。\n\n【もらえる条件】\n2月末日基準の年1回。100株以上で1,500円相当を1つ（グループ施設の商品券を選ぶと2,000円分）。200株以上はQUOカード2,000円分が加わる。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "回",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "2月末日基準の年1回。申込制で、案内は4月下旬に届き、申込期限（2026年は5月29日必着）を過ぎると辞退扱い。優待品は6月下旬に発送予定。200株以上は別にQUOカード2,000円分。商品券を選んだ場合の利用方法は案内に記載",
+      "shipMonths": "6",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 200,
+            "minHoldMonths": 0,
+            "amountYen": 2000,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "2",
+        "note": "200株以上に選択の優待とは別に進呈",
+        "auditedAt": "2026-12-13"
+      },
+      "auditScope": "基準日・株数区分・選べる品・QUOカード・申込期限・発送時期（公式IRページで確認）",
+      "sourceUrl": "https://www.pickles-hd.co.jp/ir/stock/benefit/",
+      "auditedAt": "2026-12-13",
+      "auditSource": "official",
+      "formerNames": [
+        "ピックルスコーポレーション"
+      ]
+    },
+    {
+      "company": "タビオ",
+      "companyKana": "たびお くつしたや",
+      "title": "株主優待ポイント",
+      "balance": 1000,
+      "category": "小売",
+      "ticker": "2668",
+      "usableStores": "靴下屋、Tabio、TabioMEN（公式オンラインストアも可。一部使えない店舗あり）",
+      "description": "【基本情報】\n「靴下屋」のタビオの株主優待。1ポイント=1円で使えるポイントが届く。\n\n【もらえる条件】\n2月末日基準の年1回。100株以上を1年以上継続保有（2月末・8月末の名簿に同一の株主番号で3回以上連続）。3年以上（7回以上）は額が増える。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "2月末日基準の年1回。1年以上の継続保有が条件。1ポイント=1円単位で使える（買上額の条件なし）。5月下旬に送付予定。有効期限は2027年5月31日まで（2026年2月末基準の分）",
+      "shipMonths": "5",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 1500,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 8000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 16000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "1年未満の保有は対象外。継続保有は2月末・8月末の名簿に同一の株主番号で連続して記載されること（1年以上=3回以上・3年以上=7回以上）",
+      "auditScope": "基準日・株数区分・金額・継続保有の定義・使える店・発送時期・有効期限（公式IRページで確認）",
+      "sourceUrl": "https://corporate.tabio.com/jp/corporate/company/ir/stockholder.html",
+      "auditedAt": "2026-12-13",
+      "auditSource": "official"
+    },
+    {
+      "company": "歌舞伎座",
+      "companyKana": "かぶきざ",
+      "title": "観劇招待券",
+      "balance": 1,
+      "category": "レジャー",
+      "ticker": "9661",
+      "usableStores": "歌舞伎座（1階と2階の席）",
+      "description": "【基本情報】\n劇場「歌舞伎座」の株主優待。歌舞伎公演の招待（1・2階席）。\n\n【もらえる条件】\n2月末日・8月末日基準。150株以上で年1枚、450株以上で年3枚、750株以上は半年ごとに枚数が決まる。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "優待月は会社が割り当てる（指定できない）。2月末基準は6〜11月興行、8月末基準は12月〜翌年5月興行。予約申込が必要で、期間内に予約しないとその分は無効（振替不可）。予約後の変更・キャンセル不可。発券には株主優待カードが必要で、観劇当日に劇場の引取機で発券。150株・450株の優待枚数は年間の枚数（150株=1枚、450株=3枚）",
+      "shipMonths": "4,10",
+      "tiers": [
+        {
+          "minShares": 150,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "年間1枚"
+        },
+        {
+          "minShares": 450,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "note": "年間3枚（半年ごとの内訳は公式に記載なし）"
+        },
+        {
+          "minShares": 750,
+          "minHoldMonths": 0,
+          "amount": 3,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 4,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1500,
+          "minHoldMonths": 0,
+          "amount": 6,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 8,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 12,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 18,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "150株は年間1枚。450株は年間3枚だが半年ごとの内訳は公式に記載がないので、残高には1枚を入れる（案内の枚数に直す）。1,000株以上は事前の申込で2枚ずつの「ペア指定」ができる",
+      "auditScope": "基準日・株数区分（枚数）・優待期間・予約と発券の方法・案内の発送時期（公式IRページの表の画像と株主優待のしおりPDFで確認）。上場市場は未確認",
+      "sourceUrl": "https://www.kabuki-za.co.jp/annai/jimu.html",
+      "auditedAt": "2026-12-13",
+      "auditSource": "official"
+    },
+    {
+      "company": "松屋",
+      "companyKana": "まつや まつやぎんざ",
+      "title": "株主お買物優待カード",
+      "balance": 1,
+      "category": "小売",
+      "ticker": "8237",
+      "usableStores": "松屋銀座、松屋浅草、銀座インズ内プチプチマルシェ、松屋銀座並木通り館",
+      "description": "【基本情報】\n松屋銀座・松屋浅草の株主優待。買物が10%引き（セール品・食料品・レストラン等は2%引き）になるカードと、有料展覧会の入場無料。\n\n【もらえる条件】\n2月末日基準は100株以上、8月31日基準は100株以上の新規株主。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "10%割引カード（金券ではない・利用回数と金額の制限なし）。セール品・食料品・レストラン・カフェ等は2%。商品券類や一部ブランドなど対象外の品がある。名義人本人のみ・再発行なし・松屋ポイントカードなど他の優待と併用不可。2月末基準は5月中旬〜下旬に届き6月1日から翌年5月31日まで、8月末の新規株主は11月中旬〜下旬に届き12月1日から翌年5月31日まで。3年以上かつ500株以上（5,000ポイント）または2,000株以上（10,000ポイント）には長期保有の松屋ポイントが別にある（受取期限は12月31日）",
+      "shipMonths": "5",
+      "auditScope": "券種・割引率・基準日と対象・使える店・有効期間・発送時期・併用制限・長期保有優待（公式IRページで確認）",
+      "sourceUrl": "https://www.matsuya.com/corp/ir/card/",
+      "auditedAt": "2026-12-13",
+      "auditSource": "official"
+    },
+    {
+      "company": "カネ美食品",
+      "companyKana": "かねみしょくひん",
+      "title": "セレクトグルメ配達便",
+      "balance": 1,
+      "category": "カタログ",
+      "ticker": "2669",
+      "usableStores": "店舗利用なし（選んだ商品が届く）",
+      "description": "【基本情報】\n惣菜・弁当のカネ美食品の株主優待。8種類の商品から1つを選ぶ配達便。\n\n【もらえる条件】\n2月末日・8月31日基準の年2回。100株以上で3,000円相当、300株以上で5,000円相当、1,000株以上で10,000円相当。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "回",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "年2回。申込ハガキで8種類から選ぶ。申込期限を過ぎると指定商品が届く。発送時期は公式に記載なし。株数で商品の価格帯が変わる（3,000円・5,000円・10,000円相当）",
+      "tiersNote": "100株=3,000円相当、300株=5,000円相当、1,000株=10,000円相当（いずれも1回1品）",
+      "auditScope": "基準日・年回数・株数区分・申込方法（公式IRページで確認）。発送時期は公式に記載なし",
+      "sourceUrl": "https://www.kanemi-foods.co.jp/ir/stockinfo/benefit.html",
+      "auditedAt": "2026-12-13",
+      "auditSource": "official"
     }
   ],
   "siteOnly": [
