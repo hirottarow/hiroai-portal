@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-13.2",
-  "updatedAt": "2026-12-13",
+  "dataVersion": "2026-12-14.1",
+  "updatedAt": "2026-12-14",
   "categories": [
     "外食",
     "小売",
@@ -15815,6 +15815,288 @@
       "sourceUrl": "https://www.kanemi-foods.co.jp/ir/stockinfo/benefit.html",
       "auditedAt": "2026-12-13",
       "auditSource": "official"
+    },
+    {
+      "company": "U-NEXT HOLDINGS",
+      "companyKana": "ゆーねくすと ゆーねくすとほーるでぃんぐす ゆうせんねくすと",
+      "title": "U-NEXT利用料とポイント",
+      "balance": 1000,
+      "category": "サービス",
+      "ticker": "9418",
+      "usableStores": "U-NEXT、U-NEXT MOBILE",
+      "description": "【基本情報】\n動画配信サービス「U-NEXT」の利用料とポイント。2月末と8月末の年2回。\n\n【もらえる条件】\n100〜999株は90日分の利用料と1,000円分のポイント、1,000株以上は1年分の利用料と毎月1,800円分のポイント。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "shipMonths": "5,11",
+      "usageNotes": "スマホアプリ「株主パスポート」で5月下旬・11月下旬に案内（株主番号の登録が必要）。2月末基準分は同年8月末、8月末基準分は翌年2月末までに初回ログインかギフトコードの適用が必要（過ぎると使えない）。ポイントは1ポイント1円・有効期限90日。100〜999株のギフトコードは月額プランの料金には充当できない。第三者への譲渡は禁止",
+      "auditedAt": "2026-12-14",
+      "auditScope": "優待内容・株数区分・基準日・案内時期・利用期限・ポイントの期限・利用条件・案内方法の変更（2026-10-14のお知らせ）・社名変更（公式IRページ・沿革で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://unext-hd.co.jp/ir/yutai.html",
+      "formerNames": [
+        "USEN-NEXT HOLDINGS"
+      ],
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2,
+          "note": "利用料90日分とポイント"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 1800,
+          "timesPerYear": 2,
+          "note": "利用料1年分と、毎月1,800円分のポイント"
+        }
+      ],
+      "tiersNote": "継続保有条件なし。2月末・8月末基準の年2回。1,000株以上の金額は毎月付くポイントの1か月分"
+    },
+    {
+      "company": "フジ",
+      "companyKana": "ふじ",
+      "title": "株主ご優待券（3コースから選択）",
+      "balance": 6000,
+      "category": "小売",
+      "ticker": "8278",
+      "usableStores": "フジ、フジグラン、マルナカ、マックスバリュ、ザ・ビッグ、エフ・マルシェ、ピュアークック、SUPER ABC、ニチエー、イオン、イオンスタイル、まいばすけっと、ダイエー、グルメシティ、KOHYO、ピーコックストア",
+      "description": "【基本情報】\n中国・四国・兵庫が地盤のスーパー。2月末の年1回、優待券・ネットショップポイント・地域特産品の3コースから1つ選ぶ。\n\n【もらえる条件】\n100株で優待券6,000円分（100円券60枚）。",
+      "rating": 3,
+      "unitPrice": 100,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "shipMonths": "6",
+      "usageNotes": "100円券・税込1,000円の精算ごとに1枚の値引券。有効期限は翌年6月30日。酒類・タバコ・切手・商品券・プリペイドカード・ネットショップ等には使えない。一部使えない売場・店舗あり",
+      "auditedAt": "2026-12-14",
+      "auditScope": "券種・株数区分・選べるコース・基準日・贈呈時期・有効期限・利用条件・使える店・長期保有の贈呈（公式IRページで確認。区分表と一部の店名は画像で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.the-fuji.com/company/ir/benefit/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 8000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 400,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 12000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 40000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 60000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 4000,
+          "minHoldMonths": 0,
+          "amount": 80000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 100000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "上は優待券（Aコース）の額。ネットショップポイント・地域特産品は100〜999株で3,000円、1,000株以上で10,000円。別に8月末に1年以上継続で新米（300株2kg・500株5kg、11月下旬〜12月上旬）"
+    },
+    {
+      "company": "リテールパートナーズ",
+      "companyKana": "りてーるぱーとなーず まるきゅう",
+      "title": "株主ご優待券（JCBギフトカードと選択）",
+      "balance": 1000,
+      "category": "小売",
+      "ticker": "8167",
+      "usableStores": "マルキュウ、マルミヤストア、マルキョウ",
+      "description": "【基本情報】\n丸久・マルミヤストア・マルキョウを持つスーパーの持株会社。2月末と8月末の年2回。\n\n【もらえる条件】\n100株で優待券10枚（1,000円相当）かJCBギフトカード1,000円分を選ぶ。",
+      "rating": 3,
+      "unitPrice": 100,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "100円券・税込1,000円の買物ごとに1枚。テナントでは使えない。有効期限は公式ページに記載なし",
+      "auditedAt": "2026-12-14",
+      "auditScope": "券種・株数区分・基準日・長期保有の上乗せ・利用条件・使える店・社名変更（公式IRページ・沿革で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://retailpartners.co.jp/ir/individual2.html",
+      "formerNames": [
+        "丸久"
+      ],
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 4000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 25000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "上は優待券（Aコース）の額。JCBギフトカードは100株1,000円分・1,000株3,000円分・3,000株以上5,000円分。1,000株以上を3年以上継続すると2月末分にJCBギフトカードを追加（1,000株2,000円分・3,000株3,000円分、5月下旬）"
+    },
+    {
+      "company": "イートアンドホールディングス",
+      "companyKana": "いーとあんどほーるでぃんぐす おおさかおうしょう",
+      "title": "大阪王将公式通販クーポンほか",
+      "balance": 2000,
+      "category": "外食",
+      "ticker": "2882",
+      "usableStores": "大阪王将公式通販、大阪王将（2月末分で食事券を選んだ場合）",
+      "description": "【基本情報】\n「大阪王将」などを展開。2月末と8月末の年2回。\n\n【もらえる条件】\n100株以上で、8月末分は大阪王将公式通販クーポン券2,000円相当（2026年は申込不要）、2月末分は3,000円相当の優待品を選んで申し込む。",
+      "rating": 3,
+      "unitPrice": 2000,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "shipMonths": "5,11",
+      "usageNotes": "公式通販のクーポンはコード1つにつき1回限り・お釣りなし・公式通販本店のみ（外食店舗では使えない）。2月末分は5月中旬の案内から申込が必要（2026年度の締切は6月1日）。食事券を選ぶと国内の大阪王将などの店で使える（一部の店は対象外。2026年度分は2027年2月28日まで）",
+      "auditedAt": "2026-12-14",
+      "auditScope": "優待内容・基準日・株数の条件・発送時期・申込・期末の選択肢・クーポンの利用条件・社名変更・上場市場（公式IRページ・FAQで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.eat-and.jp/ir/stock-bond/benefit.html",
+      "formerNames": [
+        "イートアンド"
+      ],
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2,
+          "note": "8月末 2,000円・2月末 3,000円"
+        }
+      ],
+      "tiersNote": "100株以上一律。継続保有条件の記載なし。2月末分の中身は年度で変わる"
+    },
+    {
+      "company": "TSIホールディングス",
+      "companyKana": "てぃーえすあいほーるでぃんぐす",
+      "title": "株主優待ID(20%割引)",
+      "balance": 2,
+      "category": "小売",
+      "ticker": "3608",
+      "usableStores": "mix.tokyo、NANO universe、HUF、Laline、ALPHA INDUSTRIES",
+      "description": "【基本情報】\nアパレル各ブランドの公式通販で使える20%割引の優待ID。2月末と8月末の年2回。ワールドとの経営統合（2026年12月の株主総会の承認が前提）で、2027年2月末基準分が最後の予定。\n\n【もらえる条件】\n100株でmix.tokyo用2件と、ほかのブランドサイト用1件。",
+      "rating": 2,
+      "unitPrice": 1,
+      "balanceUnit": "件",
+      "quantityUnit": "件",
+      "exchange": "東証",
+      "shipMonths": "5,11",
+      "usageNotes": "20%割引の優待ID（クーポンコード）。通販のみ（店頭では使えない）・各サイトの会員登録が必要・他のクーポンと併用不可・ブランドサイトによっては割引の対象が30万円まで。8月末基準分は12月1日〜翌年5月31日、2月末基準分は6月1日〜11月30日",
+      "auditedAt": "2026-12-14",
+      "auditScope": "券種・進呈ID数（株数・継続保有）・基準日・進呈時期・有効期間・利用条件・使えるサイト・経営統合と上場廃止の予定（公式IRページ・公式PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.tsi-holdings.com/holder.html",
+      "validUntil": "2027-09",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 4,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 6,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 4,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 6,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 8,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "件数はmix.tokyo用。ほかのブランドサイト用が別に1〜4件。1,000株以上は2月末に選べるギフトもある。2027年2月25日に上場廃止予定（ワールドと統合）で、2027年2月末基準が最後の予定"
     }
   ],
   "siteOnly": [
