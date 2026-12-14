@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-14.1",
-  "updatedAt": "2026-12-14",
+  "dataVersion": "2026-12-15.1",
+  "updatedAt": "2026-12-15",
   "categories": [
     "外食",
     "小売",
@@ -16097,6 +16097,145 @@
         }
       ],
       "tiersNote": "件数はmix.tokyo用。ほかのブランドサイト用が別に1〜4件。1,000株以上は2月末に選べるギフトもある。2027年2月25日に上場廃止予定（ワールドと統合）で、2027年2月末基準が最後の予定"
+    },
+    {
+      "company": "インソース",
+      "companyKana": "いんそーす",
+      "title": "AI研修の割引券",
+      "balance": 1,
+      "category": "サービス",
+      "ticker": "6200",
+      "usableStores": "インソースの公開講座（指定のAI研修）",
+      "description": "【基本情報】\n企業向け研修のインソースが2026年12月に新設を決めた優待。指定の公開講座（AI研修）の割引券。3月末と9月末の年2回。\n\n【もらえる条件】\n100株以上で割引券1回分、1,000株以上で2回分。初回は2027年3月末。",
+      "rating": 2,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証プライム",
+      "usageNotes": "3月末・9月末基準、権利確定日から3か月以内を目途に贈呈。初回は2027年3月31日基準。割引の額・有効期限などの詳細は会社が確定次第知らせるとしている",
+      "auditedAt": "2026-12-15",
+      "auditScope": "優待内容・株数区分・基準日・贈呈時期・開始時期・上場市場（2026-12-14の適時開示PDFで確認。割引額と期限は未発表）",
+      "auditSource": "official",
+      "sourceUrl": "",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 2,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "継続保有条件なし。3月末・9月末基準"
+    },
+    {
+      "company": "ライフフーズ",
+      "companyKana": "らいふふーず めしや",
+      "title": "株主ご優待券（ジェフグルメカードと選択）",
+      "balance": 1000,
+      "category": "外食",
+      "ticker": "3065",
+      "usableStores": "ザめしや、街かど屋、うわじ丸、めしや食堂、讃岐製麺",
+      "description": "【基本情報】\n「ザめしや」などを運営する会社。2月末と8月末の年2回。\n\n【もらえる条件】\n100株で優待券1,000円分（500円券2枚）かジェフグルメカード500円分を選ぶ。",
+      "rating": 3,
+      "unitPrice": 500,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "500円券。ジェフグルメカードを希望する場合は4月上旬・9月下旬に届く案内の往復ハガキを期日までに返信する（優待券を希望する場合は返信不要）。優待券の有効期限は公式ページに記載なし",
+      "auditedAt": "2026-12-15",
+      "auditScope": "券種・株数区分・基準日・選び方・上場市場（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.meshiya.co.jp/ir/stock/yutai.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "上は自社の優待券の額。ジェフグルメカードを選ぶと100株500円分・200株1,500円分・500株3,000円分。継続保有条件なし"
+    },
+    {
+      "company": "ジェイグループホールディングス",
+      "companyKana": "じぇいぐるーぷほーるでぃんぐす じぇいぐるーぷ じぇいぷろじぇくと",
+      "title": "お食事優待券",
+      "balance": 2000,
+      "category": "外食",
+      "ticker": "3063",
+      "usableStores": "ジェイグループの飲食店（公式の店舗検索で「株主優待券使用可」の店）",
+      "description": "【基本情報】\n居酒屋などを展開する会社の食事券。2月末と8月末の年2回。\n\n【もらえる条件】\n100株で2,000円分（1,000円券2枚）。食事券の代わりに商品との引き換えもできる。",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証グロース",
+      "shipMonths": "5,10",
+      "usageNotes": "1,000円券・利用できる期間は1年間。釣銭は出ない。使える店は公式の店舗検索で「株主優待券使用可」を確認する（一部の店は利用日時に制限あり）。4,000円分からは商品との引き換えもできる",
+      "auditedAt": "2026-12-15",
+      "auditScope": "株数区分・金額・基準日・発送時期・利用期間・利用条件・代替商品・上場市場（株式概要）・旧社名（沿革）（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.jgroup.jp/ir/incentive/index.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 7000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 13000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 25000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "継続保有条件なし。2026年8月末基準からの新しい段",
+      "formerNames": [
+        "ジェイプロジェクト"
+      ]
     }
   ],
   "siteOnly": [
@@ -19213,6 +19352,87 @@
       "auditScope": "基準日・株数区分・金額・継続保有の判定・贈呈の方法と時期・上場市場（会社の開示配信に置かれた2026-11-30の開示PDFで確認）",
       "auditSource": "official",
       "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS04152/21a9e58e/17c3/4ee4/ac51/cc5e1b8ab43c/140120261126587057.pdf"
+    },
+    {
+      "company": "クリップコーポレーション",
+      "companyKana": "くりっぷこーぽれーしょん くりっぷ",
+      "title": "QUOカード",
+      "balance": 500,
+      "category": "その他",
+      "ticker": "4705",
+      "usableStores": "コンビニ、書店",
+      "description": "【基本情報】\n2026年12月に導入を決めた株主優待。100株以上で500円分のQUOカード。\n\n【もらえる条件】\n3月末基準の年1回。初回は2027年3月末。",
+      "rating": 2,
+      "unitPrice": 500,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "3月31日基準の年1回、100株以上で一律500円分。初回は2027年3月31日基準。6月頃の発送予定",
+      "siteGroup": "QUOカード",
+      "shipMonths": "6",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 0,
+            "amountYen": 500,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "3",
+        "note": "継続保有条件なし",
+        "auditedAt": "2026-12-15",
+        "auditScope": "株数区分・金額・年回数・権利月（適時開示PDF原文と突き合わせ）"
+      },
+      "auditedAt": "2026-12-15",
+      "auditScope": "基準日・株数区分・金額・発送時期・開始時期・上場市場（会社の開示配信の2026-12-14の開示を確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://ssl4.eir-parts.net/doc/4705/tdnet/2928864/00.pdf"
+    },
+    {
+      "company": "MORESCO",
+      "companyKana": "もれすこ まつむらせきゆけんきゅうじょ",
+      "title": "QUOカード",
+      "balance": 3000,
+      "category": "その他",
+      "ticker": "5018",
+      "usableStores": "コンビニ、書店",
+      "description": "【基本情報】\n特殊潤滑油などの化学メーカーの株主優待。QUOカード。\n\n【もらえる条件】\n2月末基準の年1回、300株以上。3年以上の継続保有で増額。",
+      "rating": 2,
+      "unitPrice": 3000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "2月末基準の年1回、300株以上。3年未満は3,000円分、3年以上は4,000円分。3年以上は2月末・8月末の名簿に同一の株主番号で連続7回以上。5月下旬に事業報告書に同封して送付予定",
+      "siteGroup": "QUOカード",
+      "shipMonths": "5",
+      "formerNames": [
+        "松村石油研究所"
+      ],
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 300,
+            "minHoldMonths": 0,
+            "amountYen": 3000,
+            "timesPerYear": 1
+          },
+          {
+            "minShares": 300,
+            "minHoldMonths": 36,
+            "amountYen": 4000,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "2",
+        "note": "3年以上は2月末・8月末の名簿に同一の株主番号で連続7回以上",
+        "auditedAt": "2026-12-15",
+        "auditScope": "株数区分・継続保有・年回数・権利月（公式IRページで確認）"
+      },
+      "auditedAt": "2026-12-15",
+      "auditScope": "基準日・株数区分・金額・継続保有の判定・贈呈時期・旧社名（公式IRページ・沿革で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.moresco.co.jp/ir/dividend.php"
     }
   ]
 }
