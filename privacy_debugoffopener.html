@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - クリアゲート（ClearGate） | ひろのAI遊び場</title>
+    <meta name="description" content="クリアゲート（USB デバッグが ON だと使えないアプリを開く前に切って開き、終わったら戻すアプリ）のプライバシーポリシーです。">
+    <link rel="canonical" href="https://hirottarow.github.io/hiroai-portal/privacy_debugoffopener.html">
+    <meta property="og:title" content="プライバシーポリシー - クリアゲート（ClearGate） | ひろのAI遊び場">
+    <meta property="og:description" content="クリアゲート（USB デバッグが ON だと使えないアプリを開く前に切って開き、終わったら戻すアプリ）のプライバシーポリシーです。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hirottarow.github.io/hiroai-portal/privacy_debugoffopener.html">
+    <meta property="og:image" content="https://hirottarow.github.io/hiroai-portal/logo.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FAF6F0;
+            --primary-color: #0891B2;
+            --secondary-color: #1E293B;
+            --text-color: #2C2520;
+            --card-bg: #FFFFFF;
+            --accent-color: #CFFAFE;
+            --font-outfit: 'Outfit', 'Noto Sans JP', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-outfit);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            padding-bottom: 60px;
+        }
+
+        header {
+            background-color: rgba(30, 41, 59, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: #FFFFFF;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto 0;
+            padding: 0 20px;
+        }
+
+        .policy-card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(30, 41, 59, 0.05);
+            border: 1px solid rgba(8, 145, 178, 0.15);
+        }
+
+        .app-badge {
+            display: inline-block;
+            background-color: #CFFAFE;
+            color: #155E75;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #334155;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 15px;
+            color: #334155;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(30, 41, 59, 0.1);
+        }
+
+        .footer-links a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 11px;
+            color: #94A3B8;
+        }
+    </style>
+<!-- site:css --><link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+    <!-- site:header -->
+<div class="sh" role="banner"><div class="sh-in"><a class="sh-brand" href="index.html"><img src="logo.jpg" alt="" width="32" height="32"><span>ひろのAI遊び場</span></a><div class="sh-nav" role="navigation" aria-label="サイト内"><a href="index.html#apps"><svg class="sh-ico" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M280-40q-33 0-56.5-23.5T200-120v-720q0-33 23.5-56.5T280-920h400q33 0 56.5 23.5T760-840v720q0 33-23.5 56.5T680-40H280Zm0-120v40h400v-40H280Zm0-80h400v-480H280v480Zm0-560h400v-40H280v40Zm0 0v-40 40Zm0 640v40-40Z"/></svg>アプリ</a><a href="benefits.html"><svg class="sh-ico" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M160-280v80h640v-80H160Zm0-440h88q-5-9-6.5-19t-1.5-21q0-50 35-85t85-35q30 0 55.5 15.5T460-826l20 26 20-26q18-24 44-39t56-15q50 0 85 35t35 85q0 11-1.5 21t-6.5 19h88q33 0 56.5 23.5T880-640v440q0 33-23.5 56.5T800-120H160q-33 0-56.5-23.5T80-200v-440q0-33 23.5-56.5T160-720Zm0 320h640v-240H596l84 114-64 46-136-184-136 184-64-46 82-114H160v240Zm200-320q17 0 28.5-11.5T400-760q0-17-11.5-28.5T360-800q-17 0-28.5 11.5T320-760q0 17 11.5 28.5T360-720Zm240 0q17 0 28.5-11.5T640-760q0-17-11.5-28.5T600-800q-17 0-28.5 11.5T560-760q0 17 11.5 28.5T600-720Z"/></svg>株主優待</a><a href="tools.html"><svg class="sh-ico" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M480-400ZM80-160v-400q0-33 23.5-56.5T160-640h120v-80q0-33 23.5-56.5T360-800h240q33 0 56.5 23.5T680-720v80h120q33 0 56.5 23.5T880-560v400H80Zm240-200v40h-80v-40h-80v120h640v-120h-80v40h-80v-40H320ZM160-560v120h80v-40h80v40h320v-40h80v40h80v-120H160Zm200-80h240v-80H360v80Z"/></svg>ツール</a><a href="index.html#articles"><svg class="sh-ico" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M280-280h280v-80H280v80Zm0-160h400v-80H280v80Zm0-160h400v-80H280v80Zm-80 480q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"/></svg>記事</a></div></div></div>
+<!-- /site:header -->
+
+    <div class="container">
+        <div class="policy-card">
+            <span class="app-badge">🚪 クリアゲート 専用</span>
+            <h1>プライバシーポリシー</h1>
+
+            <p>ひろのAI遊び場（Hiro's AI Playground）（以下、「当開発者」といいます）は、提供するスマートフォン用アプリケーション「<strong>クリアゲート（ClearGate）</strong>」（USB デバッグが ON だと使えないアプリを開く前に USB デバッグを切って開き、使い終わったら元に戻すアプリ。以下、「本アプリ」といいます）におけるユーザー情報の取り扱いについて、以下の通りプライバシーポリシーを定めます。</p>
+
+            <h2>1. 端末の外へ送る情報はありません</h2>
+            <p>本アプリが扱う情報（登録した対象アプリの一覧、対象ごとの設定、戻すまでの時間、いま切っている設定の控え）は、すべて<strong>端末内の設定ファイル（SharedPreferences）にのみ保存されます</strong>。本アプリがこれらを当開発者のサーバーや第三者へ送信することはなく、当開発者がその内容を受け取ることもありません。</p>
+            <p>本アプリには、アカウントの作成やログインはありません。当開発者は、利用状況を分析する SDK や、クラッシュ情報を当開発者に送る SDK を組み込んでいません（広告 SDK が Google に送る情報は、第4項をご覧ください）。</p>
+            <p>本アプリは Android の自動バックアップの対象外に設定しています（<code>allowBackup="false"</code>）。登録した対象や設定が、Google アカウントのバックアップに含まれることはありません。</p>
+            <p>本アプリが行う通信は、下記の広告の取得と、広告の同意の確認に限られます。登録した対象アプリや設定の内容が、これらの通信に含まれることはありません。</p>
+
+            <h2>2. 本アプリが書き換える端末の設定</h2>
+            <p>本アプリは、ユーザーが登録した対象アプリを開く時に、次の端末の設定を一時的に切り、ユーザーが対象アプリを離れた後（またはユーザーが「ON に戻す」を押した時）に元に戻します。書き換えるのはこの2つだけです。</p>
+            <ul>
+                <li><strong>USB デバッグ（開発者向けオプション）</strong>… 対象アプリを開く前に OFF にし、離れた後に ON に戻します。</li>
+                <li><strong>ユーザー補助（アクセシビリティ）サービスの有効・無効</strong>… ユーザーが対象ごとに「切るもの」として選んだ他のアプリのユーザー補助だけを一時的に無効にし、離れた後に元に戻します。選んでいないサービスには触れません。</li>
+            </ul>
+            <p>これらを本アプリが自動で書き換えるには、<strong>設定の書き込み権限（WRITE_SECURE_SETTINGS）</strong>が必要です。この権限は通常のアプリには付与されず、ユーザーが自分のパソコンから付与した場合に限り使えます（本アプリの「機能を解除する」画面で手順を案内します）。権限を付与しない場合、本アプリは設定を書き換えず、ユーザーが設定画面で手で切る・戻すための案内だけを行います。</p>
+
+            <h2>3. アプリが求める権限と、それで扱う情報</h2>
+            <ul>
+                <li><strong>設定の書き込み（WRITE_SECURE_SETTINGS）</strong>… 第2項の USB デバッグとユーザー補助の有効・無効の切り替えにのみ使用します。任意で、ユーザーがパソコンから付与した場合だけ使えます。</li>
+                <li><strong>ユーザー補助サービス「クリアゲート 自動OFF」（任意・既定は OFF）</strong>… ユーザーが有効にした場合だけ動きます。ホーム画面などの本来のアイコンから対象アプリを開いた時にも自動で切れるよう、<strong>前面に来たアプリの名前（パッケージ名）だけ</strong>を受け取ります。ふだん受け取るのは登録した対象アプリが開いた時だけで、切った設定を戻すまでの間（ユーザーが手で戻した時は、その対象アプリを離れるまで）に限り、離れたことを知るために他のアプリの名前も受け取ります。<strong>画面に表示された内容や入力した文字は取得しません</strong>（画面の内容を読む機能は無効にしています）。受け取ったアプリの名前は、切る・戻すの判断に使うだけで、保存も送信もしません。</li>
+                <li><strong>使用状況へのアクセス（PACKAGE_USAGE_STATS・任意）</strong>… 対象ごとに「クリアゲート自身のユーザー補助も切る」設定にした場合だけ使います。自分のユーザー補助を切っている間に限り、約1秒ごとに前面のアプリの名前を読み、対象アプリを離れたら設定を戻して読むのをやめます。読んだ内容は保存も送信もしません。この権限は、ユーザーが端末の設定画面で許可した場合だけ使えます。</li>
+                <li><strong>フォアグラウンドサービス（FOREGROUND_SERVICE・FOREGROUND_SERVICE_SPECIAL_USE）</strong>… 上記の使用状況の見張りを、その間だけ動かすために使用します（見張っている間は通知が出ます）。</li>
+                <li><strong>通知（POST_NOTIFICATIONS）</strong>… 設定を切っている間、「ON に戻す」ボタンの付いた通知を表示するために使用します。</li>
+                <li><strong>起動の完了の受信（RECEIVE_BOOT_COMPLETED）</strong>… 設定を切ったまま端末を再起動した場合に、切ったまま残った設定を戻す・通知を出し直すために使用します。</li>
+                <li><strong>インストール済みアプリの一覧</strong>… 対象アプリを選ぶ画面と、ホーム画面のウィジェットに表示するため、ホーム画面から起動できるアプリの一覧を読みます（すべてのアプリを読む権限 QUERY_ALL_PACKAGES は使いません）。一覧は端末内で表示に使うだけで、送信しません。</li>
+                <li><strong>インターネット（INTERNET）・ネットワーク状態の確認（ACCESS_NETWORK_STATE）</strong>… 下記の広告の取得と同意の確認にのみ使用します。</li>
+                <li><strong>広告 ID（com.google.android.gms.permission.AD_ID・ACCESS_ADSERVICES_AD_ID・ACCESS_ADSERVICES_ATTRIBUTION・ACCESS_ADSERVICES_TOPICS）</strong>… 下記の広告の配信と計測にのみ使用します。</li>
+                <li><strong>スリープの防止（WAKE_LOCK）</strong>… 広告 SDK が利用するライブラリが追加する権限です。本アプリ自身は使いません。</li>
+                <li><strong>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</strong>… 利用しているライブラリ（AndroidX）が、アプリ内の受信を他のアプリから守るために定義する、本アプリ専用の権限です。</li>
+            </ul>
+            <p>位置情報・連絡先・カメラ・マイク・電話・ストレージへのアクセス権限は求めません。</p>
+
+            <h2>4. 広告の配信について</h2>
+            <p>本アプリでは、無料提供および機能維持のため第三者配信の広告サービス「Google AdMob」を利用しています（メインの画面にバナー広告を表示します）。広告配信事業者は、ユーザーの興味に応じた広告を表示するために、クッキー（Cookie）や広告識別子（AAID など）を使用してデバイスに関する情報を収集する場合があります。Google AdMob の SDK は、広告の配信、分析、不正行為の防止のために、次の情報を Google に送信します。</p>
+            <ul>
+                <li>IP アドレス（おおよその地域の推定に使われることがあります）</li>
+                <li>アプリの起動、タップなどの操作</li>
+                <li>アプリと SDK の動作に関する診断情報（クラッシュの記録、起動にかかる時間、応答が止まる割合、電力の使用量など）</li>
+                <li>広告 ID、アプリセット ID などの端末やアカウントの識別子</li>
+            </ul>
+            <p>これらの情報に、氏名・メールアドレス・電話番号は含まれません。<strong>本アプリが、登録した対象アプリ、前面のアプリの名前、使用状況、設定の内容を AdMob に渡すことはありません。</strong></p>
+            <p>Google AdMob が収集する情報の詳細およびオプトアウト（情報の送信拒否）方法については、以下の Google のポリシーをご確認ください。</p>
+            <ul>
+                <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color); font-weight: 600;">Google 広告規約 とプライバシーポリシー</a></li>
+            </ul>
+            <p>本アプリは、Google 認定の同意管理プラットフォーム（UMP / User Messaging Platform）を使用しています。法令により広告の同意が必要な地域からご利用の場合、広告を読み込む前に同意の確認画面を表示し、<strong>その手続きが終わるまで広告 SDK の開始と広告の読み込みを行いません</strong>。同意の選び直しができる地域では、右上の「⋮」の「広告の同意を変える」からいつでも変更できます。</p>
+
+            <h2>5. 子どものプライバシー</h2>
+            <p>当開発者は、年齢を問わず個人情報を収集しません。13歳未満の児童から意図的に情報を収集することもありません。</p>
+
+            <h2>6. 免責事項</h2>
+            <p>本アプリは現状のまま提供するものであり、動作の正確性・完全性、不具合が生じないこと、対象アプリが必ず開けること、および切った設定が必ず元に戻ることを保証するものではありません。設定が戻っていない場合は、通知の「ON に戻す」または端末の設定画面から戻してください。本アプリの使用によって生じた不具合、操作ができなかったこと、データの紛失その他の損害について、当開発者は、当開発者の故意または重大な過失による場合を除き、責任を負いません。詳しくは<a href="terms.html" style="color: var(--primary-color); font-weight: 600;">利用規約</a>をご確認ください。</p>
+
+            <h2>7. プライバシーポリシーの変更</h2>
+            <p>当開発者は、法令の変更やアプリのアップデートに伴い、本ポリシーを改定することがあります。改定されたプライバシーポリシーは、本ページに掲載された時点から効力を生じるものとします。</p>
+
+            <h2>8. お問い合わせ先</h2>
+            <p>本ポリシーに関するご質問やお問い合わせは、以下までご連絡ください。</p>
+            <p>連絡先：<strong>hiro.ai.playground@gmail.com</strong></p>
+            <p style="font-size: 12px; color: #94A3B8; margin-top: 30px;">制定日：2026年12月14日 ／ 最終改定日：2026年12月14日</p>
+        </div>
+
+        <!-- site:footer -->
+<div class="sf" role="contentinfo"><div class="sf-links"><a href="index.html">ホーム</a><a href="index.html#apps">アプリ</a><a href="benefits.html">株主優待データベース</a><a href="tools.html">便利ツール</a><a href="ai-keys.html">AIキー取得ガイド</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="licenses.html">ライセンス</a><a href="mailto:hiro.ai.playground@gmail.com">お問い合わせ</a></div><div class="sf-copy">&copy; 2026 Hiro's AI Playground. All Rights Reserved.</div></div>
+<!-- /site:footer -->
+    </div>
+
+</body>
+</html>
