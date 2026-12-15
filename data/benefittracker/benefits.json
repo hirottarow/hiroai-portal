@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-15.1",
-  "updatedAt": "2026-12-15",
+  "dataVersion": "2026-12-16.1",
+  "updatedAt": "2026-12-16",
   "categories": [
     "外食",
     "小売",
@@ -16236,6 +16236,35 @@
       "formerNames": [
         "ジェイプロジェクト"
       ]
+    },
+    {
+      "company": "ジェイック",
+      "companyKana": "じぇいっく",
+      "title": "デジタルギフト",
+      "balance": 4000,
+      "category": "カタログ",
+      "ticker": "7073",
+      "usableStores": "デジタルギフト®の交換先から選択（Amazonギフトカード、Google Playギフトコード、Uber Eatsギフトカード、吉野家デジタルギフト、タリーズデジタルギフト、U-NEXTギフトコード など。交換先は予定で、変更される可能性あり）",
+      "description": "【基本情報】\n100株（1単元）以上で、1月末・7月末の年2回、各4,000円分のデジタルギフト（年間8,000円分）。2027年1月末の株主名簿から（2026年7月末まではQUOカード2,000円分）。\n\n【見て楽しくなる情報】\nAmazonギフトカードや食事券、お取り寄せのカードなど、交換先の一覧から好きなものを選べる。\n\n【お得情報】\n100株から対象。2027年1月末分から1回の金額が2,000円分から4,000円分に増えた。\n\n【裏技】\n受け取りは手続き制。郵送の「株主優待のご案内」を見て、所定のサイトで品目を選ぶ。選択期間を過ぎると手続きできない。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "100株以上・1月末と7月末の年2回、各4,000円分（2027年1月末基準から）。継続保有の条件は開示に記載なし。郵送の案内からWebで交換先を選ぶ。選択期限あり（日付と案内の発送時期は開示に記載なし）",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "1月末・7月末の各基準日ごとに4,000円分。継続保有の条件は開示に記載なし。2027年1月末の株主名簿から",
+      "auditedAt": "2026-12-16",
+      "auditScope": "券種・株数区分・金額・基準日・年回数・開始時期・受取方法・上場市場（会社のIRニュース掲載の 2026-12-15 株主優待制度の変更（拡充）に関するお知らせPDFで確認）。案内の発送時期・選択期限・継続保有条件は記載なし",
+      "auditSource": "official",
+      "sourceUrl": "https://ssl4.eir-parts.net/doc/7073/tdnet/2929659/00.pdf"
     }
   ],
   "siteOnly": [
@@ -16790,41 +16819,6 @@
       "auditScope": "基準日・株数・金額・年回数（公式ニュース原文）。発送月・継続保有条件は告知に記載なし",
       "auditSource": "official",
       "sourceUrl": "https://www.a-tm.co.jp/news/50362/"
-    },
-    {
-      "company": "ジェイック",
-      "companyKana": "じぇいっく",
-      "title": "QUOカード",
-      "balance": 2000,
-      "category": "その他",
-      "ticker": "7073",
-      "usableStores": "コンビニ、書店",
-      "description": "【基本情報】\n100株（1単元）以上で、7月末・1月末の年2回、各2,000円分のクオカード（年間4,000円分）。2025年7月末の株主名簿から開始。\n\n【見て楽しくなる情報】\n年2回、クオカードが届く。\n\n【お得情報】\n100株から対象で、継続保有の条件はない。\n\n【裏技】\n発送は基準日から3か月以内が目途。",
-      "rating": 3,
-      "unitPrice": 2000,
-      "balanceUnit": "円",
-      "quantityUnit": "枚",
-      "exchange": "東証",
-      "usageNotes": "100株以上・1月末と7月末の年2回、各クオカード2,000円分。基準日から3か月以内を目途に発送",
-      "siteGroup": "QUOカード",
-      "auditedAt": "2026-11-03",
-      "quo": {
-        "tiers": [
-          {
-            "minShares": 100,
-            "minHoldMonths": 0,
-            "amountYen": 2000,
-            "timesPerYear": 2
-          }
-        ],
-        "rightsMonths": "1,7",
-        "note": "基準日から3か月以内を目途に発送",
-        "auditedAt": "2026-11-03",
-        "auditScope": "株数区分・年回数・権利月・金額（公式IRページ原文）"
-      },
-      "auditScope": "基準日・株数・金額・年回数・発送時期（公式IRページで確認）",
-      "auditSource": "official",
-      "sourceUrl": "https://www.jaic-g.com/ir/benefit/"
     },
     {
       "company": "タマホーム",
