@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-16.1",
-  "updatedAt": "2026-12-16",
+  "dataVersion": "2026-12-17.1",
+  "updatedAt": "2026-12-17",
   "categories": [
     "外食",
     "小売",
@@ -16113,10 +16113,10 @@
       "quantityUnit": "枚",
       "exchange": "東証プライム",
       "usageNotes": "3月末・9月末基準、権利確定日から3か月以内を目途に贈呈。初回は2027年3月31日基準。割引の額・有効期限などの詳細は会社が確定次第知らせるとしている",
-      "auditedAt": "2026-12-15",
-      "auditScope": "優待内容・株数区分・基準日・贈呈時期・開始時期・上場市場（2026-12-14の適時開示PDFで確認。割引額と期限は未発表）",
+      "auditedAt": "2026-12-17",
+      "auditScope": "優待内容・株数区分・基準日・贈呈時期・開始時期・上場市場（会社サイト掲載の2026-12-14の適時開示PDFで確認。割引額と期限は未発表）",
       "auditSource": "official",
-      "sourceUrl": "",
+      "sourceUrl": "https://www.insource.co.jp/resource/pdf/ir/26121503.pdf",
       "tiers": [
         {
           "minShares": 100,
@@ -16265,6 +16265,181 @@
       "auditScope": "券種・株数区分・金額・基準日・年回数・開始時期・受取方法・上場市場（会社のIRニュース掲載の 2026-12-15 株主優待制度の変更（拡充）に関するお知らせPDFで確認）。案内の発送時期・選択期限・継続保有条件は記載なし",
       "auditSource": "official",
       "sourceUrl": "https://ssl4.eir-parts.net/doc/7073/tdnet/2929659/00.pdf"
+    },
+    {
+      "company": "星野リゾート・リート投資法人",
+      "companyKana": "ほしのりぞーとりーととうしほうじん ほしのりぞーと",
+      "title": "投資主専用プラン（2028年から宿泊10%割引）",
+      "balance": 1,
+      "category": "レジャー",
+      "ticker": "3287",
+      "usableStores": "星野リゾートが運営する国内の宿泊施設（一部の施設を除く）",
+      "description": "【基本情報】\n星野リゾートの施設に投資する REIT。2026年12月に投資主優待の新設を決めた。4月末と10月末の年2回。\n\n【もらえる条件】\n5口以上を持つ個人の投資主（法人は対象外）。初回は2027年4月末。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "公式サイトから予約する宿泊の優待（回数の制限と除外日なし・投資主本人の宿泊が必要・譲渡不可）。2027年7月下旬からは一部の施設の投資主専用プラン（割引率は施設により異なる）、2028年1月下旬からは公式サイトの全プラン10%割引に移る予定。予約できる期間は案内が届いた日から約6か月（初回は2028年1月末まで）。詳しい利用条件は2027年4月上旬までに公表予定",
+      "shipMonths": "1,7",
+      "auditedAt": "2026-12-17",
+      "auditScope": "優待内容・対象口数・基準日・案内時期・予約可能期間・利用条件（公式IRサイトの2026-12-15のお知らせPDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.hoshinoresorts-reit.com/ja/ir/unitholder.html",
+      "tiersNote": "5口以上の個人投資主が対象（口数による内容の差はなし）"
+    },
+    {
+      "company": "東プレ",
+      "companyKana": "とうぷれ",
+      "title": "グルメカタログ／クオカード",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "5975",
+      "usableStores": "株主優待サイトか専用はがきで選ぶグルメ商品（100株以上300株未満で3年未満はクオカード）",
+      "description": "【基本情報】\nプレス部品や定温物流の装置を作る東プレが2026年12月に再開を決めた優待。3月末の年1回。\n\n【もらえる条件】\n100株以上を1年以上継続保有。株数と保有年数で1,000円分から5,000円相当まで増える。初回は2027年3月末。",
+      "rating": 2,
+      "unitPrice": 1000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証プライム",
+      "usageNotes": "1年以上の継続保有が条件（9月末と3月末の株主名簿に同じ株主番号で3回以上）。100株以上300株未満で1年以上3年未満はクオカード1,000円分（申込不要・8月下旬から順次発送）。ほかはポイント（1ポイント=1円相当）で、株主優待サイトか専用はがきからグルメ商品1点と交換する（案内は6月下旬・申込は7月から2か月間・翌年度への繰り越し不可・複数の商品は選べない）",
+      "shipMonths": "6,8",
+      "auditedAt": "2026-12-17",
+      "auditScope": "優待内容・株数区分・継続保有の条件・基準日・案内と発送の時期・上場市場（公式IRの株主優待ページと適時開示・Q&AのPDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.topre.co.jp/ir/stock/yutai.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 1000,
+          "timesPerYear": 1,
+          "note": "クオカード"
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 60,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 12,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 36,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 60,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 60,
+          "amount": 5000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "1年以上の継続保有が条件。初回（2027年3月末）も特例なし"
+    },
+    {
+      "company": "イシン",
+      "companyKana": "いしん",
+      "title": "デジタルギフト",
+      "balance": 3000,
+      "category": "カタログ",
+      "ticker": "143A",
+      "usableStores": "デジタルギフトの交換先から選ぶ（Amazonギフトカードなど。交換先は変更される可能性あり）",
+      "description": "【基本情報】\n公民共創や HR などの事業を持つイシンが2026年12月に新設を決めた株主優待。3月末の年1回。\n\n【もらえる条件】\n200株以上を1年以上継続保有。初回の2027年3月末だけは保有期間を問わない。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証グロース",
+      "usageNotes": "3月末基準の年1回。200株以上を1年以上継続保有（3月末と9月末の株主名簿に同じ株主番号で3回以上連続）。初回（2027年3月末）だけは保有期間を問わない。基準日から3か月以内を目途に案内を郵送し、Webで交換先を選ぶ（例はAmazonギフトカード／Google Playギフトカード／QUOカードPay／dポイント／図書カードNEXT）。選択期間を過ぎると受け取れない（期間の日付は公式に記載なし）",
+      "shipMonths": "",
+      "auditedAt": "2026-12-17",
+      "auditScope": "優待内容・株数区分・継続保有の条件と初回の特例・基準日・発送時期・受取方法・上場市場（会社のIRニュース掲載の2026-12-16の適時開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS05114/cdb75146/c386/4e2d/8e82/297441d2ab59/140120261215596621.pdf",
+      "tiers": [
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1,
+          "validUntil": "2027-06",
+          "note": "初回（2027年3月末）だけは保有期間を問わない"
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "200株以上が対象。2028年からは1年以上の継続保有が条件"
+    },
+    {
+      "company": "ヤマト モビリティ & Mfg.",
+      "companyKana": "やまともびりてぃあんどえむえふじー やまともびりてぃあんどまにゅふぁくちゃりんぐ やまともびりてぃ",
+      "formerNames": [
+        "ヤマト・インダストリー",
+        "ヤマトインダストリー"
+      ],
+      "title": "創業90周年記念デジタルギフト（金額は基準日後に確定）",
+      "balance": 1,
+      "category": "カタログ",
+      "ticker": "7886",
+      "usableStores": "デジタルギフトの交換先から選ぶ（Amazonギフトカードなど。交換先は変更される可能性あり）",
+      "description": "【基本情報】\n樹脂成形と物流機器のヤマト モビリティ & Mfg. が創業90周年を記念して行う特別株主優待。総額500万円を対象の株主で分ける。\n\n【もらえる条件】\n2027年3月末に400株以上。",
+      "rating": 2,
+      "unitPrice": 1,
+      "balanceUnit": "回",
+      "quantityUnit": "回",
+      "exchange": "東証スタンダード",
+      "usageNotes": "2027年3月末基準の記念優待（翌年以降は未定）。総額500万円を口数で分ける方式で、400株以上1口・1,000株以上1.5口・5,000株以上2口。1口の額は株主数で変わり、基準日後に会社が開示する。案内は基準日から3か月以内を目途に郵送し、Webで受取先を選ぶ（例はAmazonギフトカード／Apple Gift Card／dポイント／吉野家デジタルギフト）。選択期間を過ぎると受け取れない",
+      "shipMonths": "",
+      "validUntil": "2027-06",
+      "auditedAt": "2026-12-17",
+      "auditScope": "優待内容・株数区分と口数・総額・基準日・発送時期・受取方法・上場市場（公式IRページの2026-12-14の適時開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.yamato-in.co.jp/ir/pdf/20261214.pdf",
+      "tiers": [
+        {
+          "minShares": 400,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "口数は400株以上1口・1,000株以上1.5口・5,000株以上2口"
+        }
+      ],
+      "tiersNote": "総額500万円を口数で分ける方式。1口の額は基準日後に確定。今回の記念優待"
     }
   ],
   "siteOnly": [
