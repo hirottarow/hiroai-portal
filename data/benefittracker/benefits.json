@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-19.1",
-  "updatedAt": "2026-12-19",
+  "dataVersion": "2026-12-20.1",
+  "updatedAt": "2026-12-20",
   "categories": [
     "外食",
     "小売",
@@ -16897,6 +16897,191 @@
         }
       ],
       "tiersNote": "100株以上300株未満1,000円分・300株以上5,000円分（1回あたり）"
+    },
+    {
+      "company": "ディップ",
+      "companyKana": "でぃっぷ",
+      "title": "オリジナルQUOカード",
+      "balance": 500,
+      "category": "その他",
+      "ticker": "2379",
+      "usableStores": "QUOカード加盟店",
+      "description": "【基本情報】\nディップ（2379）。毎年2月末・8月末を基準日に、100株以上で当社オリジナルのQUOカードを年2回。\n\n【お得情報】\n100株以上500株未満で500円相当、500株以上で1,000円相当（各回）。保有期間の条件は公式に記載なし。\n\n【2026-12-20 新規掲載】\n発送は2月末分が定時株主総会の終了後に期末配当金領収証と共に、8月末分が中間配当金領収証と共に予定。",
+      "rating": 3,
+      "unitPrice": 500,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "2月末・8月末基準の年2回。100株以上500株未満は500円相当、500株以上は1,000円相当のオリジナルQUOカード。2月末分は定時株主総会終了後に期末配当金領収証と共に、8月末分は中間配当金領収証と共に発送予定。保有期間の条件・具体的な発送月・上場市場は公式ページに記載なし",
+      "auditedAt": "2026-12-20",
+      "auditScope": "基準日・対象株数・区分と金額・優待品・贈呈時期の方法（公式IRの株主還元ページで確認。上場市場は未確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.dip-net.co.jp/ir/individual/return",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "100株以上500株未満500円・500株以上1,000円（各回。年2回）"
+    },
+    {
+      "company": "ARアドバンストテクノロジ",
+      "companyKana": "えーあーるあどばんすとてくのろじ",
+      "title": "Amazonギフトカード",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "5578",
+      "usableStores": "Amazon（Amazonギフトカード）",
+      "description": "【基本情報】\nARアドバンストテクノロジ（5578・東証グロース）。毎年2月末を基準日に、100株の株主へAmazonギフトカード1,000円分を年1回贈呈。\n\n【お得情報】\n1単元（100株）で一律1,000円分。保有期間の条件は公式に記載なし。\n\n【2026-12-20 新規掲載】\n発送は2月末権利分が5月予定（事務処理の都合で前後する場合あり）。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証グロース",
+      "usageNotes": "2月末基準の年1回。1単元（100株）以上でAmazonギフトカード1,000円分。5月に発送予定（事務処理の都合で前後する場合あり）。保有期間の条件は公式ページに記載なし",
+      "shipMonths": "5",
+      "auditedAt": "2026-12-20",
+      "auditScope": "基準日・対象株数・金額・優待品・贈呈時期・上場市場（公式IRの株主優待ページと株式情報ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://ari-jp.com/ir/stock/hospitality/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "100株以上一律1,000円分"
+    },
+    {
+      "company": "フュージョン",
+      "companyKana": "ふゅーじょん",
+      "title": "デジタルギフト",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "3977",
+      "usableStores": "Amazonギフトカード、Google Play ギフトコード、PayPayマネーライト、楽天ポイントギフト、QUOカードPay、dポイント、au PAY ギフトカード（WWFジャパンへの寄付も選べる）",
+      "description": "【基本情報】\nフュージョン（3977・札証アンビシャス）。毎年2月末を基準日に、100株以上でデジタルギフトを年1回。\n\n【お得情報】\n100株で1,000円相当、200株以上で2,000円相当。保有期間の条件は公式に記載なし。\n\n【見て楽しくなる情報】\nAmazonギフトカード・Google Play ギフトコード・PayPayマネーライト・楽天ポイントギフト・QUOカードPay・dポイント・au PAY ギフトカードから選べ、WWFジャパンへの寄付も選べる。\n\n【2026-12-20 新規掲載】\n発送は毎年5月下旬の予定。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "札証アンビシャス",
+      "usageNotes": "2月末基準の年1回。100株で1,000円相当、200株以上で2,000円相当のデジタルギフト。交換先は上記から選ぶ。毎年5月下旬に発送予定。保有期間の条件は公式ページに記載なし",
+      "shipMonths": "5",
+      "auditedAt": "2026-12-20",
+      "auditScope": "基準日・対象株数・区分と金額・交換先・贈呈時期・上場市場（公式IRの株主優待制度ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.fusion.co.jp/ir/for-investor/yuutai",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "100株1,000円・200株以上2,000円"
+    },
+    {
+      "company": "暁飯島工業",
+      "companyKana": "あかつきいいじまこうぎょう",
+      "title": "茨城県産品カタログギフト",
+      "balance": 4000,
+      "category": "カタログ",
+      "ticker": "1997",
+      "usableStores": "茨城県産品カタログギフト（カタログから選ぶ）",
+      "description": "【基本情報】\n暁飯島工業（1997・東証スタンダード）。毎年2月末を基準日に、300株（3単元）以上で茨城県産品カタログギフトを年1回。2026年2月末が初回基準日。\n\n【お得情報】\n300株以上1,000株未満で4,000円相当、1,000株以上5,000株未満で8,000円相当、5,000株以上で12,000円相当。保有期間の条件は公式に記載なし。\n\n【2026-12-20 新規掲載】\n株主名簿の住所宛に4月上旬頃「株主優待のご案内」を発送予定。根拠は会社サイトの導入のお知らせ（2025-09-29）。",
+      "rating": 3,
+      "unitPrice": 4000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証スタンダード",
+      "usageNotes": "2月末基準の年1回。300株（3単元）以上が対象。300株以上1,000株未満は4,000円相当・1,000株以上5,000株未満は8,000円相当・5,000株以上は12,000円相当の茨城県産品カタログギフト。4月上旬頃に「株主優待のご案内」を発送予定。保有期間の条件は公式に記載なし。2026年2月末が初回",
+      "shipMonths": "4",
+      "auditedAt": "2026-12-20",
+      "auditScope": "基準日・対象株数・区分と金額・優待品・案内の発送時期・上場市場（会社サイトの導入お知らせPDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.eazima.co.jp/wp-content/uploads/2025/09/%E6%A0%AA%E4%B8%BB%E5%84%AA%E5%BE%85%E5%88%B6%E5%BA%A6%E3%81%AE%E5%B0%8E%E5%85%A5%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+      "tiers": [
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 8000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 12000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "300株以上1,000株未満4,000円・1,000株以上5,000株未満8,000円・5,000株以上12,000円（カタログギフト）"
+    },
+    {
+      "company": "セイヒョー",
+      "companyKana": "せいひょー",
+      "title": "自社製品詰め合わせ（氷菓・アイスクリーム、和菓子等）",
+      "balance": 2000,
+      "category": "自社商品",
+      "ticker": "2872",
+      "usableStores": "自社製品（氷菓・アイスクリーム、和菓子等）の詰め合わせを郵送",
+      "description": "【基本情報】\nセイヒョー（2872・東証スタンダード）。氷菓・アイスクリーム・和菓子等の自社製品詰め合わせ。基準日は2027年2月末から毎年2月末に変更（それまでは8月末で、2026年8月末分が最後）。\n\n【お得情報】\n100株以上500株未満で2,000円相当、500株以上1,000株未満で3,000円相当、1,000株以上で4,000円相当。区分と内容は変更なし。保有期間の条件は公式に記載なし。\n\n【2026-12-20 新規掲載】\n贈呈時期は毎年5月〜6月（旧制度は10月〜11月）。2026-10-14 の変更のお知らせで確認。",
+      "rating": 3,
+      "unitPrice": 2000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証スタンダード",
+      "usageNotes": "2月末基準の年1回（2027年2月末基準から。それまでは8月末基準で、2026年8月末分が最後）。100株以上500株未満は2,000円相当・500株以上1,000株未満は3,000円相当・1,000株以上は4,000円相当の自社製品詰め合わせ。贈呈は5月〜6月予定（旧制度は10月〜11月）。保有期間の条件は公式に記載なし",
+      "shipMonths": "5,6",
+      "auditedAt": "2026-12-20",
+      "auditScope": "基準日（2027年2月末への変更）・株数区分・金額・優待品・贈呈時期・上場市場（公式IRページと2026-10-14のお知らせPDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.seihyo.co.jp/corporate/ir/stocks/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "100株以上500株未満2,000円・500株以上1,000株未満3,000円・1,000株以上4,000円（自社製品詰め合わせ）"
     }
   ],
   "siteOnly": [
