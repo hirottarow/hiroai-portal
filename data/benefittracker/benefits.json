@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-18.1",
-  "updatedAt": "2026-12-18",
+  "dataVersion": "2026-12-19.1",
+  "updatedAt": "2026-12-19",
   "categories": [
     "外食",
     "小売",
@@ -16543,6 +16543,360 @@
         }
       ],
       "tiersNote": "2027年3月31日基準の記念優待。100株以上500株未満1枚／500株以上1,000株未満2枚／1,000株以上4枚（1枚の定価5,500円）。翌年以降の実施は公式に記載なし"
+    },
+    {
+      "company": "ブロードエンタープライズ",
+      "companyKana": "ぶろーどえんたーぷらいず",
+      "title": "デジタルギフト（QUOカードも選択可）",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "4415",
+      "usableStores": "PayPayマネーライト、Amazonギフトカード、楽天ポイントギフト、dポイント、au PAYギフトカード、QUOカードPay、FamiPayギフト、WAON POINT、Visa eギフト vanilla、Google Playギフトコード、Uber Eatsギフトカード、すかいらーくご優待券、吉野家デジタルギフト、タリーズデジタルギフト、デジタルKFCカード、西松屋チェーンデジタルギフト、図書カードNEXT、TOHOシネマズ デジタルギフト、ビットコイン by bitFlyer、オリジナルQUOカード（交換先は予定で今後変更の可能性あり）",
+      "description": "【基本情報】\nクラウド型サービスを手がけるブロードエンタープライズの優待です。毎年6月末・12月末に100株以上で、デジタルギフト（電子マネー・ポイント・ギフト券などと交換できる）が年2回届きます。従来のオリジナルQUOカードも選べます。\n\n【お得情報】\n100株で年2,000円相当（1回1,000円）、200株で年4,000円相当、400株以上で年8,000円相当。保有期間の条件は公式ページに記載がありません。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "6月末・12月末基準の年2回。100株以上。6月末基準分は同年9月下旬まで、12月末基準分は翌年3月下旬までに発送予定。デジタルギフトを主体に進呈し、従来のオリジナルQUOカードも選べる。保有期間の条件は公式ページに記載なし",
+      "shipMonths": "3,9",
+      "auditedAt": "2026-12-19",
+      "auditScope": "基準日・対象株数・区分と金額・優待品と交換先・贈呈時期（公式IRの株主還元ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://broad-e.co.jp/ir/shareholderreturns/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 400,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "1回あたり1,000円・2,000円・4,000円相当（年間2,000円・4,000円・8,000円相当）"
+    },
+    {
+      "company": "アークコア",
+      "companyKana": "あーくこあ",
+      "title": "QUOカード",
+      "balance": 1000,
+      "category": "その他",
+      "ticker": "3384",
+      "usableStores": "QUOカード加盟店",
+      "description": "【基本情報】\nアークコアの優待です。毎年2月末に100株以上で、QUOカードが株主総会の招集通知に同封されて届きます。\n\n【お得情報】\n100株以上300株未満で1,000円分、300株以上で3,500円分。保有期間の条件は公式ページに記載がありません。",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "2月末基準の年1回。株主総会招集通知の発送時に同封。保有期間の条件・発送月は公式ページに記載なし",
+      "auditedAt": "2026-12-19",
+      "auditScope": "基準日・区分と金額・優待品・案内の方法（公式IRの株式情報ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://arkcore.co.jp/ir/shareholders-memo/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 3500,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "100株以上300株未満1,000円分・300株以上3,500円分"
+    },
+    {
+      "company": "アズ企画設計",
+      "companyKana": "あずきかくせっけい",
+      "title": "QUOカード",
+      "balance": 4000,
+      "category": "その他",
+      "ticker": "3490",
+      "usableStores": "QUOカード加盟店",
+      "description": "【基本情報】\nアズ企画設計の優待です。毎年2月末・8月末に、保有株数に応じたQUOカードが年2回届きます。現行は半年以上の継続保有が必要です。\n\n【お得情報】\n2027年2月末基準から、株式1→3の分割にあわせて優待が拡充されます。継続保有の条件がなくなり、100株（分割後）から2,000円分（1回）、900株以上で16,000円分（1回）になります。",
+      "rating": 3,
+      "unitPrice": 4000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "2月末・8月末基準の年2回（金額は1回あたり）。現行は半年以上の継続保有が必要で、区分の株数は株式分割（1→3株・効力発生2027年1月1日）前のもの。2027年2月末基準から分割後の株数で新しい区分になり継続保有の条件はなくなる。進呈は2月末分が5月中旬頃・8月末分が10月下旬〜11月上旬頃の予定",
+      "shipMonths": "5,10",
+      "auditedAt": "2026-12-19",
+      "auditScope": "現行と変更後の区分と金額・継続保有の条件・基準日・分割の日程・進呈時期・上場市場（公式IRの優待ページと、会社サイトにリンクされた2026-11-18の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.azplan.co.jp/irinfo/irstockinfo/iryutai/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 6,
+          "amount": 4000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 6,
+          "amount": 9000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 6,
+          "amount": 15000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "現行の表（株式分割前の株数）。2027年2月末基準から next の区分（分割後の株数）に切り替わる",
+      "next": {
+        "from": "2027-02",
+        "label": "2027年2月末基準から（株式1→3分割後の株数・継続保有の条件なし）",
+        "balance": 2000,
+        "unitPrice": 2000,
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 0,
+            "amount": 2000,
+            "timesPerYear": 2
+          },
+          {
+            "minShares": 300,
+            "minHoldMonths": 0,
+            "amount": 6000,
+            "timesPerYear": 2
+          },
+          {
+            "minShares": 600,
+            "minHoldMonths": 0,
+            "amount": 10000,
+            "timesPerYear": 2
+          },
+          {
+            "minShares": 900,
+            "minHoldMonths": 0,
+            "amount": 16000,
+            "timesPerYear": 2
+          }
+        ],
+        "tiersNote": "分割後の株数。100株以上300株未満2,000円・300株以上600株未満6,000円・600株以上900株未満10,000円・900株以上16,000円（1回あたり）"
+      }
+    },
+    {
+      "company": "リンクアンドモチベーション",
+      "companyKana": "りんくあんどもちべーしょん",
+      "title": "デジタルギフト",
+      "balance": 2750,
+      "category": "カタログ",
+      "ticker": "2170",
+      "usableStores": "QUOカード、PayPayマネーライト、QUOカードPay、dポイント、Amazonギフトカード、Google Playギフトコード、au PAY ギフトカード、プレイステーションストアチケット、図書カードNEXT、Huluチケット、U-NEXTギフトコード、ビットコイン、リップル、イーサリアム、ライトコイン（交換先の代表例で予定）",
+      "description": "【基本情報】\n組織開発を手がけるリンクアンドモチベーションの優待です。毎年6月末・12月末に1,000株以上を1年以上保有していると、デジタルギフト（電子マネー・ポイント・ギフト券・暗号資産などと交換できる）が年2回届きます。\n\n【お得情報】\n保有株数と保有期間が増えるほど額が増える仕組みで、2026年12月末の基準日から進呈額が従来より10%増額されます。1,000株で1回あたり2,750円分（1年超）〜11,000円分（5年超）。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "6月末・12月末基準の年2回（金額は1回あたり）。1,000株以上を1年以上保有が条件。保有期間は6月末・12月末の株主名簿に同一株主番号で連続して記載された回数で数える。2026年12月末基準の優待から10%増額（拡充前は1,000株・1年超2年未満で2,500円分／回）。発送月は公式のお知らせに記載なし",
+      "auditedAt": "2026-12-19",
+      "auditScope": "対象株数・保有期間ごとの金額（拡充前後の表は画像で確認）・保有期間の数え方・拡充の開始時期・交換先・上場市場（会社サイトの2026-08-10のお知らせPDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.lmi.ne.jp/news/release/detail.php?id=1210",
+      "tiers": [
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 2750,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 24,
+          "amount": 5500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 8250,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 60,
+          "amount": 11000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2500,
+          "minHoldMonths": 12,
+          "amount": 6875,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2500,
+          "minHoldMonths": 24,
+          "amount": 13750,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2500,
+          "minHoldMonths": 36,
+          "amount": 20625,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2500,
+          "minHoldMonths": 60,
+          "amount": 27500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 12,
+          "amount": 13750,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 24,
+          "amount": 27500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 36,
+          "amount": 41250,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 60,
+          "amount": 55000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 12,
+          "amount": 27500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 24,
+          "amount": 55000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 36,
+          "amount": 82500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 60,
+          "amount": 110000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 15000,
+          "minHoldMonths": 12,
+          "amount": 41250,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 15000,
+          "minHoldMonths": 24,
+          "amount": 82500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 15000,
+          "minHoldMonths": 36,
+          "amount": 123750,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 15000,
+          "minHoldMonths": 60,
+          "amount": 165000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 20000,
+          "minHoldMonths": 12,
+          "amount": 55000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 20000,
+          "minHoldMonths": 24,
+          "amount": 110000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 20000,
+          "minHoldMonths": 36,
+          "amount": 165000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 20000,
+          "minHoldMonths": 60,
+          "amount": 220000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "1,000株以上を1年以上保有が対象（表は拡充後・1回あたり）。区切りは公式の表の見出し（1年超2年未満・2年超3年未満・3年超5年未満・5年超）のとおりで、月数への換算（12・24・36・60か月）は目安"
+    },
+    {
+      "company": "アイキューブドシステムズ",
+      "companyKana": "あいきゅーぶどしすてむず",
+      "title": "デジタルギフト",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "4495",
+      "usableStores": "Amazonギフトカード、QUOカードPay、PayPayポイント、dポイント、au PAY ギフトカード、WAONポイントID、Pontaポイント コード、nanacoギフト、Apple Gift Card、EdyギフトID、Google Play ギフトコード、NET CASH、Uber ギフトカード、楽天ポイントギフトカード（交換先は予定で変更の可能性あり）",
+      "description": "【基本情報】\nクラウド型の端末管理を手がけるアイキューブドシステムズの優待です。2025年6月末から、毎年6月末・12月末に100株以上でデジタルギフト（ポイント・電子マネー・ギフト券などと交換できる）が届きます。\n\n【お得情報】\n100株以上300株未満で1回1,000円分、300株以上で1回5,000円分。継続保有の条件は開示に記載がありません。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証グロース",
+      "usageNotes": "6月末・12月末基準の年2回（金額は1回あたり）。100株以上。各基準日から3か月以内を目途に発送（6月末分は定時株主総会決議通知に同封）。郵送の「株主優待のご案内」に沿ってWEBで交換先を選ぶ。選択期間を過ぎると交換できない。継続保有の条件は開示に記載なし（2025-03-19 の導入時点の開示。その後の変更は未確認）",
+      "auditedAt": "2026-12-19",
+      "auditScope": "基準日・対象株数・区分と金額・交換先・選択方法・贈呈時期・上場市場（2025-03-19 の導入の適時開示PDFで確認。その後の変更は未確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250319/20250318595752.pdf",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "100株以上300株未満1,000円分・300株以上5,000円分（1回あたり）"
     }
   ],
   "siteOnly": [
