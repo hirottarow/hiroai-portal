@@ -76,6 +76,10 @@ APPS = [
         "pkg": "com.hiro.benefittracker", "privacy": "privacy_benefittracker.html",
         "status": "ok", "badge": "Google Play で配信中（日本）", "category": "FinanceApplication",
         "lead": "優待券・優待カード・優待ポイントの残高と期限を1つの画面で。期限が近づいたら通知でお知らせします。",
+        # 検索結果での出方を狙う語（株主優待・管理・アプリ・Android・期限・通知）に寄せた title/description（2026-12-20）。
+        # 本文の lead（index のカードにも出る）は変えず、title・meta description・og/twitter・JSON-LD だけに使う。
+        "seo_title": "株主優待管理アプリ BenefitTracker｜期限通知つき（Android）",
+        "seo_desc": "株主優待の優待券・優待カード・優待ポイントの残高と期限を管理する Android アプリ。期限が近づくと通知でお知らせ。主要銘柄の優待辞書から登録でき、バーコード・OCR読み取りやホーム画面ウィジェットにも対応（無料・広告表示あり）。",
         "feats": [
             ("confirmation_number", "残高と期限", "円・枚・点で管理。1枚使うごとにワンタップで減らせます。"),
             ("traffic", "期限を3色で", "緊急・注意・安全で一目で分かり、近づくと通知します。"),
@@ -378,8 +382,8 @@ def build_index():
 def build_app(a):
     slug = a["slug"]
     url = f"{BASE_URL}app-{slug}.html"
-    title = f'{a["name"]}（{a["sub"]}）| {SITE_NAME}'
-    desc = a["lead"]
+    title = a.get("seo_title") or f'{a["name"]}（{a["sub"]}）| {SITE_NAME}'
+    desc = a.get("seo_desc") or a["lead"]
     shots = shots_of(slug)
     jsonld = {
         "@context": "https://schema.org", "@type": "SoftwareApplication",
