@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-20.1",
-  "updatedAt": "2026-12-20",
+  "dataVersion": "2026-12-21.1",
+  "updatedAt": "2026-12-21",
   "categories": [
     "外食",
     "小売",
@@ -17082,6 +17082,51 @@
         }
       ],
       "tiersNote": "100株以上500株未満2,000円・500株以上1,000株未満3,000円・1,000株以上4,000円（自社製品詰め合わせ）"
+    },
+    {
+      "company": "マルゼン",
+      "companyKana": "まるぜん",
+      "title": "QUOカード／ジェフグルメカード",
+      "balance": 1000,
+      "category": "その他",
+      "ticker": "5982",
+      "usableStores": "クオカード加盟店、ジェフグルメカード加盟店",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "2月末・8月末基準の年2回。300株以上1,000株未満はQUOカード1,000円分（年間2,000円分）、1,000株以上10,000株未満はジェフグルメカード3,000円分（年間6,000円分）、10,000株以上はジェフグルメカード5,000円分（年間10,000円分）。2月末分は5月下旬・8月末分は11月上旬に発送。保有期間の条件・上場市場は公式ページに記載なし",
+      "shipMonths": "5,11",
+      "auditedAt": "2026-12-21",
+      "auditScope": "基準日・対象株数・区分と優待品・金額・発送時期（公式の株主優待ページで確認。上場市場は未確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.maruzen-kitchen.co.jp/ir/yuutai/",
+      "tiers": [
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2,
+          "note": "QUOカード1,000円分"
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 2,
+          "note": "ジェフグルメカード3,000円分"
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2,
+          "note": "ジェフグルメカード5,000円分"
+        }
+      ],
+      "tiersNote": "300株以上1,000株未満QUOカード1,000円分・1,000株以上10,000株未満ジェフグルメカード3,000円分・10,000株以上ジェフグルメカード5,000円分（各回。年2回）",
+      "description": "【基本情報】\n業務用厨房機器メーカー。2月末・8月末基準の年2回、300株以上の株主に優待カードを贈呈。300株以上1,000株未満はクオカード、1,000株以上はジェフグルメカード。\n\n【もらえる条件】\n300株以上1,000株未満でクオカード1,000円分（年間2,000円分）、1,000株以上10,000株未満でジェフグルメカード3,000円分（年間6,000円分）、10,000株以上でジェフグルメカード5,000円分（年間10,000円分）。2月末分は5月下旬・8月末分は11月上旬に発送。保有期間の条件は公式に記載なし。"
     }
   ],
   "siteOnly": [
@@ -20244,6 +20289,155 @@
       "auditScope": "基準日・株数区分・金額・継続保有の判定・贈呈時期・旧社名（公式IRページ・沿革で確認）",
       "auditSource": "official",
       "sourceUrl": "https://www.moresco.co.jp/ir/dividend.php"
+    },
+    {
+      "company": "コレックホールディングス",
+      "companyKana": "これっくほーるでぃんぐす",
+      "title": "QUOカード",
+      "balance": 1000,
+      "category": "その他",
+      "ticker": "6578",
+      "usableStores": "コンビニ、書店",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "2月末・8月末基準の年2回。100株以上でQUOカード1,000円分（年間2,000円分）。各基準日から3か月以内を目途に発送。2026年2月末基準から開始。保有期間の条件・具体的な発送月・上場市場は公式お知らせに記載なし",
+      "description": "【基本情報】\n株主優待のQUOカード。デジタルメディア・営業代行などの事業会社。\n\n【もらえる条件】\n2月末・8月末基準の年2回、100株以上。各回QUOカード1,000円分（年間2,000円分）。各基準日から3か月以内を目途に発送。2026年2月末基準から開始。",
+      "siteGroup": "QUOカード",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 0,
+            "amountYen": 1000,
+            "timesPerYear": 2
+          }
+        ],
+        "rightsMonths": "2,8",
+        "note": "2026年2月末基準から開始（2025-11-13のお知らせ）",
+        "auditedAt": "2026-12-21",
+        "auditScope": "株数区分・金額・年回数・権利月（会社サイトの導入お知らせ 2025-11-13 で確認）"
+      },
+      "auditedAt": "2026-12-21",
+      "auditScope": "基準日・対象株数・金額・優待品・発送時期の方法（会社サイトの導入お知らせ 2025-11-13 で確認。上場市場は未確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.correc.co.jp/news/6482/"
+    },
+    {
+      "company": "識学",
+      "companyKana": "しきがく",
+      "title": "QUOカード",
+      "balance": 5000,
+      "category": "その他",
+      "ticker": "7049",
+      "usableStores": "コンビニ、書店",
+      "rating": 3,
+      "unitPrice": 5000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証グロース",
+      "usageNotes": "2月末・8月末基準の年2回。200株（2単元）以上でQUOカード5,000円分（年間10,000円分）。2月末分は5月中旬・8月末分は11月中旬に発送（公式FAQ）。2月末分は定時株主総会招集通知に同封。優待は組織コンサルティング事業の業績成長を条件に継続する方針（2025-01-14開示）。100株は対象外。保有期間の条件は公式に記載なし",
+      "description": "【基本情報】\n組織コンサルティングの識学（東証グロース）の株主優待。QUOカード。\n\n【もらえる条件】\n2月末・8月末基準の年2回、200株（2単元）以上。各回QUOカード5,000円分（年間10,000円分）。2月末分は5月中旬・8月末分は11月中旬に発送。業績成長を条件に継続する方針。",
+      "siteGroup": "QUOカード",
+      "shipMonths": "5,11",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 200,
+            "minHoldMonths": 0,
+            "amountYen": 5000,
+            "timesPerYear": 2
+          }
+        ],
+        "rightsMonths": "2,8",
+        "note": "200株（2単元）以上のみ。100株は対象外。業績成長を条件に継続する方針（2025-01-14開示）",
+        "auditedAt": "2026-12-21",
+        "auditScope": "株数区分・金額・年回数・権利月（2025-01-14の開示PDFで確認）"
+      },
+      "auditedAt": "2026-12-21",
+      "auditScope": "基準日・対象株数・金額・優待品・発送時期・上場市場（会社の開示配信に置かれた2025-01-14の開示PDF・公式FAQ・株式情報ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS04672a/d811028f/2593/46c2/9ebf/2017d4117c86/140120250114550174.pdf"
+    },
+    {
+      "company": "中本パックス",
+      "companyKana": "なかもとぱっくす",
+      "title": "QUOカード",
+      "balance": 1000,
+      "category": "その他",
+      "ticker": "7811",
+      "usableStores": "コンビニ、書店",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "2月末基準の年1回。100株以上200株未満はQUOカード1,000円分、200株以上は2,000円分。毎年5月末頃の贈呈予定（2021年2月の拡充開示）。保有期間の条件は公式に記載なし",
+      "description": "【基本情報】\n食品包装材料などの中本パックス（東証スタンダード）の株主優待。QUOカード。\n\n【もらえる条件】\n2月末基準の年1回。100株以上200株未満は1,000円分、200株以上は2,000円分。毎年5月末頃に贈呈予定。",
+      "siteGroup": "QUOカード",
+      "shipMonths": "5",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 0,
+            "amountYen": 1000,
+            "timesPerYear": 1
+          },
+          {
+            "minShares": 200,
+            "minHoldMonths": 0,
+            "amountYen": 2000,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "2",
+        "note": "基準日の月は決算期（2月）と開示の適用時期（2021年2月末）から読み取り。開示は2021-02-08の変更（拡充）のお知らせ",
+        "auditedAt": "2026-12-21",
+        "auditScope": "株数区分・金額・年回数・贈呈時期（FAQからリンクされた2021-02-08の変更開示PDFで確認）"
+      },
+      "auditedAt": "2026-12-21",
+      "auditScope": "対象株数・区分と金額・優待品・贈呈時期・上場市場・決算期（IR の FAQ と、FAQ からリンクされた変更開示 PDF 2021-02-08 で確認。基準日の月は決算期（2月）と PDF の適用時期から読み取り）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.npacks.co.jp/ir/ir-faq/"
+    },
+    {
+      "company": "瑞光",
+      "companyKana": "ずいこう",
+      "title": "QUOカード",
+      "balance": 2000,
+      "category": "その他",
+      "ticker": "6279",
+      "usableStores": "コンビニ、書店",
+      "rating": 3,
+      "unitPrice": 2000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "2月20日基準の年1回。100株以上でQUOカード2,000円分。定時株主総会後に決議通知へ同封して5月下旬発送予定。2026年から標準デザインのカード（金額は同じ）。保有期間の条件・上場市場は公式ページに記載なし",
+      "description": "【基本情報】\n紙おむつ製造機メーカー瑞光の株主優待。QUOカード。\n\n【もらえる条件】\n2月20日基準の年1回、100株以上でQUOカード2,000円分。定時株主総会後に決議通知へ同封して5月下旬発送予定。2026年から標準デザインのカード。",
+      "siteGroup": "QUOカード",
+      "shipMonths": "5",
+      "quo": {
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 0,
+            "amountYen": 2000,
+            "timesPerYear": 1
+          }
+        ],
+        "rightsMonths": "2",
+        "note": "権利確定日は2月20日。2026年から標準デザインのカード（金額は同じ）",
+        "auditedAt": "2026-12-21",
+        "auditScope": "株数区分・金額・年回数・権利月（公式IRの株式情報ページで確認）"
+      },
+      "auditedAt": "2026-12-21",
+      "auditScope": "基準日・対象株数・金額・優待品・贈呈時期・2026年のデザイン変更（公式IRの株式情報ページで確認。上場市場は未確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.zuiko.co.jp/ir/stock_rating/"
     }
   ]
 }
