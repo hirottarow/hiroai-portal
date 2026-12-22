@@ -1,6 +1,6 @@
 # 優待辞書の確認日レポート（生成物・`scripts/build_benefits_pages.py` が書く）
 
-生成日: 2026-12-22 ／ 閾値: 最終確認から 180 日
+生成日: 2026-12-23 ／ 閾値: 最終確認から 180 日
 
 - 銘柄数: 389（templates 326・siteOnly 63）
 - 確認元が公式（`auditSource: official` かつ `sourceUrl` あり）: **389 件** ／ 二次情報: 0 件 ／ 未確認: 0 件
