@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-23.2",
-  "updatedAt": "2026-12-23",
+  "dataVersion": "2026-12-24.1",
+  "updatedAt": "2026-12-24",
   "categories": [
     "外食",
     "小売",
@@ -17552,6 +17552,286 @@
         }
       ],
       "tiersNote": "1,000株以上。1月31日の名簿に記録された株主が対象"
+    },
+    {
+      "company": "ムラキ",
+      "companyKana": "むらき",
+      "title": "ミニカー（設立70周年記念）",
+      "balance": 1,
+      "category": "その他",
+      "ticker": "7477",
+      "usableStores": "使う店はなし（ミニカー1台が届く品物の優待）",
+      "description": "【基本情報】\n全国のサービスステーションに商品を供給するムラキが、設立70周年を記念して行う優待です。2027年3月末の株主にミニカー1台を贈ります。\n\n【もらえる条件】\n2027年3月31日現在で100株以上。",
+      "rating": 2,
+      "unitPrice": 1,
+      "balanceUnit": "台",
+      "quantityUnit": "台",
+      "exchange": "東証スタンダード",
+      "usageNotes": "設立70周年の記念優待。開示にあるのは2027年3月31日基準の1回分のみ（100株以上・1人1台・翌年以降の実施は公式に記載なし）。発送時期と届け方は決まり次第会社のウェブサイトで発表。仕様は変わる場合がある",
+      "shipMonths": "",
+      "validUntil": "2027-12",
+      "auditedAt": "2026-12-24",
+      "auditScope": "基準日・対象株数・優待品・贈呈時期・上場市場（会社サイトの2026-12-23の適時開示PDFで確認・公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://muraki.jp/news/oshirase20261223_2.pdf"
+    },
+    {
+      "company": "ワールド",
+      "companyKana": "わーるど",
+      "title": "株主優待券",
+      "balance": 500,
+      "category": "小売",
+      "ticker": "3612",
+      "usableStores": "ワールドグループの店舗（一部除く）、ワールド オンラインストア、ワールド ファミリーセール会場",
+      "description": "【基本情報】\nアパレルなどのワールドの店舗と公式通販で使える優待券。2月末と8月末の年2回。\n\n【もらえる条件】\n100株以上を半年以上（基準日2回以上連続）。3年以上（7回以上連続）で金額が2倍。\n\n【注意】\nTSIホールディングスとの経営統合（2027年3月1日予定）で、公式が実施予定としているのは2027年2月末基準分まで。",
+      "rating": 3,
+      "unitPrice": 500,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "2月末基準分は5月下旬に届き翌年5月末まで、8月末基準分は11月上旬に届き翌年11月末まで。お釣りは出ない。通販はスクラッチを削ってコードを登録（削った券は店舗で使えない）。家族も使える。紛失の再発行なし。金額は連続で保有した株数で決まる。2027年2月25日に上場廃止予定（TSIと統合して持株会社を設立）。2027年2月末基準はこれまでと同じ内容の予定で、統合後の優待は未定",
+      "auditedAt": "2026-12-24",
+      "auditScope": "基準日・対象条件・株数区分・保有期間ごとの金額・使える店・発送時期・有効期限・経営統合と上場廃止の予定・上場市場（公式IRページと適時開示PDFで確認・公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://corp.world.co.jp/ir/stock/shareholder/",
+      "shipMonths": "5,11",
+      "validUntil": "2027-09",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 6,
+          "amount": 500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 6,
+          "amount": 1500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 6,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 6,
+          "amount": 10000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 6,
+          "amount": 25000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 36,
+          "amount": 3000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 36,
+          "amount": 10000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 20000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 36,
+          "amount": 50000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "半年以上の保有が条件。3年以上は2倍。2027年2月末基準が公式の実施予定の最後"
+    },
+    {
+      "company": "ヒマラヤ",
+      "companyKana": "ひまらや",
+      "title": "ヒマラヤポイント（未連携は値引券）",
+      "balance": 1000,
+      "category": "小売",
+      "ticker": "7514",
+      "usableStores": "ヒマラヤの店舗、ヒマラヤオンライン",
+      "description": "【基本情報】\nスポーツ用品店のヒマラヤの店舗と通販で使えるポイント（1ポイント=1円）。2月末と8月31日の年2回。\n\n【もらえる条件】\n100株以上。基準日までにヒマラヤメンバーズで株主番号を連携するとポイント、連携しないと1,000円値引券が届く。\n\n【記念優待】\n2027年2月末基準は創業50周年の追加分がある。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "ポイント",
+      "quantityUnit": "回",
+      "exchange": "東証スタンダード・名証プレミア",
+      "usageNotes": "8月31日基準分は10月中旬に付与（翌年11月30日まで）、2月末基準分は4月中旬に付与（翌年5月31日まで）。岐阜県の特産品などの限定品とも交換できる。株主番号の連携をしていない人は代わりに1,000円値引券（100株1枚・500株3枚・2,000株6枚・5,000株15枚・10,000株30枚。店頭のみで通販は不可・11月下旬と5月中旬に発送）。2027年2月末基準のみ創業50周年の記念分を追加（ポイントは100株以上・紙の券は300株以上。有効期限2028年5月31日）",
+      "auditedAt": "2026-12-24",
+      "auditScope": "基準日・株数区分・ポイントと値引券・付与と発送の時期・有効期限・使える店・記念優待・上場市場（公式IRページと2026-10-15の適時開示PDFで確認・公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.hmry.jp/ir/information/shareholder/",
+      "shipMonths": "4,10",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 0,
+          "amount": 30000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1,
+          "additive": true,
+          "validUntil": "2027-05",
+          "note": "創業50周年の記念分（2027年2月末基準のみ）"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 1,
+          "additive": true,
+          "validUntil": "2027-05",
+          "note": "創業50周年の記念分（2027年2月末基準のみ）"
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 1,
+          "additive": true,
+          "validUntil": "2027-05",
+          "note": "創業50周年の記念分（2027年2月末基準のみ）"
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 11000,
+          "timesPerYear": 1,
+          "additive": true,
+          "validUntil": "2027-05",
+          "note": "創業50周年の記念分（2027年2月末基準のみ）"
+        }
+      ],
+      "tiersNote": "ポイントの額（株主番号を連携した場合）"
+    },
+    {
+      "company": "近鉄百貨店",
+      "companyKana": "きんてつひゃっかてん",
+      "title": "お買物優待カード(10%割引)",
+      "balance": 1,
+      "category": "小売",
+      "ticker": "8244",
+      "usableStores": "あべのハルカス近鉄本店、上本町店、東大阪店、奈良店、橿原店、生駒店、和歌山店、草津店、四日市店、近鉄百貨店ネットショップ",
+      "description": "【基本情報】\n近鉄百貨店の店頭とネットショップで10%割引になるカード。2月末と8月末の年2回。\n\n【お得情報】\nレストラン街の10%割引券や駐車の無料延長券などのクーポン券も届く。\n\n【もらえる条件】\n100株以上。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "10%割引カード（金券ではない）。CD・DVD・書籍などは5%割引。利用限度額は有効期間内に店頭300万円・ネットショップ30万円（税別）。2月末基準分は5月中に届き11月30日まで、8月末基準分は11月中に届き翌年5月31日まで。他の優待やKIPSポイントと併用不可。商品券・たばこ・飲食などのサービス・一部ブランドは対象外。家族も使える。ネットショップはカード番号と株主番号の登録が必要",
+      "auditedAt": "2026-12-24",
+      "auditScope": "基準日・対象株数・割引率・利用限度額・使える店・除外品・送付時期・有効期間・併用・クーポン券・上場市場（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.d-kintetsu.co.jp/corporate/ir/stock/yutai.html",
+      "shipMonths": "5,11",
+      "tiersNote": "100株以上"
+    },
+    {
+      "company": "バロックジャパンリミテッド",
+      "companyKana": "ばろっくじゃぱんりみてっど ばろっくじゃぱん",
+      "title": "電子株主優待券(2,000円割引)",
+      "balance": 2000,
+      "category": "小売",
+      "ticker": "3548",
+      "usableStores": "バロックジャパンリミテッドの国内店舗（一部除く）、SHEL'TTER WEBSTORE",
+      "description": "【基本情報】\nアパレルのバロックジャパンリミテッドの国内店舗と公式通販で使える2,000円割引の電子優待券。2月末と8月31日の年2回。\n\n【もらえる条件】\n100株以上。500株以上は3年以上の継続保有で枚数が増える。",
+      "rating": 3,
+      "unitPrice": 2000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証プライム",
+      "usageNotes": "1枚2,000円割引（1枚1回・お釣りは出ない・セール品も可）。郵送される案内のQRコードから専用サイトで取得。8月31日基準分は11月下旬に届き12月1日〜5月31日、2月末基準分は5月下旬に届き6月1日〜11月30日。有効期限内の利用は1人最大13枚。通販で使うと送料無料。コードを表示した券は店舗で使えない",
+      "auditedAt": "2026-12-24",
+      "auditScope": "基準日・株数区分・継続保有・券の額と枚数・使える店・発送時期・有効期限・電子化・上場市場（公式IRページと2025-07-25の適時開示PDFで確認・公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.baroque-global.com/jp/ir/stock_detail/shareholders_incentive",
+      "shipMonths": "5,11",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 2,
+          "note": "8月末基準は2枚(4,000円分)・2月末基準は1枚(2,000円分)"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 12000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 26000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "3年以上の上乗せは500株以上。200株以上500株未満は8月末2枚・2月末1枚"
     }
   ],
   "siteOnly": [
