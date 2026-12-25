@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-25.1",
-  "updatedAt": "2026-12-25",
+  "dataVersion": "2026-12-26.1",
+  "updatedAt": "2026-12-26",
   "categories": [
     "外食",
     "小売",
@@ -17876,6 +17876,243 @@
       "auditScope": "基準日・対象株数・ポイント数・継続保有条件・進呈の時期・交換期限・上場市場（会社のIRニュースからリンクされた2026-12-16の開示PDFで確認）",
       "auditSource": "official",
       "sourceUrl": "https://ssl4.eir-parts.net/doc/9272/tdnet/2930442/00.pdf"
+    },
+    {
+      "company": "HUMAN MADE",
+      "companyKana": "ひゅーまんめいど",
+      "title": "株主限定オリジナルグッズ",
+      "balance": 1,
+      "category": "自社商品",
+      "ticker": "456A",
+      "usableStores": "使う店はなし（株主限定オリジナルグッズが届く品物の優待）",
+      "description": "【基本情報】\nHUMAN MADEの株主優待。毎年1月末基準で、100株以上を1年以上継続して持つ株主に、株主限定オリジナルグッズが贈られる。初回の2027年1月末は保有期間を問わない。\n\n【お得情報】\n初回の品は2028年の干支をモチーフにした手のひらサイズの張り子。3年以上の継続保有では複数のグッズから1つを選べる。\n\n【裏技】\n受注生産のため、4月の招集通知に同封される案内から期限内に申し込む必要がある。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "点",
+      "quantityUnit": "点",
+      "exchange": "東証グロース",
+      "usageNotes": "年1回（1月31日基準）。100株以上を1年以上継続保有（1月末と7月末の株主名簿に同じ株主番号で3回以上連続）。初回（2027年1月末）だけは保有期間を問わない。4月初旬の招集通知に同封の案内から特設サイト（またははがき）で申し込む。初回の申込期限は2027年5月末で送付は2027年11月下旬から（予定）。受注生産のため申し込まないと届かない。5年以上の内容は未定",
+      "shipMonths": "11",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 1,
+          "validUntil": "2027-12",
+          "note": "初回（2027年1月末）だけは保有期間を問わない"
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 1,
+          "timesPerYear": 1,
+          "note": "3年以上は複数のグッズから1つを選ぶ"
+        }
+      ],
+      "tiersNote": "100株以上・継続1年以上（初回を除く）",
+      "auditedAt": "2026-12-26",
+      "auditScope": "基準日・対象株数・継続保有条件・初回の特例・初回の品・申込期限・送付時期・上場市場（会社の開示PDF 2026-12-25と2026-09-11で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS04974/4771be05/47a8/4b5b/a0b4/d0d64f8f28cd/140120261224503149.pdf"
+    },
+    {
+      "company": "マブチモーター",
+      "companyKana": "まぶちもーたー",
+      "title": "電子ギフトポイント／ゆかりの品",
+      "balance": 500,
+      "category": "カタログ",
+      "ticker": "6592",
+      "usableStores": "電子ギフトポイント（400株未満）、ゆかりの品の配送または寄付（400株以上）",
+      "description": "【基本情報】\nマブチモーターの株主優待。毎年12月末基準で、株数と継続保有年数に応じて電子ギフトポイントか、ゆかりの地域の商品・寄付を選ぶ。800株未満は1年以上の継続保有が必要。\n\n【お得情報】\n100株でも1年以上の継続保有で500円分の電子ギフトポイントがもらえる。800株以上は1年未満でも2,000円相当が対象。\n\n【裏技】\n4,000株以上を3年以上継続して持つと8,000円相当になる。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "年1回（12月31日基準）。800株未満は1年以上の継続保有が必要（6月末と12月末の株主名簿に同じ株主番号で3回以上連続。3年以上は7回以上）。400株未満は電子ギフトポイント、400株以上は商品か社会貢献活動への寄付を選ぶ。2026年12月末基準分は2027年3月下旬に申込書類が届き、優待品は5月11日から順次発送。申込期限を過ぎると無効（期限の日付は公式に記載なし）",
+      "shipMonths": "3",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 500,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 12,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 400,
+          "minHoldMonths": 12,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 800,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 800,
+          "minHoldMonths": 12,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 4000,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 4000,
+          "minHoldMonths": 12,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 4000,
+          "minHoldMonths": 36,
+          "amount": 8000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "800株未満は継続1年以上が必要",
+      "auditedAt": "2026-12-26",
+      "auditScope": "基準日・株数区分・金額・継続保有条件・申込書類と優待品の発送時期・上場市場（公式IRページと2025-08-14の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.mabuchi-motor.co.jp/investor/stock/benefit.html"
+    },
+    {
+      "company": "船井総研ホールディングス",
+      "companyKana": "ふないそうけんほーるでぃんぐす",
+      "title": "プレミアム優待倶楽部ポイント",
+      "balance": 2000,
+      "category": "カタログ",
+      "ticker": "9757",
+      "usableStores": "プレミアム優待倶楽部（株主限定の特設サイトで各種商品やWILLsCoinと交換）",
+      "description": "【基本情報】\n船井総研ホールディングスの株主優待。毎年12月末に400株以上を持つ株主へ、株数に応じたポイント（1ポイント約1円相当）が進呈される。従来のQUOカードは廃止され、2026年12月末基準からこの形になった。\n\n【お得情報】\n2,500株以上で30,000ポイント。食品や家電などから選べる。\n\n【裏技】\n連続2回以上の継続保有があればポイントを繰り越して、最大2回分をまとめて交換できる。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "ポイント",
+      "quantityUnit": "回",
+      "exchange": "東証プライム",
+      "usageNotes": "年1回（12月末基準）。400株以上。案内は翌年2月中旬頃に発送（初回は2027年2月中旬予定）され、特設サイトに登録して交換する。繰越は毎年12月末の株主名簿に同じ株主番号で連続2回以上・400株以上の場合だけで、最大2回分まで。株主番号が変わると失効。交換期限の日付は公式に記載なし",
+      "shipMonths": "2",
+      "tiers": [
+        {
+          "minShares": 400,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 800,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1500,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2500,
+          "minHoldMonths": 0,
+          "amount": 30000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "400株以上。保有期間の条件なし（繰越には連続2回以上が必要）",
+      "auditedAt": "2026-12-26",
+      "auditScope": "基準日・株数区分・ポイント数・繰越条件・案内の発送時期・上場市場（公式IRページと2026-10-23の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://hd.funaisoken.co.jp/pages/ir-advantage"
+    },
+    {
+      "company": "静岡ガス",
+      "companyKana": "しずおかがす",
+      "title": "プレミアム優待倶楽部ポイント",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "9543",
+      "usableStores": "静岡ガスのプレミアム優待倶楽部（株主限定の特設サイトで商品と交換）",
+      "description": "【基本情報】\n静岡ガスの株主優待。毎年12月末に300株以上を持つ株主へ、株数と保有年数に応じたポイント（1ポイント1円相当）が進呈され、特設サイトで商品と交換する。\n\n【お得情報】\n3年以上の継続保有でポイントが増える。\n\n【裏技】\nポイントは翌年度へ繰り越せないが、WILLsCoinに交換すると合算や有効期限の延長ができる（保有2年未満は交換手数料あり）。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "ポイント",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "年1回（12月末基準）。300株以上。3年以上は会社の開示では12月末と6月末の株主名簿に同じ株主番号で連続7回以上（株主サイトの記載は12月末日のみ）。次年度への繰越は不可。2026年の申込期間は2026年3月3日から7月31日。WILLsCoinへの交換手数料は保有1年未満10%・2年未満5%・2年以上0%",
+      "shipMonths": "",
+      "tiers": [
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 36,
+          "amount": 1500,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 7000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 8000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 36,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 36,
+          "amount": 15000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "300株以上。3年以上で増額",
+      "auditedAt": "2026-12-26",
+      "auditScope": "基準日・株数区分・ポイント数・継続保有条件・繰越不可・申込期間（株主限定の特設サイトと2021-11-10の会社の開示PDFで区分とポイント数の一致を確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://shizuokagas.premium-yutaiclub.jp/program/"
     }
   ],
   "siteOnly": [
