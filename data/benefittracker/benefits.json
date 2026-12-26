@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-27.1",
+  "dataVersion": "2026-12-27.2",
   "updatedAt": "2026-12-27",
   "categories": [
     "外食",
@@ -18114,6 +18114,216 @@
       "auditScope": "基準日・株数区分・ポイント数・継続保有条件・繰越不可・申込期間（株主限定の特設サイトと2021-11-10の会社の開示PDFで区分とポイント数の一致を確認）",
       "auditSource": "official",
       "sourceUrl": "https://shizuokagas.premium-yutaiclub.jp/program/"
+    },
+    {
+      "company": "テイツー",
+      "companyKana": "てぃつー",
+      "title": "中古商品割引券",
+      "balance": 2000,
+      "category": "小売",
+      "ticker": "7610",
+      "usableStores": "古本市場、ふるいち、トレカパーク",
+      "description": "【基本情報】\n古本市場などを運営するテイツーの中古商品割引券。毎年2月末日に1,000株以上を持つ株主が対象。\n\n【もらえる条件】\n2,000株以上は1年以上の継続保有で増額される。",
+      "rating": 3,
+      "unitPrice": 500,
+      "balanceUnit": "円",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "500円割引券。中古商品の税込1,000円の買物につき1枚使える（1回の会計で複数枚可）。新品は対象外。BRAND OFF、TSUTAYA、ふるいちオンラインでは使えない。その他のサービス券・クーポン券と併用可。有効期限は翌年5月末まで",
+      "shipMonths": "5",
+      "auditedAt": "2026-12-27",
+      "auditScope": "株数区分・金額・継続保有の条件・有効期限・使える店／使えない店・併用・発送月（公式IR「株主優待」ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.tay2.co.jp/ir/kabushikijoho/04.html",
+      "tiers": [
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 12,
+          "amount": 6000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 12,
+          "amount": 16000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 12,
+          "amount": 40000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回。1,000株未満は対象外。継続保有1年以上は2月末日と8月末日の株主名簿に同じ株主番号で連続3回以上の記載"
+    },
+    {
+      "company": "買取王国",
+      "companyKana": "かいとりおうこく",
+      "title": "買物ポイント・買取30%アップ券",
+      "balance": 1000,
+      "category": "小売",
+      "ticker": "3181",
+      "usableStores": "買取王国",
+      "description": "【基本情報】\n総合リユースの買取王国の優待。毎年2月末日に100株以上を持つ株主へ、公式アプリの買物ポイントと買取金額30%アップ券が届く。\n\n【もらえる条件】\n3年以上の継続保有でポイントが1,000円分増える。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "ポイントは買取王国アプリに付与される（1,000ポイント=1,000円分相当）。別に買取金額30%アップ券が1枚届く（一部商材は対象外）。ポイントの付与方法の説明書と買取券は定時株主総会の招集通知の送付時に発送予定。有効期限は公式ページに記載なし",
+      "shipMonths": "",
+      "auditedAt": "2026-12-27",
+      "auditScope": "株数区分・ポイント額・継続保有の条件・買取券・届く時期（公式IR「株主優待」ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.okoku.co.jp/company/ir/benefit.php",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 4000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回。継続保有3年以上は100株以上で2月末と8月末の株主名簿に同じ株主番号で連続7回以上の記載。買取30%アップ券は株数にかかわらず1枚"
+    },
+    {
+      "company": "井筒屋",
+      "companyKana": "いづつや",
+      "title": "株主お買物優待券（7%割引）",
+      "balance": 10,
+      "category": "小売",
+      "ticker": "8260",
+      "usableStores": "井筒屋",
+      "description": "【基本情報】\n北九州の百貨店・井筒屋の買物優待券。2月末日と8月末日に100株以上を持つ株主が対象。\n\n【お得情報】\n井筒屋オンラインでも株主向けの7%割引がある。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "7%割引券（金券ではない）。現金による本体価格2,000円以上の買物1回につき1枚（井筒屋商品券・井筒屋ギフトカード・全国百貨店共通商品券・百貨店ギフトカードでの支払いも可）。対象は本店と山口店とサテライトショップ。一部の品目・ブランド・売場と値引き済みの商品は対象外。友の会券やウィズカードとは併用不可。株主本人の署名が必要。有効期限は2月末基準分が11月30日・8月末基準分が翌年5月31日。井筒屋オンラインは優待券を使わず株主番号の入力で7%割引（クレジットカード1回払いのみ）",
+      "shipMonths": "",
+      "auditedAt": "2026-12-27",
+      "auditScope": "株数区分・枚数・割引率・基準日・有効期限・支払方法・対象外・併用・使える店（公式IR「株主優待制度」ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "http://corp.izutsuya.co.jp/ir/yutai/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 10,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 20,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 30,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 50,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2月末・8月末基準の年2回。金券ではなく枚数で持つため単価は1"
+    },
+    {
+      "company": "タカキュー",
+      "companyKana": "たかきゅー",
+      "title": "株主優待券",
+      "balance": 6000,
+      "category": "小売",
+      "ticker": "8166",
+      "usableStores": "タカキュー",
+      "description": "【基本情報】\n衣料品のタカキューの買物優待券。毎年2月末日に500株以上を持つ株主が対象。\n\n【もらえる条件】\n5年以上の継続保有で増額される。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "実店舗用の優待券（タカキューオンラインショップでは使えない）。有効期限は券の表面に記載。1枚の額面は公式ページに記載なし",
+      "shipMonths": "",
+      "auditedAt": "2026-12-27",
+      "auditScope": "株数区分・金額・継続保有の条件・基準日・送付時期（公式の株式情報ページ）。オンライン不可は公式通販の商品購入案内で確認",
+      "auditSource": "official",
+      "sourceUrl": "https://online.taka-q.jp/shop/pages/ir.aspx",
+      "tiers": [
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 60,
+          "amount": 7000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 12000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 60,
+          "amount": 14000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回・5月の株主総会後に郵送予定。500株未満は対象外。継続保有5年以上は500株以上で2月末と8月末の株主名簿に同じ株主番号が連続11回"
     }
   ],
   "siteOnly": [
