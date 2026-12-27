@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-27.2",
-  "updatedAt": "2026-12-27",
+  "dataVersion": "2026-12-28.1",
+  "updatedAt": "2026-12-28",
   "categories": [
     "外食",
     "小売",
@@ -18324,6 +18324,211 @@
         }
       ],
       "tiersNote": "2月末基準の年1回・5月の株主総会後に郵送予定。500株未満は対象外。継続保有5年以上は500株以上で2月末と8月末の株主名簿に同じ株主番号が連続11回"
+    },
+    {
+      "company": "GENDA",
+      "companyKana": "じぇんだ",
+      "title": "株主優待ポイント",
+      "balance": 2000,
+      "category": "レジャー",
+      "ticker": "9166",
+      "usableStores": "GiGO（クレーンゲームのみ）、カラオケBanBan",
+      "description": "【基本情報】\nアミューズメント施設GiGOやカラオケBanBanを運営するGENDA。毎年1月末と7月末の100株以上の株主のうち、6か月以上続けて持つ人に優待ポイントを年2回進呈。\n\n【使い道】\nGiGOとカラオケBanBanのクーポン券か、お酒・ポップコーン・レモネードなどの商品に交換できる。\n\n【予定】\n2027年1月末の基準日の分（2027年5月1日進呈）からポイントが1.5倍になる。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "ポイント",
+      "quantityUnit": "回",
+      "exchange": "東証グロース",
+      "usageNotes": "同じ株主番号で1月末と7月末に2回以上続けて100株以上が条件。専用アプリでクーポンや商品に交換する。GiGOはクレーンゲームだけで1日1,000ポイントまで（海外店舗・オンラインクレーン・無人店舗は対象外）。カラオケBanBanは上限なし（お釣りなし）。1ポイント＝1円相当。有効期限は使用開始日から6か月（開示の例では5月進呈分は10月31日まで・11月進呈分は翌年4月30日まで）。第三者への譲渡は禁止",
+      "shipMonths": "4,10",
+      "auditedAt": "2026-12-28",
+      "auditScope": "基準日・株数区分・ポイント数・継続保有の条件・案内の送付時期・有効期限・利用先（公式IRページ。ポイント表は画像で確認）・2027年の増額（2026-08-17 の開示PDFで確認）・上場市場",
+      "auditSource": "official",
+      "sourceUrl": "https://genda.jp/ir/stock/shbenefits/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 6,
+          "amount": 2000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 6,
+          "amount": 6000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 6,
+          "amount": 10000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "1月末・7月末の年2回。6か月以上の継続保有（2回連続）が条件",
+      "next": {
+        "from": "2027-01",
+        "balance": 3000,
+        "tiers": [
+          {
+            "minShares": 100,
+            "minHoldMonths": 6,
+            "amount": 3000,
+            "timesPerYear": 2
+          },
+          {
+            "minShares": 300,
+            "minHoldMonths": 6,
+            "amount": 9000,
+            "timesPerYear": 2
+          },
+          {
+            "minShares": 500,
+            "minHoldMonths": 6,
+            "amount": 15000,
+            "timesPerYear": 2
+          }
+        ],
+        "tiersNote": "2027年1月末の基準日（2027年5月1日進呈）から1.5倍。6か月以上の継続保有（2回連続）が条件"
+      }
+    },
+    {
+      "company": "TKP",
+      "companyKana": "てぃーけーぴー",
+      "title": "株主優待券（宿泊・飲食）",
+      "balance": 10000,
+      "category": "レジャー",
+      "ticker": "3479",
+      "usableStores": "ISHINOYA熱海、石のや伊豆長岡、ISHINOYA別府、レクトーレ、ベイサイドホテル アジュール竹芝（ほか対象施設は公式ページの一覧）",
+      "description": "【基本情報】\n貸会議室やホテルを運営するTKP。毎年2月末の100株以上の株主に、グループのホテル・レストランなどで使える優待券を年1回進呈。\n\n【お得情報】\n100株で1,000円券10枚。500株以上は1万円券が加わり、4,000株以上では合計20万円分。\n\n【注意】\n宿泊などは公式サイトか電話の直接予約に限るなど、施設ごとに利用条件がある。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "100株は1,000円券10枚。500株以上は1万円券が追加される。2026年贈呈分の有効期間は2026年6月1日〜2027年2月28日。旅行予約サイト・旅行代理店・グルメサイト経由の予約には使えない。予約の要否は施設ごとに違う。裏面に氏名を記入して精算時に渡す",
+      "shipMonths": "5",
+      "auditedAt": "2026-12-28",
+      "auditScope": "基準日・株数区分・券の枚数と額面・贈呈時期・有効期間・対象施設・利用条件（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.tkp.jp/ir/stock/benefit.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 30000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 50000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 100000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 4000,
+          "minHoldMonths": 0,
+          "amount": 200000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回。定時株主総会の招集ご通知（5月開催予定の総会）に同封"
+    },
+    {
+      "company": "パルグループホールディングス",
+      "companyKana": "ぱるぐるーぷほーるでぃんぐす ぱるぐるーぷ",
+      "title": "宿泊割引券（50％割引）",
+      "balance": 2,
+      "category": "レジャー",
+      "ticker": "2726",
+      "usableStores": "くろしお想、鬼怒川温泉ホテル、鬼怒川金谷ホテル、SETRE NARAMACHI",
+      "description": "【基本情報】\n衣料品や雑貨のパルグループ。毎年2月末の100株以上の株主に、4つの宿泊施設で使える優待割引券を年1回進呈。\n\n【お得情報】\n宿泊基本プラン料金が50％割引になる。100株で2枚、1,000株以上で10枚。\n\n【注意】\n衣料品の買物には使えない。12月31日から1月2日は対象外。",
+      "rating": 3,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証プライム",
+      "usageNotes": "1枚で1泊4名まで・2枚同時で1泊8名まで（3枚以上の同時利用は不可）。利用期間は6月1日から翌年5月31日。12月31日・1月1日・2日は対象外。特別料理や追加の飲食などは割引の対象外。事前に施設へ問い合わせて予約し、チェックイン時に券を出す。有償での譲渡は禁止。鬼怒川温泉ホテルは2027年1月〜7月末頃の改装工事で泊まれる客室が減る（2026-12-03 のお知らせ）",
+      "shipMonths": "",
+      "auditedAt": "2026-12-28",
+      "auditScope": "基準日・株数区分と枚数・利用期間・対象施設・利用条件（公式の株主優待ページで確認）・鬼怒川温泉ホテルの改装（2026-12-03・12-07 のお知らせ）・上場市場（同開示PDF）。発送時期は記載なし",
+      "auditSource": "official",
+      "sourceUrl": "https://www.palgroup.holdings/company/complimentary",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 4,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 6,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 10,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回。50％割引の宿泊割引券の枚数"
+    },
+    {
+      "company": "ユナイテッド＆コレクティブ",
+      "companyKana": "ゆないてっどあんどこれくてぃぶ",
+      "title": "お食事ご優待券（電子チケット）",
+      "balance": 5000,
+      "category": "外食",
+      "ticker": "3557",
+      "usableStores": "てけてけ、the 3rd Burger（ほか当社運営店舗）",
+      "description": "【基本情報】\n居酒屋「てけてけ」やthe 3rd Burgerを運営するユナイテッド＆コレクティブ。毎年2月末と8月末の100株以上の株主に、食事優待券（電子チケット）を年2回進呈。\n\n【お得情報】\n100株で年間10,000円相当、300株以上で年間30,000円相当。\n\n【注意】\n2026年12月1日から、会計1,000円（税込）ごとに500円券1枚までになった。",
+      "rating": 3,
+      "unitPrice": 500,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証グロース",
+      "usageNotes": "500円券の電子チケットでスマートフォンが必要。会計金額1,000円（税込）ごとに1枚まで（2026年12月1日から）・お釣りなし。有効期限は5月末発送分が翌年5月末まで・11月末発送分が翌年11月末まで。モバイルオーダーやデリバリーには使えない。てけてけ西新宿店の朝食営業は対象外。有償譲渡は禁止",
+      "shipMonths": "5,11",
+      "auditedAt": "2026-12-28",
+      "auditScope": "基準日・株数区分・金額・発送時期・有効期限・利用条件（公式IRページ）・利用枚数の制限と上場市場（2026-04-14 の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://ir.united-collective.co.jp/stock/yutai/",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2月末・8月末の年2回。100株は各5,000円相当・300株以上は各15,000円相当"
     }
   ],
   "siteOnly": [
