@@ -6,6 +6,8 @@ build_benefits_pages.py（銘柄ページ）の両方がここを使う。
 prefix はページから見たサイト直下への相対パス（直下のページは ""、benefits/ の中は "../"）。
 """
 
+import re
+
 from site_icons import icon
 
 BASE_URL = "https://hirottarow.github.io/hiroai-portal/"
@@ -37,6 +39,23 @@ HEADER_END = "<!-- /site:header -->"
 FOOTER_BEGIN = "<!-- site:footer -->"
 FOOTER_END = "<!-- /site:footer -->"
 CSS_MARK = "<!-- site:css -->"
+
+# 閲覧数を数える Cloudflare Web Analytics の1行（正本はここ）。token は公開ページに載る値で、鍵ではない。
+# 配信ソフトで開きっぱなしにする tool-japan-map-display.html と、Search Console の確認用ファイルには入れない
+ANALYTICS = (
+    "<!-- Cloudflare Web Analytics -->"
+    "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+    "data-cf-beacon='{\"token\": \"1aefec831eae4ef6b5810483034fb781\"}'></script>"
+    "<!-- End Cloudflare Web Analytics -->"
+)
+ANALYTICS_RE = re.compile(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", re.S)
+
+
+def with_analytics(page):
+    """</body> の直前に計測の1行を置く。すでにあれば今の1行に置き換える（何度掛けても同じ）。"""
+    if ANALYTICS_RE.search(page):
+        return ANALYTICS_RE.sub(lambda m: ANALYTICS, page, count=1)
+    return page.replace("</body>", ANALYTICS + "\n</body>", 1)
 
 
 def css_link(prefix=""):

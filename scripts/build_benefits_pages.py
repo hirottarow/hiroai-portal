@@ -17,7 +17,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from site_common import css_link, header_html, footer_html  # noqa: E402  共通ヘッダー・フッター（正本）
+from site_common import css_link, header_html, footer_html, with_analytics  # noqa: E402  共通ヘッダー・フッター（正本）
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(ROOT, "data", "benefittracker", "benefits.json")
@@ -579,12 +579,12 @@ def write_pages(items, quo_items, updated_at):
         path = os.path.join(BENEFITS_DIR, fname)
         content = build_page(t, updated_at, is_site_only=is_site_only)
         with open(path, "w", encoding="utf-8", newline="\n") as f:
-            f.write(content)
+            f.write(with_analytics(content))
         written.add(fname)
 
     quo_path = os.path.join(BENEFITS_DIR, QUO_FILENAME)
     with open(quo_path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(build_quo_page(quo_items, updated_at))
+        f.write(with_analytics(build_quo_page(quo_items, updated_at)))
     written.add(QUO_FILENAME)
 
     stale = existing - written

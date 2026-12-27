@@ -21,7 +21,7 @@ import os
 import re
 
 from site_common import BASE_URL, SITE_NAME, CONTACT, css_link, header_html, footer_html, \
-    HEADER_BEGIN, HEADER_END, FOOTER_BEGIN, FOOTER_END, CSS_MARK
+    HEADER_BEGIN, HEADER_END, FOOTER_BEGIN, FOOTER_END, CSS_MARK, with_analytics
 from site_icons import icon
 
 try:
@@ -537,11 +537,11 @@ def build_licenses():
 
 def write(name, text):
     with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="\n") as f:
-        f.write(text)
+        f.write(with_analytics(text))
 
 
 def inject(path):
-    """既存ページに共通の CSS・ヘッダー・フッターを差し込む（目印で囲むので何度流しても同じ）。"""
+    """既存ページに共通の CSS・ヘッダー・フッター・閲覧数の計測を差し込む（目印で囲むので何度流しても同じ）。"""
     name = os.path.basename(path)
     with open(path, encoding="utf-8") as f:
         s = f.read()
@@ -567,6 +567,8 @@ def inject(path):
             s = re.sub(pat, lambda m: ftr, s, count=1, flags=re.S)
         else:
             s = s.replace("</body>", ftr + "\n</body>", 1)
+
+    s = with_analytics(s)
 
     if s != orig:
         with open(path, "w", encoding="utf-8", newline="") as f:
