@@ -632,6 +632,7 @@
     (function () {
         var DATA_URL = 'data/benefittracker/benefits.json';
         var allTemplates = [];
+        var allSiteOnly = [];
         var updatedAt = '';
         var activeCategory = 'すべて';
         var searchEl = document.getElementById('search');
@@ -644,18 +645,26 @@
             return { on: '★'.repeat(on), off: '★'.repeat(5 - on) };
         }
 
+        // 全角の英数字・半角カナでも当たるよう、検索する言葉と探す先の両方に掛ける
+        function fold(s) {
+            return String(s || '').normalize('NFKC').toLowerCase();
+        }
+
+        // 絞り込みと言葉の両方に合うか。優待と QUOカード(siteOnly)で同じ条件を使う
+        function matches(t, q) {
+            var matchCat = activeCategory === 'すべて' || (t.category || 'その他') === activeCategory;
+            if (!matchCat) return false;
+            if (!q) return true;
+            // formerNames: 旧社名でも引けるように（2026-09-26。例: 上新電機 → Joshin）
+            var former = Array.isArray(t.formerNames) ? t.formerNames.join(' ') : '';
+            var hay = fold([t.company, former, t.ticker, t.title, t.usableStores, t.description].join('\n'));
+            return hay.indexOf(q) !== -1;
+        }
+
         function render() {
-            var q = (searchEl.value || '').trim().toLowerCase();
-            var items = allTemplates.filter(function (t) {
-                var matchCat = activeCategory === 'すべて' || (t.category || 'その他') === activeCategory;
-                if (!matchCat) return false;
-                if (!q) return true;
-                // formerNames: 旧社名でも引けるように（2026-09-26。例: 上新電機 → Joshin）
-                var former = Array.isArray(t.formerNames) ? t.formerNames.join(' ') : '';
-                var hay = [t.company, former, t.ticker, t.title, t.usableStores, t.description]
-                    .join('\n').toLowerCase();
-                return hay.indexOf(q) !== -1;
-            });
+            var q = fold(searchEl.value).trim();
+            var items = allTemplates.filter(function (t) { return matches(t, q); });
+            var sideItems = allSiteOnly.filter(function (t) { return matches(t, q); });
 
             items.sort(function (a, b) {
                 var r = (b.rating || 0) - (a.rating || 0);
@@ -663,15 +672,23 @@
                 return String(a.ticker).localeCompare(String(b.ticker));
             });
 
-            metaEl.textContent = items.length + ' 件を表示（全 ' + allTemplates.length + ' 銘柄' +
-                (updatedAt ? ' ／ データ更新日: ' + updatedAt : '') + '）';
+            var updated = updatedAt ? ' ／ データ更新日: ' + updatedAt : '';
+            if (q || activeCategory !== 'すべて') {
+                metaEl.textContent = '優待 ' + items.length + '件・QUOカードなど ' + sideItems.length +
+                    '件を表示（全 ' + (allTemplates.length + allSiteOnly.length) + ' 銘柄' + updated + '）';
+            } else {
+                metaEl.textContent = items.length + ' 件を表示（全 ' + allTemplates.length + ' 銘柄' + updated + '）';
+            }
+            renderSiteOnly(sideItems);
 
             listEl.textContent = '';
             if (items.length === 0) {
-                var empty = document.createElement('div');
-                empty.className = 'status';
-                empty.textContent = '該当する銘柄がありません';
-                listEl.appendChild(empty);
+                if (sideItems.length === 0) {
+                    var empty = document.createElement('div');
+                    empty.className = 'status';
+                    empty.textContent = '該当する銘柄がありません';
+                    listEl.appendChild(empty);
+                }
                 return;
             }
 
@@ -770,8 +787,9 @@
         // 現在は QUOカードそのものが優待品のもの（期限がなく、発行元以外の店で使えるため
         // 残高・期限の管理対象にならない）。
         function renderSiteOnly(items) {
-            if (!items.length) return;
             var section = document.getElementById('site-only');
+            section.hidden = !items.length;
+            if (!items.length) return;
             var titleEl = document.getElementById('site-only-title');
             var listEl2 = document.getElementById('site-only-list');
             var group = items[0].siteGroup || 'そのほか';
@@ -812,7 +830,6 @@
                 frag.appendChild(item);
             });
             listEl2.appendChild(frag);
-            section.hidden = false;
         }
 
         fetch(DATA_URL, { cache: 'no-cache' })
@@ -822,10 +839,10 @@
             })
             .then(function (data) {
                 allTemplates = data.templates || [];
+                allSiteOnly = data.siteOnly || [];
                 updatedAt = data.updatedAt || '';
                 buildChips();
                 render();
-                renderSiteOnly(data.siteOnly || []);
             })
             .catch(function (err) {
                 listEl.textContent = '';

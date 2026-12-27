@@ -330,6 +330,11 @@ def validate(text):
         errors.add(1, "-", "トップレベルがオブジェクトではありません")
         return errors
 
+    # Markdown の太字記号はサイトでもアプリでもそのまま表示される（2026-12-28）
+    for line, row in enumerate(text.split("\n"), 1):
+        if "**" in row:
+            errors.add(line, "-", "'**' は使わない（画面にそのまま出る）")
+
     # トップレベルの必須項目
     if "schemaVersion" not in data or not is_int(data.get("schemaVersion")):
         errors.add(1, "-", "schemaVersion が欠落、または数値ではありません")

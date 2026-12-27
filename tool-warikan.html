@@ -122,6 +122,12 @@
 
         .checkbox-field input { width: 18px; height: 18px; }
 
+        .field input[aria-invalid="true"] { border-color: #B3261E; }
+        .field select:disabled { background-color: #EFEAE3; color: #9E9085; cursor: not-allowed; }
+        .field-error { font-size: 12px; color: #B3261E; margin-top: 6px; }
+        .field-row + .field-error { margin: -14px 0 20px; }
+        .field-hint { font-size: 12px; color: #7E7066; margin-top: 6px; }
+
         .result {
             background-color: #F5EFE7;
             border-radius: 12px;
@@ -191,6 +197,7 @@
             <div class="field">
                 <label for="total">合計金額(円)</label>
                 <input type="number" id="total" value="10000" min="0">
+                <p class="field-error" id="totalError" hidden>金額は0以上の整数を入れてください</p>
             </div>
 
             <div class="field-row">
@@ -207,6 +214,7 @@
                     </select>
                 </div>
             </div>
+            <p class="field-error" id="peopleError" hidden>人数は1以上の整数を入れてください</p>
 
             <div class="field">
                 <label for="rounding">端数処理</label>
@@ -215,6 +223,7 @@
                     <option value="floor">切り捨て(全員同額・不足分が出ることがある)</option>
                     <option value="round">四捨五入(全員同額)</option>
                 </select>
+                <p class="field-hint" id="roundingHint" hidden>幹事が端数を負担する時は切り捨てです</p>
             </div>
 
             <label class="checkbox-field">
@@ -253,16 +262,61 @@
             return rounded * unit;
         }
 
+        // min 以上の整数ならその値、違えば null（空欄・小数・マイナス）
+        function readInteger(el, min) {
+            const n = el.value === '' ? NaN : Number(el.value);
+            return Number.isInteger(n) && n >= min ? n + 0 : null;
+        }
+
+        function showError(el, messageId, invalid) {
+            el.setAttribute('aria-invalid', String(invalid));
+            document.getElementById(messageId).hidden = !invalid;
+        }
+
+        // 幹事負担の時は切り捨て固定。端数処理は選べなくし、外したら元の選択に戻す
+        const floorOption = roundingEl.querySelector('option[value="floor"]');
+        const floorLabel = floorOption.textContent;
+        let savedRounding = null;
+        function syncRounding() {
+            const fixed = organizerEl.checked;
+            if (fixed && savedRounding === null) {
+                savedRounding = roundingEl.value;
+                roundingEl.value = 'floor';
+            } else if (!fixed && savedRounding !== null) {
+                roundingEl.value = savedRounding;
+                savedRounding = null;
+            }
+            floorOption.textContent = fixed ? '切り捨て' : floorLabel;
+            roundingEl.disabled = fixed;
+            document.getElementById('roundingHint').hidden = !fixed;
+        }
+
         function calculate() {
-            const total = Math.max(0, parseFloat(totalEl.value) || 0);
-            const people = Math.max(1, parseInt(peopleEl.value, 10) || 1);
+            syncRounding();
+
+            const total = readInteger(totalEl, 0);
+            const people = readInteger(peopleEl, 1);
+            showError(totalEl, 'totalError', total === null);
+            showError(peopleEl, 'peopleError', people === null);
+            resultEl.hidden = total === null || people === null;
+            if (resultEl.hidden) {
+                resultEl.innerHTML = '';
+                return;
+            }
+
             const unit = parseInt(unitEl.value, 10);
             const mode = roundingEl.value;
             const organizerPays = organizerEl.checked;
 
             if (organizerPays) {
                 const others = people - 1;
-                const perOther = others > 0 ? roundToUnit(total / people, unit, 'floor') : 0;
+                if (others === 0) {
+                    resultEl.innerHTML = `
+                        <div class="result-row main"><span class="label">幹事の負担額</span><span class="value">${yen(total)}</span></div>
+                    `;
+                    return;
+                }
+                const perOther = roundToUnit(total / people, unit, 'floor');
                 const organizerAmount = total - perOther * others;
                 resultEl.innerHTML = `
                     <div class="result-row main"><span class="label">幹事以外 一人あたり</span><span class="value">${yen(perOther)}</span></div>

@@ -221,10 +221,26 @@
         const genkoCount = document.getElementById('genkoCount');
         const clearBtn = document.getElementById('clearBtn');
 
+        const segmenter = window.Intl && Intl.Segmenter
+            ? new Intl.Segmenter('ja', { granularity: 'grapheme' })
+            : null;
+
+        // 見た目の1文字ずつに分ける。半角の濁点・半濁点(ﾞﾟ)は1文字分の幅を持つので別に数える。
+        // Intl.Segmenter が無いブラウザではコードポイントで数える
+        function characters(text) {
+            if (!segmenter) return [...text];
+            const result = [];
+            for (const { segment } of segmenter.segment(text)) {
+                result.push(...segment.split(/(?=[ﾞﾟ])/));
+            }
+            return result;
+        }
+
         function update() {
             const text = textEl.value;
-            const total = [...text].length;
-            const noSpace = [...text.replace(/[\s　]/g, '')].length;
+            const chars = characters(text);
+            const total = chars.length;
+            const noSpace = chars.filter(c => !/^[\s　]+$/.test(c)).length;
             const lines = text === '' ? 0 : text.split('\n').length;
             const genko = total === 0 ? 0 : Math.ceil(total / 400);
 
