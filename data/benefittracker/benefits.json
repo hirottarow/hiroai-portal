@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-29.1",
+  "dataVersion": "2026-12-29.2",
   "updatedAt": "2026-12-29",
   "categories": [
     "外食",
@@ -18557,6 +18557,225 @@
         }
       ],
       "tiersNote": "2月末・8月末の年2回。100株は各5,000円相当・300株以上は各15,000円相当"
+    },
+    {
+      "company": "ベステラ",
+      "companyKana": "べすてら",
+      "title": "QUOカード（500株以上はプレミアム優待ポイントも）",
+      "balance": 5000,
+      "category": "その他",
+      "ticker": "1433",
+      "usableStores": "コンビニ、書店、専用サイト（500株以上のポイント）",
+      "description": "プラント解体のベステラの優待。1月末に100株以上でQUOカード5,000円分。500株以上は保有株数に応じた優待ポイントも付く。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円相当",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "auditedAt": "2026-12-29",
+      "auditScope": "株数区分・QUOカード額・ポイント表・基準日・繰越・上場市場（公式IRページと適時開示で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.besterra.co.jp/ir/stock/dividend.html",
+      "usageNotes": "基準日は1月末の年1回。QUOカード5,000円分は2027年1月末基準から（贈呈時期は公式に記載なし）。500株以上のプレミアム優待ポイントは3月上旬に案内（予定）で、株主限定サイトで商品に交換する。ポイントは同一株主番号で翌年1月末にも500株以上なら1回だけ繰り越せる",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 8000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 800,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 900,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 35000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 0,
+          "amount": 45000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "500株以上はQUOカード5,000円分とプレミアム優待ポイントの合計（1ポイント約1円）"
+    },
+    {
+      "company": "ツインバード",
+      "companyKana": "ついんばーど",
+      "title": "株主優待クーポン",
+      "balance": 2000,
+      "category": "自社商品",
+      "ticker": "6897",
+      "usableStores": "ツインバード株主優待特設サイト",
+      "description": "家電のツインバードの優待。2月末に100株以上で、株主優待特設サイトの商品購入に使えるクーポン。1年超の継続保有で額が増える。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "auditedAt": "2026-12-29",
+      "auditScope": "株数区分・金額・継続保有・基準日・利用先・併用不可・発送時期（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.twinbird.jp/ir/shareholder/",
+      "shipMonths": "5",
+      "usageNotes": "基準日は2月末の年1回・5月下旬頃発送。株主優待特設サイトでのみ使え、他のサービス券や割引とは併用できない。1年超の継続保有は2月末と8月末の株主名簿に同じ株主番号で3回以上連続の記載。有効期限は公式に記載なし",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 6000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 12,
+          "amount": 12000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 5000,
+          "minHoldMonths": 12,
+          "amount": 20000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 12,
+          "amount": 30000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "継続1年以下は株数にかかわらず2,000円"
+    },
+    {
+      "company": "ジーイエット",
+      "companyKana": "じーいえっと まっくはうす",
+      "formerNames": [
+        "マックハウス"
+      ],
+      "title": "株主ご優待券",
+      "balance": 1000,
+      "category": "小売",
+      "ticker": "7603",
+      "usableStores": "マックハウス、Mac-House、Blueberry、NAVY、GOOD Crew、coen、コーエン",
+      "description": "旧マックハウスのジーイエットの優待。2月末と8月末に100株以上で店舗用の優待券と、通販サイト専用の割引券が届く。3年以上の継続保有で店舗用が増える。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "auditedAt": "2026-12-29",
+      "auditScope": "株数区分・金額・継続保有・基準日・利用先・割引券の条件（公式IRページで確認・区分表は画像で確認）・コーエン店舗の追加（2026-07-10 適時開示）",
+      "auditSource": "official",
+      "sourceUrl": "https://gyet.co.jp/ir/stocks/",
+      "usageNotes": "基準日は2月末と8月末の年2回。店舗用の優待券はマックハウス各業態の店舗とコーエンの店舗（2026年8月末基準から）で使える。別に通販サイト専用の割引券5,000円分が届き、マックハウス公式オンラインストアで3,000円以上の買い物で1,000円引き（1回の買い物で1枚）。8月末基準分は11月発送（2月末分の発送時期と有効期限は公式に記載なし）",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 1000,
+          "timesPerYear": 2,
+          "additive": true,
+          "note": "3年以上（7回連続）で店舗用を1,000円追加"
+        }
+      ],
+      "tiersNote": "金額は店舗用の優待券。通販専用の割引券は別"
+    },
+    {
+      "company": "ワイズテーブルコーポレーション",
+      "companyKana": "わいずてーぶる",
+      "title": "株主ご優待券",
+      "balance": 5000,
+      "category": "外食",
+      "ticker": "2798",
+      "usableStores": "XEX、SALVATORE CUOMO、サルヴァトーレ クオモ、OSTERIA SALVATORE、Tavernetta Salvatore、PIZZA SALVATORE CUOMO、とんかつ＆焼鳥 An、てんぷら山の上、Paul Bassett、PIZZERIA MANCINI、A destra、伊太利亜市場 BAR、こけこっこ、ぎおん 刀、肉と牡蠣 市場、レストラン ヒルトップ（直営店のみ）",
+      "description": "XEXやサルヴァトーレ クオモのワイズテーブルコーポレーションの優待。2月末と8月末に100株以上で直営店の食事に使える1,000円券。5枚でギフトとの引き換えもできる。",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "auditedAt": "2026-12-29",
+      "auditScope": "株数区分・枚数・有効期限・発送時期・ギフト引換・長期優待・利用店舗・上場市場（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.ystable.co.jp/corporate/ir/yutai.html",
+      "shipMonths": "5,11",
+      "usageNotes": "2月末基準分は5月下旬発送で6月1日〜11月末まで、8月末基準分は11月下旬発送で12月1日〜翌年5月末まで有効。直営店のみ・お釣りなし。店舗で使う代わりに優待券5枚でギフト1点と引き換えられる（期限を過ぎた返送は無効）。100株以上を3年以上（7回連続）保有すると、2月末基準で会計10％割引の会員証（6月1日から1年間有効）が年1回届く",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "3年以上の保有で会計10％割引の会員証も"
     }
   ],
   "siteOnly": [

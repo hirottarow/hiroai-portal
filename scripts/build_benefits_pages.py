@@ -43,7 +43,8 @@ STATIC_LIST_END = "<!-- END STATIC BENEFIT LIST -->"
 EXCLUDE_FROM_TOP_SITEMAP = {"tool-japan-map-display.html"}
 EXCLUDE_PATTERNS = (re.compile(r"^google[0-9a-f]+\.html$"),)
 
-QUO_KEYWORDS = ("QUO", "クオ")
+# 「クオ」だけだと店名（サルヴァトーレ クオモ・クオリタ）まで拾うので、券の名前の形で見る（2026-12-29）
+QUO_KEYWORDS = ("QUO", "クオカード", "クオ・カード")
 
 
 STALE_DAYS = 180          # 確認日からこれを超えた銘柄は「古い可能性」を出し、AUDIT.md に載せる

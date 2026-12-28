@@ -215,7 +215,7 @@ QUOカードは**有効期限が無く、発行元と関係のないコンビニ
 
 **QUOカード（クオカード）そのものが優待品の銘柄は `siteOnly` に置き、`templates` には入れない**（理由は上）。
 `siteOnly` に置いた銘柄は、生成スクリプトが個別ページ `benefits/<ticker>.html`（バナー文言だけ「優待辞書には未収録」）・
-`benefits/quo.html`（QUOカード優待の比較表。`title`/`usableStores` に「QUO」「クオ」を含む `templates` 側の銘柄も入る）・
+`benefits/quo.html`（QUOカード優待の比較表。`title`/`usableStores` に「QUO」「クオカード」「クオ・カード」を含む `templates` 側の銘柄も入る）・
 一覧・`sitemap.xml` に出す。足し方はスキル `benefit-audit`。
 
 ## 同梱スナップショット
