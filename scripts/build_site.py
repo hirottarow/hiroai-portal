@@ -40,6 +40,8 @@ APPS = [
         "pkg": "com.hiroai.diywoodcalculator", "privacy": "privacy_diy_wood.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "パーツの長さと本数を入れるだけ。木材をいちばん無駄なく切る木取り図を自動で計算します。",
+        "seo_title": "木取り図アプリ DIY Wood Calculator｜板取りを自動計算（Android）",
+        "seo_desc": "木取り図・板取りを自動計算する Android アプリ DIY Wood Calculator。2×4・1×4 や登録した長さの木材に、必要な長さと本数を入れると、端材を抑えた切り出し方を表示します（無料・広告表示あり）。",
         "feats": [
             ("carpenter", "木取り図を自動計算", "端材（余り）が最小になる切り出し方を瞬時に出します。"),
             ("balance", "歩留まり優先／カット数優先", "目的に合わせて計算の方針を選べます。"),
@@ -56,6 +58,8 @@ APPS = [
         "pkg": "com.hiroai.launchlog", "privacy": "privacy_launchlog.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "増えたアプリを台帳で整理。連続起動（ストリーク）と、定期的に開くタイミングをまとめて管理します。",
+        "seo_title": "アプリ整理・ログインボーナス管理 LaunchLog｜連続起動を記録（Android）",
+        "seo_desc": "増えたアプリを台帳で整理して起動する Android アプリ LaunchLog。ログインボーナスやポイ活アプリの連続起動日数を数え、次の回収までのカウントダウン、ウィジェット、通知にも対応（無料・広告表示あり）。",
         "feats": [
             ("rocket_launch", "台帳からすぐ起動", "検索やタブ分けで、目的のアプリをすぐ開けます。"),
             ("local_fire_department", "連続起動を数える", "ログインボーナスや習慣化に。長く開いていない「幽霊アプリ」も抽出します。"),
@@ -76,7 +80,8 @@ APPS = [
         "pkg": "com.hiro.benefittracker", "privacy": "privacy_benefittracker.html",
         "status": "ok", "badge": "Google Play で配信中（日本）", "category": "FinanceApplication",
         "lead": "優待券・優待カード・優待ポイントの残高と期限を1つの画面で。期限が近づいたら通知でお知らせします。",
-        # 検索結果での出方を狙う語（株主優待・管理・アプリ・Android・期限・通知）に寄せた title/description（2026-12-20）。
+        # 検索結果での出方を狙う語に寄せた title/description（全アプリ共通の型「用途の言葉＋アプリ名｜特徴（Android）」。
+        # ここは 2026-12-20、ほかの9本は 2026-12-28）。説明の無料・広告は今のアプリの実際に合わせる。
         # 本文の lead（index のカードにも出る）は変えず、title・meta description・og/twitter・JSON-LD だけに使う。
         "seo_title": "株主優待管理アプリ BenefitTracker｜期限通知つき（Android）",
         "seo_desc": "株主優待の優待券・優待カード・優待ポイントの残高と期限を管理する Android アプリ。期限が近づくと通知でお知らせ。主要銘柄の優待辞書から登録でき、バーコード・OCR読み取りやホーム画面ウィジェットにも対応（無料・広告表示あり）。",
@@ -101,6 +106,8 @@ APPS = [
         "pkg": "com.hiroai.designforge", "privacy": "privacy_designforge.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "DesignApplication",
         "lead": "色・書体・余白の「正解」を DESIGN.md 1枚に。AI にも人にも、同じデザインを渡せます。",
+        "seo_title": "DESIGN.md 作成アプリ DesignForge｜配色・書体・余白を1枚に（Android）",
+        "seo_desc": "色・書体・余白などのデザインの決まりを DESIGN.md 1枚にまとめる Android アプリ DesignForge。プレビューとコントラスト判定で確かめて、コピー・共有・保存できます（無料・広告表示あり）。",
         "feats": [
             ("tune", "8項目から自動で導く", "14色・7段階の書体・角丸・余白・部品スタイルまで。"),
             ("visibility", "ライブプレビュー", "見出し・ボタン・カード・入力欄に、その場で反映されます。"),
@@ -120,6 +127,8 @@ APPS = [
         "pkg": "com.hiroai.tsugicopi", "privacy": "privacy_tsugicopi.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "用意した文を上から順に1タップでコピー。最前面の小窓から送るので、配信やチャットの画面を離れずに次の一言を出せます。",
+        "seo_title": "定型文を順番にコピーするアプリ つぎコピ｜小窓から1タップ（Android）",
+        "seo_desc": "定型文を順番にコピーする Android アプリ つぎコピ。用意した文を上から順に1タップでコピー。最前面の小窓から送れるので、配信やチャットの画面を離れずに次の一言を出せます（無料・広告表示あり）。",
         "feats": [
             ("format_list_numbered", "順番・ランダム・重複なし", "出す順番を先に決めておき、当日は送るだけ。"),
             ("grid_view", "6つのスロット", "枠ごとにグループを割り当て。使い切ると次のグループへ。"),
@@ -140,6 +149,8 @@ APPS = [
         "pkg": "com.hiroai.otonavi", "privacy": "privacy_otonavi.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "MultimediaApplication",
         "lead": "声・BGM・効果音を1つずつ測って音量バランスを合わせるメーター。次からは目標線に合わせるだけです。",
+        "seo_title": "音量バランスメーター 音ナビ｜配信・録音の声とBGMを測る（Android）",
+        "seo_desc": "配信・録音の音量バランスを合わせる Android アプリ 音ナビ。声・BGM・効果音を1つずつ測り、良い音量を目標に登録すれば、次からは目標線に合わせるだけ（無料・広告表示あり）。",
         "feats": [
             ("volume_up", "出る音を直接測る", "端末が再生している音を測るので、音量つまみやミュートに左右されません。"),
             ("mic", "入る音も測れる", "マイクやミキサー・オーディオインターフェース経由の音にも対応。"),
@@ -160,6 +171,8 @@ APPS = [
         "pkg": "com.hiroai.bluetoothnumpad", "privacy": "privacy_bluetoothnumpad.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "スマホを Bluetooth キーボードに。テンキーの無いノートパソコンへ、半角の数字をそのまま打ち込めます。",
+        "seo_title": "スマホをテンキーにするアプリ NumDeck｜Bluetoothで半角数字（Android）",
+        "seo_desc": "スマホを Bluetooth テンキー・キーボードにする Android アプリ NumDeck。テンキーの無いノートパソコンに半角の数字を打ち込めます。電卓・トラックパッドも。パソコン側のアプリは不要（無料・広告表示あり）。",
         "feats": [
             ("dialpad", "全角にならない数字", "日本語入力がオンのままでも、半角の数字が入ります。"),
             ("lightbulb", "NumLock を実測", "パソコンのランプ情報を読み取り、キーの表示も自動で切り替えます。"),
@@ -181,6 +194,8 @@ APPS = [
         "pkg": "com.hiroai.btdeviceshelf", "privacy": "privacy_connectshelf.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "イヤホンや車がどこで切れたかを覚えておく相棒アプリ。置き忘れても、最後の場所を地図で開けます。",
+        "seo_title": "Bluetoothイヤホンの置き忘れ対策 ConnectShelf｜切れた場所を記録（Android）",
+        "seo_desc": "イヤホンや車の Bluetooth がどこで切れたかを記録する Android アプリ ConnectShelf。置き忘れても最後の場所を地図で開けます（記録は初期オフ）。電池残量の通知やアプリ棚も（無料・広告表示あり）。",
         "feats": [
             ("location_on", "切れた場所を記録", "接続が切れた瞬間の場所を1回だけ記録。地図アプリで開けます（初期はオフ）。"),
             ("battery_full", "バッテリー残量", "接続中の機器の残量を表示し、下回ったら通知します。"),
@@ -199,6 +214,8 @@ APPS = [
         "pkg": "com.hiroai.notipop", "privacy": "privacy_notipop.html",
         "status": "ok", "badge": "Google Play で配信中", "category": "UtilitiesApplication",
         "lead": "選んだアプリに通知が来たら、そのアイコンを画面の端に浮かべます。タップで通知の先をすぐ開けます。",
+        "seo_title": "通知をアイコンで浮かべるアプリ NotiPop｜タップで通知の先を開く（Android）",
+        "seo_desc": "選んだアプリに通知が来ると、そのアイコンを画面の端に浮かべる Android アプリ NotiPop。タップすると通知の先がすぐ開きます。通知の本文や送信者は読みません（無料・広告表示あり）。",
         "feats": [
             ("picture_in_picture", "端に浮かぶアイコン", "通知が届くとアイコンが画面の端から出てきて、少しして端に戻ります。"),
             ("visibility", "端から半分だけ覗く", "戻った後も覗いているので、どのアプリから通知が来ているかがひと目で分かります。"),
@@ -219,6 +236,8 @@ APPS = [
         "pkg": "com.hiroai.flowclicker", "privacy": "privacy_flowclicker.html",
         "status": "wip", "badge": "クローズドテスト中", "category": "UtilitiesApplication",
         "lead": "次に押す所と残り秒数が見えるオートクリッカー。毎日の決まった画面操作を手順にしてまかせられます。",
+        "seo_title": "見えるオートクリッカー フロークリッカー｜Android・クローズドテスト中",
+        "seo_desc": "次に押す所と残り秒数が見える Android 向けオートクリッカー、フロークリッカー。いまはクローズドテスト中で、一般公開前です。無料で、広告はアプリ別の再生リストを使う時だけです。",
         "feats": [
             ("visibility", "次に押す所が見える", "押す位置の印と、あと何秒で押すかのカウントダウン。"),
             ("view_agenda", "ブロックで手順を組む", "タップ・長押し・スワイプ・なぞり・待ち・アプリの起動を並べます。"),

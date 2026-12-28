@@ -7,7 +7,11 @@ push 前に必ず実行すること:
     python scripts/build_benefits_pages.py
 
 標準ライブラリのみ使用。何度流しても同じ入力からは同じ出力になる(冪等)。
+
+銘柄ページと QUO 一覧は、「データ更新日」の日付しか違わない時は書き換えない（2026-12-28）。
+sitemap の lastmod は中身が変わったページだけ今日の日付になり、ほかは前の sitemap の日付が残る。
 """
+import datetime
 import glob
 import html
 import json
@@ -159,6 +163,42 @@ def git_lastmod(relpath):
         capture_output=True, text=True, cwd=ROOT,
     ).stdout.strip()
     return out or None
+
+
+UPDATED_LINE_RE = re.compile(r'(<div class="updated">データ更新日: )[0-9-]*')
+
+
+def write_page_if_changed(path, content):
+    """「データ更新日」の日付しか違わないなら書き換えない（辞書の日付が進むだけで全ページが
+    変わると、sitemap の lastmod が信用されなくなる）。書き換えたら True。"""
+    try:
+        with open(path, encoding="utf-8") as f:
+            old = f.read()
+    except FileNotFoundError:
+        old = None
+    if old is not None and UPDATED_LINE_RE.sub(r"\1", old) == UPDATED_LINE_RE.sub(r"\1", content):
+        return False
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(content)
+    return True
+
+
+def read_lastmods():
+    """今の sitemap.xml の {URL: lastmod}。"""
+    try:
+        with open(SITEMAP_PATH, encoding="utf-8") as f:
+            xml = f.read()
+    except FileNotFoundError:
+        return {}
+    return dict(re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml))
+
+
+def top_lastmod(fname):
+    """直下のページの lastmod。まだコミットしていない変更があれば今日、無ければ最後のコミット日。"""
+    dirty = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", fname],
+                           capture_output=True, cwd=ROOT).returncode != 0
+    lm = git_lastmod(fname)
+    return datetime.date.today().isoformat() if dirty or not lm else lm
 
 
 def is_quo_item(t):
@@ -409,6 +449,11 @@ APP_BANNER_NORMAL = """        <div class="app-banner">
             この情報は、株主優待の残高・期限管理アプリ「株主優待管理（BenefitTracker）」の優待辞書と同じデータです。Google Play で配信中です（日本）。 <a href="../app-benefittracker.html">アプリの紹介を見る &rarr;</a>
         </div>"""
 
+APP_BANNER_QUO = """        <div class="app-banner">
+            <strong>&#128241; 手持ちの優待をアプリで管理</strong>
+            株主優待の残高・期限管理アプリ「株主優待管理（BenefitTracker）」で、手持ちの QUO カードの残高も、ほかの優待とまとめて管理できます（QUO カードはアプリ内で1つの品目として管理します）。Google Play で配信中です（日本）。 <a href="../app-benefittracker.html">アプリの紹介を見る &rarr;</a>
+        </div>"""
+
 APP_BANNER_SITE_ONLY = """        <div class="app-banner">
             <strong>&#128241; この銘柄について</strong>
             この銘柄は BenefitTracker の優待辞書には未収録です（QUO カードはアプリ内で1つの品目として管理します）。 <a href="../app-benefittracker.html">アプリの紹介を見る &rarr;</a>
@@ -441,7 +486,8 @@ def build_page(t, updated_at, is_site_only=False):
         days = days_since(t["auditedAt"])
         if days is not None and days > STALE_DAYS:
             # 確認日は「その日に見た」の記録にすぎない。古くなった銘柄は読む側に先に伝える（2026-09-09）
-            stale_notice = (f'        <div class="stale-notice">⚠ この銘柄の情報は最終確認から {days} 日経っています。'
+            # 経過日数は書かない（毎日ページの中身が変わってしまう。2026-12-28）
+            stale_notice = (f'        <div class="stale-notice">⚠ この銘柄の情報は最終確認から {STALE_DAYS} 日を超えています。'
                             f'優待の条件が変わっている可能性があります。</div>')
 
     breadcrumb_links = (
@@ -532,6 +578,8 @@ def build_quo_page(quo_items, updated_at):
         "",
         table,
         f'        <div class="updated">データ更新日: {esc(updated_at)}</div>',
+        "",
+        APP_BANNER_QUO,
     ])
 
     return PAGE_TEMPLATE.format(
@@ -573,24 +621,24 @@ def write_pages(items, quo_items, updated_at):
     os.makedirs(BENEFITS_DIR, exist_ok=True)
     existing = set(os.path.basename(p) for p in glob.glob(os.path.join(BENEFITS_DIR, "*.html")))
     written = set()
+    changed = set()
 
     for t, is_site_only in items:
         fname = f"{t['ticker']}.html"
-        path = os.path.join(BENEFITS_DIR, fname)
         content = build_page(t, updated_at, is_site_only=is_site_only)
-        with open(path, "w", encoding="utf-8", newline="\n") as f:
-            f.write(with_analytics(content))
+        if write_page_if_changed(os.path.join(BENEFITS_DIR, fname), with_analytics(content)):
+            changed.add(fname)
         written.add(fname)
 
-    quo_path = os.path.join(BENEFITS_DIR, QUO_FILENAME)
-    with open(quo_path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(with_analytics(build_quo_page(quo_items, updated_at)))
+    quo_content = with_analytics(build_quo_page(quo_items, updated_at))
+    if write_page_if_changed(os.path.join(BENEFITS_DIR, QUO_FILENAME), quo_content):
+        changed.add(QUO_FILENAME)
     written.add(QUO_FILENAME)
 
     stale = existing - written
     for fname in stale:
         os.remove(os.path.join(BENEFITS_DIR, fname))
-    return written, stale
+    return written, stale, changed
 
 
 def update_benefits_html(items):
@@ -637,29 +685,32 @@ def update_benefits_html(items):
         f.write(content)
 
 
-def build_sitemap(items, updated_at):
+def build_sitemap(items, changed):
     top_files = sorted(
         f for f in glob.glob(os.path.join(ROOT, "*.html"))
         if not is_excluded(os.path.basename(f))
     )
+
+    previous = read_lastmods()
+    today = datetime.date.today().isoformat()
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 
     for path in top_files:
         fname = os.path.basename(path)
-        lm = git_lastmod(fname)
         lines.append("  <url>")
         lines.append(f"    <loc>{BASE_URL}{fname}</loc>")
-        if lm:
-            lines.append(f"    <lastmod>{lm}</lastmod>")
+        lines.append(f"    <lastmod>{top_lastmod(fname)}</lastmod>")
         lines.append("  </url>")
 
     benefit_files = sorted([t["ticker"] + ".html" for t, _ in items]) + [QUO_FILENAME]
     for fname in benefit_files:
+        url = f"{BASE_URL}benefits/{fname}"
+        lm = today if fname in changed else previous.get(url, today)
         lines.append("  <url>")
-        lines.append(f"    <loc>{BASE_URL}benefits/{fname}</loc>")
-        lines.append(f"    <lastmod>{updated_at}</lastmod>")
+        lines.append(f"    <loc>{url}</loc>")
+        lines.append(f"    <lastmod>{lm}</lastmod>")
         lines.append("  </url>")
 
     lines.append("</urlset>")
@@ -684,14 +735,14 @@ def main():
         key=lambda t: t.get("ticker", ""),
     )
 
-    written, stale = write_pages(items, quo_items, updated_at)
+    written, stale, changed = write_pages(items, quo_items, updated_at)
     update_benefits_html(items)
-    url_count = build_sitemap(items, updated_at)
+    url_count = build_sitemap(items, changed)
 
     print(f"templates: {len(templates)}")
     print(f"siteOnly: {len(site_only)}")
     print(f"quo items: {len(quo_items)}")
-    print(f"pages written: {len(written)}")
+    print(f"pages: {len(written)}  changed: {len(changed)}")
     print(f"stale pages removed: {len(stale)}")
     print(f"sitemap urls: {url_count}")
     n_old, n_old_quo = write_audit_report(templates, site_only)
