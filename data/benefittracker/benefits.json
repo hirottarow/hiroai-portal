@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-29.2",
-  "updatedAt": "2026-12-29",
+  "dataVersion": "2026-12-30.1",
+  "updatedAt": "2026-12-30",
   "categories": [
     "外食",
     "小売",
@@ -18776,6 +18776,183 @@
         }
       ],
       "tiersNote": "3年以上の保有で会計10％割引の会員証も"
+    },
+    {
+      "company": "市進ホールディングス",
+      "companyKana": "いちしんほーるでぃんぐす いちしん",
+      "title": "受講優待券",
+      "balance": 5000,
+      "category": "サービス",
+      "ticker": "4645",
+      "usableStores": "市進学院、市進予備校、個太郎塾、大学受験Oar、茨進中学受験ゼミ、茨進ゼミナール、茨進ハイスクール、いばしん個別指導学院、桐杏学園、NPS成田予備校、龍馬進学研究会、有備館ゼミナール、典和進学ゼミナール、プライムチューターズ、パンセフロンティエル、スタディジム、個別指導eQuo、PROACT、アフタースクールナナカラ、みらいえインターナショナルスクール",
+      "description": "【基本情報】\n学習塾の市進グループ。毎年2月末の300株以上の株主に受講優待券を年1回進呈。\n\n【お得情報】\n入会金と季節講習（春期・夏期・冬期・高3入試直前）の料金などに使える。家族や知り合いも利用できる。\n\n【注意】\n季節講習以外の授業料と教材費は割引の対象外。",
+      "rating": 2,
+      "unitPrice": 0,
+      "balanceUnit": "円",
+      "quantityUnit": "回",
+      "exchange": "東証スタンダード",
+      "usageNotes": "券面の金額以上の料金となるサービスが対象で釣銭は出ない。2026年2月末基準の券は2027年8月末のお申し込み分まで有効。季節講習以外の受講料・教材費等の諸経費は対象外。学習塾はオンラインコースも対象。ウイングキッズ・ラボでも使える。ほかにアフタースクールナナカラの時間外保育料と7月・8月の月会費、みらいえインターナショナルスクールの時間外保育料にも使える。1,000株以上を1年以上保有した株主は希望すれば千葉県の特産品カタログギフト（3,000円相当）も受け取れる（申込書の返送が必要）",
+      "shipMonths": "",
+      "auditedAt": "2026-12-30",
+      "auditScope": "基準日・株数区分・金額・有効期限・対象サービス・対象の教室（公式IRの株主優待ページで確認）・上場市場（2026-02-09 の開示PDF）。発送時期は記載なし",
+      "auditSource": "official",
+      "sourceUrl": "https://ir.ichishin.co.jp/dividend",
+      "tiers": [
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回。特産品（1,000株以上・1年以上・希望者のみ）は金額に含めていない"
+    },
+    {
+      "company": "AFC-HDアムスライフサイエンス",
+      "companyKana": "えーえふしーえいちでぃーあむすらいふさいえんす えーえふしー",
+      "title": "株主優待券（健康食品・食事・旅行）",
+      "balance": 15000,
+      "category": "自社商品",
+      "ticker": "2927",
+      "usableStores": "AFC、なすび、あさふじ厨's、さいか屋（飲食の券は横須賀店と藤沢店の対象店）、AFCツアーズ",
+      "description": "【基本情報】\n健康食品の受託製造のAFC-HD。2月末と8月末の100株以上の株主に、通販の健康食品・化粧品の割引券、グループ飲食店の食事の割引券、AFCツアーズの旅行券を進呈。\n\n【お得情報】\n100株で1回あたり額面15,000円分の年2回。1,000株以上は5,000円の商品引換券が加わる。\n\n【注意】\nAFCの割引券は5,000円以上の注文で1回1枚。食事の割引券は1,000円ごとに1枚。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円",
+      "quantityUnit": "回",
+      "exchange": "東証スタンダード",
+      "usageNotes": "AFCの2,500円割引券は税込5,000円以上の注文で1回1枚（通販と一部のAFC店舗）。商品引換券との併用は不可。割引券と引換券の有効期限は2月末基準分が同じ年の11月30日・8月末基準分が翌年5月31日。食事は100〜999株が500円割引券（税込1,000円ごとに1枚）で1,000株以上は金券の500円券。使える店はなすび・あさふじ厨's・さいか屋横須賀店と藤沢店の対象飲食店。旅行券はAFCツアーズの募集型企画旅行で1ツアーにつき1人1枚。旅行券の見本は2026年2月末基準分が2026年11月30日まで（期限内に申し込めば期限後のツアーにも使える）。食事の券の期限は券面で確認",
+      "shipMonths": "5,11",
+      "auditedAt": "2026-12-30",
+      "auditScope": "基準日・株数区分・券の種類と金額・発送月・利用条件（公式の株主優待ページで確認）・割引券と引換券の有効期限・使える店・旅行券の期限と注意（公式の利用案内PDFの画像で確認）・上場市場（2024-02-14 の開示PDF）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.ams-life.co.jp/ams/shareholder",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 15000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 25000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 30000,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 3000,
+          "minHoldMonths": 0,
+          "amount": 35000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "2月末・8月末の年2回。金額は券の額面の合計（割引券は条件を満たした時の割引額）"
+    },
+    {
+      "company": "ポプラ",
+      "companyKana": "ぽぷら",
+      "title": "株主優待ポイント（楽天ポイントまたはdポイント）",
+      "balance": 1000,
+      "category": "カタログ",
+      "ticker": "7601",
+      "usableStores": "楽天ポイント、dポイント（どちらかを選んで受け取る）",
+      "description": "【基本情報】\nコンビニのポプラ。毎年2月末の300株以上の株主に、楽天ポイントかdポイントのどちらかを年1回進呈。\n\n【お得情報】\n300株で1,000ポイント、1,000株で2,000ポイント、2,000株で3,000ポイント。\n\n【注意】\n100株では対象外。",
+      "rating": 2,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証スタンダード",
+      "usageNotes": "5月初旬に発送される定時株主総会の招集ご通知に、ポイントの受け取り方の書面が同封される。受け取りの期限は開示に記載なし",
+      "shipMonths": "5",
+      "auditedAt": "2026-12-30",
+      "auditScope": "基準日・株数区分・ポイント数・進呈時期・上場市場（会社の 2026-01-09 の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.poplar-cvs.co.jp/ir/pdf/index/2026/news_260109.pdf",
+      "tiers": [
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "2月末基準の年1回（100株は対象外）"
+    },
+    {
+      "company": "シー・ヴイ・エス・ベイエリア",
+      "companyKana": "しーぶいえすべいえりあ べいほてる",
+      "title": "宿泊割引優待券",
+      "balance": 1000,
+      "category": "レジャー",
+      "ticker": "2687",
+      "usableStores": "CVS・BAY HOTEL、BAY HOTEL浦安駅前、BAY HOTEL東京浜松町、秋葉原BAY HOTEL、東京有明BAY HOTEL",
+      "description": "【基本情報】\n東京と千葉でホテルを運営するCVSベイエリア。2月末と8月末の100株以上の株主に宿泊割引優待券を進呈。\n\n【お得情報】\n100株で2月末分は2,000円券1枚、8月末分は1,000円券1枚。2月末は200株以上で3枚、8月末は500株以上で4枚。\n\n【注意】\n秋葉原BAY HOTELは女性専用。",
+      "rating": 2,
+      "unitPrice": 0,
+      "balanceUnit": "円",
+      "quantityUnit": "枚",
+      "exchange": "東証スタンダード",
+      "usageNotes": "券の額面は2月末基準分が2,000円・8月末基準分が1,000円。利用期間は2月末基準分が6月1日〜翌2月末・8月末基準分が11月中旬〜翌5月末。1名につき1泊1枚（連泊は泊数分）。自社ホテルサイトか電話の予約だけで使え、宿泊検索サイト経由の予約には使えない。200株以上を2年以上継続保有すると2月末分が4枚（8,000円）。秋葉原BAY HOTELは女性専用",
+      "shipMonths": "5,11",
+      "auditedAt": "2026-12-30",
+      "auditScope": "基準日・株数区分・枚数と額面・継続保有・利用期間・発送時期・対象施設・利用条件（公式の株主優待制度ページで確認）・上場市場（公式の株式情報ページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "http://www.cvs-bayarea.co.jp/ir/meeting.html",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2,
+          "note": "2月末分は2,000円券1枚・8月末分は1,000円券1枚"
+        },
+        {
+          "minShares": 200,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 2,
+          "note": "2月末分は3枚6,000円（2年以上継続は4枚8,000円）・8月末分は1枚1,000円"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 4000,
+          "timesPerYear": 2,
+          "note": "2月末分は3枚6,000円（2年以上継続は4枚8,000円）・8月末分は4枚4,000円"
+        }
+      ],
+      "tiersNote": "2月末・8月末の年2回。2回で額が違うので少ない方の金額を入れている"
     }
   ],
   "siteOnly": [

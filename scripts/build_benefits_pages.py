@@ -44,7 +44,9 @@ EXCLUDE_FROM_TOP_SITEMAP = {"tool-japan-map-display.html"}
 EXCLUDE_PATTERNS = (re.compile(r"^google[0-9a-f]+\.html$"),)
 
 # 「クオ」だけだと店名（サルヴァトーレ クオモ・クオリタ）まで拾うので、券の名前の形で見る（2026-12-29）
-QUO_KEYWORDS = ("QUO", "クオカード", "クオ・カード")
+QUO_KEYWORDS = ("クオカード", "クオ・カード")
+# 英字は単語の形で見る。部分一致だと「個別指導eQuo」まで拾う（2026-12-30）
+QUO_ASCII = re.compile(r"(?<![A-Z])QUO(?:CARD)?(?![A-Z])")
 
 
 STALE_DAYS = 180          # 確認日からこれを超えた銘柄は「古い可能性」を出し、AUDIT.md に載せる
@@ -204,8 +206,7 @@ def top_lastmod(fname):
 
 def is_quo_item(t):
     hay = (t.get("title") or "") + (t.get("usableStores") or "")
-    hay_upper = hay.upper()
-    return any(k in hay_upper if k.isascii() else k in hay for k in QUO_KEYWORDS)
+    return bool(QUO_ASCII.search(hay.upper())) or any(k in hay for k in QUO_KEYWORDS)
 
 
 PAGE_TEMPLATE = """<!DOCTYPE html>
