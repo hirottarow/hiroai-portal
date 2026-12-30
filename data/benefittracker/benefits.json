@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-30.2",
-  "updatedAt": "2026-12-30",
+  "dataVersion": "2026-12-31.1",
+  "updatedAt": "2026-12-31",
   "categories": [
     "外食",
     "小売",
@@ -18954,6 +18954,199 @@
         }
       ],
       "tiersNote": "2月末・8月末の年2回。2回で額が違うので少ない方の金額を入れている"
+    },
+    {
+      "company": "エスエルディー",
+      "companyKana": "えすえるでぃー",
+      "title": "優待お食事券",
+      "balance": 2000,
+      "category": "外食",
+      "ticker": "3223",
+      "usableStores": "kawara CAFE&DINING、kawara CAFE&KITCHEN、GabuLicious、ballo ballo、KATAMARI、CheeseTable、Collabo_Index、HangOut HangOver、キコリ食堂、#802 CAFE&DINER、#702 CAFE&DINER、#602 CAFE&DINER（直営店のみ）",
+      "description": "【基本情報】\n飲食店の運営などをするエスエルディーの食事券。2月末日の株主に年1回届く。\n\n【内容】\n1枚1,000円の食事券。100株で2枚、300株で10枚、500株で20枚。\n\n【お得情報】\n継続保有の条件はなく、100株から対象。",
+      "rating": 3,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "直営の飲食店で使える（ライブハウス・運営受託店舗・臨時店舗・期間限定催事・DDグループ各社が運営する店は対象外）。お釣りは出ず、換金もできない。有効期限は6月1日から翌年5月31日まで。発送は5月下旬",
+      "auditedAt": "2026-12-31",
+      "auditScope": "基準日・株数区分と枚数・有効期限・発送時期（公式IRページで確認）・使える店（2026年12月1日現在のご利用可能店舗一覧で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.sldinc-ir.com/stockholder.html",
+      "shipMonths": "5",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 300,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "基準日は2月末日の年1回"
+    },
+    {
+      "company": "IDOM",
+      "companyKana": "いどむ がりばー",
+      "title": "デジタルギフト",
+      "balance": 2500,
+      "category": "カタログ",
+      "ticker": "7599",
+      "usableStores": "PayPayマネーライト、Amazonギフトカード、QUOカードPay、dポイント、au PAYギフトカード（交換先の例。変更の可能性あり）",
+      "description": "【基本情報】\n中古車の「ガリバー」を運営するIDOMのデジタルギフト。2月末日と8月末日の年2回。\n\n【内容】\n100〜499株は1回2,500円分、500〜999株は13,500円分、1,000株以上は30,000円分。1年以上の継続保有が条件。\n\n【注意】\nこの制度は2027年8月末日の基準日が最後（2027年11月の贈呈まで）。新しい優待の内容は2027年4月に発表される予定。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "回",
+      "exchange": "東証",
+      "usageNotes": "1年以上の継続保有（2月末・8月末の名簿に同一株主番号で3回以上連続）が条件。郵送の案内からWEBで交換先を選ぶ。選ぶ期限は発送の翌月末の予定で、過ぎると受け取れない。現行の制度は2027年8月末日の基準日で終了（2027年11月の贈呈が最後）",
+      "auditedAt": "2026-12-31",
+      "auditScope": "基準日・株数区分と金額・継続保有条件・終了の時期（公式IRページと2026-10-14の開示で確認）・発送時期・選択期限・交換先（2026-01-23の開示で確認）・上場市場",
+      "auditSource": "official",
+      "sourceUrl": "https://idom-inc.com/ir/returns/",
+      "validUntil": "2027-12",
+      "shipMonths": "5,11",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 2500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 13500,
+          "timesPerYear": 2
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 30000,
+          "timesPerYear": 2
+        }
+      ],
+      "tiersNote": "継続保有1年以上が条件。2027年8月末日の基準日で終了"
+    },
+    {
+      "company": "東海カーボン",
+      "companyKana": "とうかいかーぼん",
+      "title": "オリジナルカタログギフト",
+      "balance": 2000,
+      "category": "カタログ",
+      "ticker": "5301",
+      "usableStores": "オリジナルカタログから選択",
+      "description": "【基本情報】\n炭素製品メーカーの東海カーボンのカタログギフト。12月末日の株主に年1回。\n\n【内容】\n100〜499株は1年以上で2,000円相当・3年以上で3,000円相当。500〜999株は3,000円・5,000円相当。1,000株以上は1年未満でも3,000円、1年以上5,000円、3年以上8,000円相当。\n\n【お得情報】\n長く持つほど中身の額が上がる。",
+      "rating": 3,
+      "unitPrice": 2000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証",
+      "usageNotes": "1,000株未満は1年以上の継続保有が必要。継続保有は6月末・12月末の名簿に同一株主番号で載り続けた期間。貸株や証券会社の変更で株主番号が変わると途切れることがある。カタログは3月下旬に発送（配当の案内とは別送）",
+      "auditedAt": "2026-12-31",
+      "auditScope": "基準日・株数区分と金額・継続保有条件・発送時期・上場市場（公式IRページと2026-11-05の開示で確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.tokaicarbon.co.jp/ir/information.html",
+      "shipMonths": "3",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 12,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 36,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 12,
+          "amount": 5000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 8000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "1,000株未満は継続保有1年以上が条件"
+    },
+    {
+      "company": "シークス",
+      "companyKana": "しーくす",
+      "title": "ギフトカード",
+      "balance": 1000,
+      "category": "その他",
+      "ticker": "7613",
+      "usableStores": "対象店舗は記載なし（公式未確認のカード会社発行ギフトカード）",
+      "description": "【基本情報】\n電子機器の受託製造などをするシークスのギフトカード。12月末日の株主に年1回。\n\n【内容】\n100〜499株は1,000円分、500〜999株は2,000円分、1,000株以上は3,000円分。\n\n【お得情報】\n1年以上持ち続けると、海外工場の視察を含む旅行の抽選（10名）にも参加できる。",
+      "rating": 3,
+      "unitPrice": 0,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "カード会社発行のギフトカード。3月の定時株主総会の後に届く。1年以上の継続保有の人向けの抽選（海外工場の視察旅行。自宅から関西空港までの往復の旅費は自己負担）は別枠",
+      "auditedAt": "2026-12-31",
+      "auditScope": "基準日・株数区分と金額・発送時期・長期保有の抽選・上場市場（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.siix.co.jp/ir/stock/hospitality/",
+      "shipMonths": "3",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "基準日は12月末日の年1回。長期保有の抽選優待は段に含めない"
     }
   ],
   "siteOnly": [
