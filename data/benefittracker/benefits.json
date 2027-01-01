@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2027-01-01.2",
-  "updatedAt": "2027-01-01",
+  "dataVersion": "2027-01-02.1",
+  "updatedAt": "2027-01-02",
   "categories": [
     "外食",
     "小売",
@@ -19141,6 +19141,229 @@
         }
       ],
       "tiersNote": "通常の優待は200株以上（分割後の株数）。100株は2027年1月15日基準の記念優待だけ"
+    },
+    {
+      "company": "robot home",
+      "companyKana": "ろぼっとほーむ",
+      "title": "株主優待券（新築アパート割引・仲介手数料割引）",
+      "balance": 1,
+      "category": "サービス",
+      "ticker": "1435",
+      "usableStores": "robot homeグループの新築アパート購入と不動産売買の仲介",
+      "description": "【基本情報】\nアパートの開発・販売などのrobot home（東証スタンダード）。2026年12月末の株主名簿で10,000株以上（100単元以上）が対象の株主優待券。\n\n【お得情報】\n1枚で、グループが売主の新築アパートの購入代金1%割引か、不動産売買の仲介手数料10%割引のどちらかに使える。\n\n【注意】\n100株では貰えない。開示にある基準日は2026年12月末（翌年以降の扱いは記載なし）。",
+      "rating": 2,
+      "unitPrice": 1,
+      "balanceUnit": "枚",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "利用できる期間は2027年4月1日〜2028年3月31日に締結した売買契約。1取引につき1枚。新築アパートの割引はグループが売主の物件（建築条件付土地と建築請負の組み合わせを含む）。仲介は国内の物件だけ。他の割引との併用は原則できない。宅地建物取引業者は使えない。株主本人と家族に限る。2027年3月発送の株主総会の書類に同封の予定",
+      "auditedAt": "2027-01-02",
+      "auditScope": "対象株数・枚数の区分・内容・利用期間・条件・発送時期・上場市場（2026-12-18の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://contents.xj-storage.jp/xcontents/AS02693/731c260a/c29b/42d6/9daa/0614233d60c2/140120261217598625.pdf",
+      "shipMonths": "3",
+      "tiers": [
+        {
+          "minShares": 10000,
+          "minHoldMonths": 0,
+          "amount": 1,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 20000,
+          "minHoldMonths": 0,
+          "amount": 2,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 30000,
+          "minHoldMonths": 0,
+          "amount": 3,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 40000,
+          "minHoldMonths": 0,
+          "amount": 4,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 50000,
+          "minHoldMonths": 0,
+          "amount": 5,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "10,000株以上が対象"
+    },
+    {
+      "company": "大和ハウス工業",
+      "companyKana": "だいわはうすこうぎょう",
+      "title": "株主優待共通商品券",
+      "balance": 2000,
+      "category": "その他",
+      "ticker": "1925",
+      "usableStores": "ダイワロイネットホテルズ、ラ・ジェント・ホテル、ダイワロイヤルゴルフ、スポーツクラブNAS、ロイヤルホームセンター、一味真、ホテル日航大分 オアシスタワー",
+      "description": "【基本情報】\n住宅の大和ハウス工業（東証プライム）。毎年3月末を基準日に、100株以上でグループの施設などで使える共通商品券（1,000円券）。\n\n【お得情報】\n3年以上の継続保有（3月末・9月末の株主名簿に同じ株主番号で7回以上連続）で枚数が2倍。\n\n【注意】\n有効期限は発行より1年間。1,000円未満の利用でもおつりは出ない。",
+      "rating": 4,
+      "unitPrice": 1000,
+      "balanceUnit": "円分",
+      "quantityUnit": "枚",
+      "exchange": "東証",
+      "usageNotes": "有効期限は発行より1年間。1,000円単位で使い、おつりは出ない。ほかの利用券との併用可。再発行なし。ほかに一部の商業施設、リフォーム工事、株主優待専用グルメギフト、社会貢献寄付にも使える（施設ごとの条件あり。ラ・ジェント・ステイ札幌大通と函館駅前は対象外）。2026年10月1日の株式分割（1株を2株）後、2027年3月末基準から区分が変わる",
+      "auditedAt": "2027-01-02",
+      "auditScope": "株数区分（分割後）・枚数・長期保有の条件・有効期限・発送時期・利用先・上場市場（公式IRの優待ページと2026-02-13・05-13の開示PDFで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.daiwahouse.co.jp/ir/yutai/",
+      "shipMonths": "6",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 2000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 0,
+          "amount": 6000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 10000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 0,
+          "amount": 20000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 6000,
+          "minHoldMonths": 0,
+          "amount": 40000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 0,
+          "amount": 60000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 100,
+          "minHoldMonths": 36,
+          "amount": 4000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 600,
+          "minHoldMonths": 36,
+          "amount": 12000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 36,
+          "amount": 20000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 2000,
+          "minHoldMonths": 36,
+          "amount": 40000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 6000,
+          "minHoldMonths": 36,
+          "amount": 80000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 10000,
+          "minHoldMonths": 36,
+          "amount": 120000,
+          "timesPerYear": 1
+        }
+      ]
+    },
+    {
+      "company": "ニッスイ",
+      "companyKana": "にっすい",
+      "title": "自社商品セット",
+      "balance": 3000,
+      "category": "自社商品",
+      "ticker": "1332",
+      "usableStores": "配送",
+      "description": "【基本情報】\n水産・食品のニッスイ。毎年3月末を基準日に、500株以上で自社商品が届く。\n\n【お得情報】\n500株以上1,000株未満は3,000円相当、1,000株以上は5,000円相当。\n\n【注意】\n100株では貰えない（500株以上）。",
+      "rating": 3,
+      "unitPrice": 3000,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証",
+      "usageNotes": "発送は7月中の予定。届け先と日時の指定はできない",
+      "auditedAt": "2027-01-02",
+      "auditScope": "対象株数・金額・基準日・発送時期（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.nissui.co.jp/ir/share_information/shareholders_benefit.html",
+      "shipMonths": "7",
+      "tiers": [
+        {
+          "minShares": 500,
+          "minHoldMonths": 0,
+          "amount": 3000,
+          "timesPerYear": 1
+        },
+        {
+          "minShares": 1000,
+          "minHoldMonths": 0,
+          "amount": 5000,
+          "timesPerYear": 1
+        }
+      ],
+      "tiersNote": "500株以上が対象"
+    },
+    {
+      "company": "ホクト",
+      "companyKana": "ほくと",
+      "title": "健康セット等（選択制）＋Visaギフトカード",
+      "balance": 1400,
+      "category": "自社商品",
+      "ticker": "1379",
+      "usableStores": "配送（Visaギフトカードは Visa加盟店）",
+      "description": "【基本情報】\nきのこのホクト。毎年3月末の株主名簿で100株以上の人は、健康セット（約4,000円相当）・レトルトセット（約1,800円相当）・きのこ・レトルトセット（約1,400円相当）から1点を選べる。\n\n【お得情報】\n500株以上を1年以上継続して持つと、Visaギフトカード3,000円分が追加される。\n\n【注意】\n品物は自分で選ぶ。1年以上の判定は、3月末・9月末・翌3月末の3時点の株主名簿。",
+      "rating": 3,
+      "unitPrice": 1400,
+      "balanceUnit": "円相当",
+      "quantityUnit": "セット",
+      "exchange": "東証",
+      "usageNotes": "品物は10月下旬〜11月上旬、Visaギフトカードは6月末の発送予定。Visaギフトカードの有効期限は発行から2年間",
+      "auditedAt": "2027-01-02",
+      "auditScope": "対象株数・3品と相当額・継続保有の条件・基準日・発送時期・Visaギフトカードの有効期限（公式IRページで確認）",
+      "auditSource": "official",
+      "sourceUrl": "https://www.hokto-kinoko.co.jp/corporate/ir/yutai/",
+      "shipMonths": "6,10,11",
+      "tiers": [
+        {
+          "minShares": 100,
+          "minHoldMonths": 0,
+          "amount": 1400,
+          "timesPerYear": 1,
+          "note": "3品から1点（4,000円相当・1,800円相当・1,400円相当）"
+        },
+        {
+          "minShares": 500,
+          "minHoldMonths": 12,
+          "amount": 3000,
+          "timesPerYear": 1,
+          "additive": true,
+          "note": "Visaギフトカード"
+        }
+      ]
     }
   ],
   "siteOnly": [
