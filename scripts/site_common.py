@@ -17,15 +17,15 @@ ZENN_URL = "https://zenn.dev/hiroxasobiba"
 
 # (表示名, アイコンの名前＝site_icons.PATHS の鍵, リンク, 印を付けるキー)
 NAV = [
-    ("アプリ", "smartphone", "index.html#apps", "apps"),
+    ("アプリ", "smartphone", "./#apps", "apps"),
     ("株主優待", "redeem", "benefits.html", "benefits"),
     ("ツール", "home_repair_service", "tools.html", "tools"),
-    ("記事", "article", "index.html#articles", "articles"),
+    ("記事", "article", "./#articles", "articles"),
 ]
 
 FOOTER = [
-    ("ホーム", "index.html"),
-    ("アプリ", "index.html#apps"),
+    ("ホーム", "./"),
+    ("アプリ", "./#apps"),
     ("株主優待データベース", "benefits.html"),
     ("便利ツール", "tools.html"),
     ("AIキー取得ガイド", "ai-keys.html"),
@@ -64,15 +64,20 @@ def css_link(prefix=""):
     return f'{CSS_MARK}<link rel="stylesheet" href="{prefix}assets/site.css">'
 
 
+def join(prefix, href):
+    """トップは「./」（index.html を付けない）。下の階層からは「../」だけにする。"""
+    return prefix + href[2:] if prefix and href.startswith("./") else prefix + href
+
+
 def header_html(prefix="", current=None):
     links = []
     for label, ico, href, key in NAV:
         cur = ' aria-current="page"' if key == current else ""
-        links.append(f'<a href="{prefix}{href}"{cur}>{icon(ico, "sh-ico")}{label}</a>')
+        links.append(f'<a href="{join(prefix, href)}"{cur}>{icon(ico, "sh-ico")}{label}</a>')
     return (
         f'{HEADER_BEGIN}\n'
         f'<div class="sh" role="banner"><div class="sh-in">'
-        f'<a class="sh-brand" href="{prefix}index.html"><img src="{prefix}logo.jpg" alt="" width="32" height="32">'
+        f'<a class="sh-brand" href="{join(prefix, './')}"><img src="{prefix}logo.jpg" alt="" width="32" height="32">'
         f'<span>{SITE_NAME}</span></a>'
         f'<div class="sh-nav" role="navigation" aria-label="サイト内">{"".join(links)}</div>'
         f'</div></div>\n{HEADER_END}'
@@ -83,7 +88,7 @@ def footer_html(prefix=""):
     def link(label, href):
         if href.startswith("https://"):  # 外のサイト（Play のボタンと同じく新しいタブ）
             return f'<a href="{href}" target="_blank" rel="noopener">{label}</a>'
-        return f'<a href="{href if href.startswith("mailto:") else prefix + href}">{label}</a>'
+        return f'<a href="{href if href.startswith("mailto:") else join(prefix, href)}">{label}</a>'
 
     links = "".join(link(label, href) for label, href in FOOTER)
     return (

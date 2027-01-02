@@ -179,7 +179,9 @@ FRAME_RE = re.compile("|".join(
 
 def page_body(page):
     """「データ更新日」の日付と共通の帯を除いた、ページの中身だけ（比べる用）。"""
-    return FRAME_RE.sub("", UPDATED_LINE_RE.sub(r"\1", page))
+    page = FRAME_RE.sub("", UPDATED_LINE_RE.sub(r"\1", page))
+    # トップの住所の書き方（/index.html → /。2027-01-02）の違いは、中身の変更に数えない
+    return page.replace(BASE_URL + 'index.html"', BASE_URL + '"').replace('"../index.html"', '"../"')
 
 
 def write_page_if_changed(path, content):
@@ -490,7 +492,7 @@ def build_page(t, updated_at, is_site_only=False):
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "ホーム", "item": f"{BASE_URL}index.html"},
+            {"@type": "ListItem", "position": 1, "name": "ホーム", "item": BASE_URL},
             {"@type": "ListItem", "position": 2, "name": "株主優待", "item": f"{BASE_URL}benefits.html"},
             {"@type": "ListItem", "position": 3, "name": company, "item": canonical},
         ],
@@ -510,7 +512,7 @@ def build_page(t, updated_at, is_site_only=False):
                             f'優待の条件が変わっている可能性があります。</div>')
 
     breadcrumb_links = (
-        f'<a href="../index.html">トップ</a> &rsaquo; <a href="../benefits.html">株主優待</a> '
+        f'<a href="../">トップ</a> &rsaquo; <a href="../benefits.html">株主優待</a> '
         f'&rsaquo; {esc(company)}'
     )
 
@@ -553,14 +555,14 @@ def build_quo_page(quo_items, updated_at):
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "ホーム", "item": f"{BASE_URL}index.html"},
+            {"@type": "ListItem", "position": 1, "name": "ホーム", "item": BASE_URL},
             {"@type": "ListItem", "position": 2, "name": "株主優待", "item": f"{BASE_URL}benefits.html"},
             {"@type": "ListItem", "position": 3, "name": "QUOカード優待", "item": canonical},
         ],
     }
 
     breadcrumb_links = (
-        '<a href="../index.html">トップ</a> &rsaquo; <a href="../benefits.html">株主優待</a> '
+        '<a href="../">トップ</a> &rsaquo; <a href="../benefits.html">株主優待</a> '
         '&rsaquo; QUOカード優待'
     )
 
@@ -719,7 +721,8 @@ def build_sitemap(items, changed):
     for path in top_files:
         fname = os.path.basename(path)
         lines.append("  <url>")
-        lines.append(f"    <loc>{BASE_URL}{fname}</loc>")
+        # トップの正式な住所は「/」（index.html を付けない）
+        lines.append(f"    <loc>{BASE_URL}{'' if fname == 'index.html' else fname}</loc>")
         lines.append(f"    <lastmod>{top_lastmod(fname)}</lastmod>")
         lines.append("  </url>")
 

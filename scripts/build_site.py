@@ -369,9 +369,9 @@ def build_index():
     desc = (f"{SITE_NAME}の Android アプリ（" + "・".join(a["name"] for a in APPS[:6]) +
             f"ほか）と、株主優待{n_benefit}銘柄のデータベース、ブラウザで使える便利ツールをまとめています。")
     jsonld = [
-        {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": BASE_URL + "index.html",
+        {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": BASE_URL,
          "inLanguage": "ja"},
-        {"@context": "https://schema.org", "@type": "Organization", "name": SITE_NAME, "url": BASE_URL + "index.html",
+        {"@context": "https://schema.org", "@type": "Organization", "name": SITE_NAME, "url": BASE_URL,
          "logo": BASE_URL + "logo.png", "email": CONTACT},
     ]
 
@@ -432,7 +432,7 @@ def build_index():
 </html>
 """
     page = head(f"{SITE_NAME} | Android アプリ・株主優待データベース・便利ツール", desc,
-                BASE_URL + "index.html", BASE_URL + "logo.png", card="summary", jsonld=jsonld) + body
+                BASE_URL, BASE_URL + "logo.png", card="summary", jsonld=jsonld) + body
     write("index.html", page)
 
 
@@ -448,14 +448,14 @@ def build_app(a):
         "operatingSystem": "ANDROID", "applicationCategory": a["category"],
         "url": url, "image": BASE_URL + f"img/apps/{slug}/icon.png",
         "screenshot": [BASE_URL + s for s in shots],
-        "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL + "index.html"},
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
     }
     if a["status"] == "ok":
         jsonld["installUrl"] = PLAY + a["pkg"]
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "ホーム", "item": BASE_URL + "index.html"},
-        {"@type": "ListItem", "position": 2, "name": "アプリ", "item": BASE_URL + "index.html#apps"},
+        {"@type": "ListItem", "position": 1, "name": "ホーム", "item": BASE_URL},
+        {"@type": "ListItem", "position": 2, "name": "アプリ", "item": BASE_URL + "#apps"},
         {"@type": "ListItem", "position": 3, "name": a["name"], "item": url},
     ]}
 
@@ -488,7 +488,7 @@ def build_app(a):
 <body class="site">
 {header_html(current="apps")}
 <main class="wrap">
-<nav class="crumb" aria-label="パンくず"><a href="index.html">ホーム</a> › <a href="index.html#apps">アプリ</a> › {e(a["name"])}</nav>
+<nav class="crumb" aria-label="パンくず"><a href="./">ホーム</a> › <a href="./#apps">アプリ</a> › {e(a["name"])}</nav>
 
 <section class="ap-hero">
 {app_icon}
@@ -527,7 +527,7 @@ def build_app(a):
 </div>
 
 <section class="sec">
-<div class="sec-h"><h2>ほかのアプリ</h2><a href="index.html#apps">一覧 →</a></div>
+<div class="sec-h"><h2>ほかのアプリ</h2><a href="./#apps">一覧 →</a></div>
 <div class="more">{others}</div>
 </section>
 </main>
