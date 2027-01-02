@@ -157,6 +157,7 @@ body.site {
 .site .post-m { font-size: 12px; color: var(--ink-3); }
 .site .post-t { font-size: 16px; font-weight: 800; line-height: 1.5; margin-top: 4px; }
 .site .post-d { font-size: 13px; color: var(--ink-2); margin-top: 8px; }
+.site .posts + .btns { margin-top: 16px; }
 
 /* ボタン */
 .site .btns { display: flex; flex-wrap: wrap; gap: 8px; }

@@ -13,6 +13,7 @@ from site_icons import icon
 BASE_URL = "https://hiroaiplayground.com/"
 SITE_NAME = "ひろのAI遊び場"
 CONTACT = "hiro.ai.playground@gmail.com"
+ZENN_URL = "https://zenn.dev/hiroxasobiba"
 
 # (表示名, アイコンの名前＝site_icons.PATHS の鍵, リンク, 印を付けるキー)
 NAV = [
@@ -28,6 +29,7 @@ FOOTER = [
     ("株主優待データベース", "benefits.html"),
     ("便利ツール", "tools.html"),
     ("AIキー取得ガイド", "ai-keys.html"),
+    ("Zenn", ZENN_URL),
     ("利用規約", "terms.html"),
     ("プライバシーポリシー", "privacy.html"),
     ("ライセンス", "licenses.html"),
@@ -78,9 +80,12 @@ def header_html(prefix="", current=None):
 
 
 def footer_html(prefix=""):
-    links = "".join(
-        f'<a href="{href if href.startswith("mailto:") else prefix + href}">{label}</a>' for label, href in FOOTER
-    )
+    def link(label, href):
+        if href.startswith("https://"):  # 外のサイト（Play のボタンと同じく新しいタブ）
+            return f'<a href="{href}" target="_blank" rel="noopener">{label}</a>'
+        return f'<a href="{href if href.startswith("mailto:") else prefix + href}">{label}</a>'
+
+    links = "".join(link(label, href) for label, href in FOOTER)
     return (
         f'{FOOTER_BEGIN}\n'
         f'<div class="sf" role="contentinfo"><div class="sf-links">{links}</div>'

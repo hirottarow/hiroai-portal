@@ -21,7 +21,7 @@ import json
 import os
 import re
 
-from site_common import BASE_URL, SITE_NAME, CONTACT, css_link, header_html, footer_html, \
+from site_common import BASE_URL, SITE_NAME, CONTACT, ZENN_URL, css_link, header_html, footer_html, \
     HEADER_BEGIN, HEADER_END, FOOTER_BEGIN, FOOTER_END, CSS_MARK, with_analytics
 from site_icons import icon
 
@@ -272,6 +272,15 @@ POSTS = [
      "「配信アプリの音だけ下げたい」から始めた調査。出力全体の増幅が効くアプリと効かないアプリの違いを追いました。"),
 ]
 
+# Zenn の公開中の記事を新しい順に3本（題・日付・リンクだけ。中身は写さない）。Zenn に新しい記事を出したら上に足して古い1本を外す。
+# 確かめる所: https://zenn.dev/api/articles?username=hiroxasobiba&order=latest
+ZENN_POSTS = [
+    ("car-android-box-stuck-on-boot-logo-gps", "2026-12-21",
+     "車載の Android 端末が起動ロゴで止まった。原因は GPS の設定2つが両方 0 になったことだった"),
+    ("ai-agent-pc-ssd-write-24h", "2026-12-15", "AI エージェントを一日中動かす PC で、SSD への書き込みを24時間測った"),
+    ("ai-device-testing-what-human-checks", "2026-12-04", "AI に実機テストまで任せた5日間で、人が確かめていた所を数えた"),
+]
+
 # 差し込まないページ（OBS 表示専用・Search Console の確認用）と、ここで作るページ
 SKIP_INJECT = {"tool-japan-map-display.html", "index.html", "licenses.html"}
 CURRENT = {"benefits.html": "benefits", "tools.html": "tools"}
@@ -370,6 +379,10 @@ def build_index():
         f'<a class="post" href="{href}"><div class="post-m">{d} ・ {e(tag)}</div>'
         f'<div class="post-t">{e(t)}</div><div class="post-d">{e(s)}</div></a>'
         for href, d, tag, t, s in POSTS)
+    zenn = "".join(
+        f'<a class="post" href="{ZENN_URL}/articles/{slug}" target="_blank" rel="noopener">'
+        f'<div class="post-m">{d} ・ Zenn</div><div class="post-t">{e(t)}</div></a>'
+        for slug, d, t in ZENN_POSTS)
     body = f"""
 <body class="site">
 {header_html(current=None)}
@@ -407,6 +420,10 @@ def build_index():
 <section class="sec" id="articles">
 <div class="sec-h"><h2>記事</h2></div>
 <p class="sec-sub">作る前に調べたこと、実機で確かめたことの記録です。</p>
+<div class="app-group">Zenn の新しい記事</div>
+<div class="posts">{zenn}</div>
+<div class="btns"><a class="btn" href="{ZENN_URL}" target="_blank" rel="noopener">Zenn で全部読む →</a></div>
+<div class="app-group">このサイトの記事</div>
 <div class="posts">{posts}</div>
 </section>
 </main>

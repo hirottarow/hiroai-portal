@@ -9,6 +9,7 @@ push 前に必ず実行すること:
 標準ライブラリのみ使用。何度流しても同じ入力からは同じ出力になる(冪等)。
 
 銘柄ページと QUO 一覧は、「データ更新日」の日付しか違わない時は書き換えない（2026-12-28）。
+共通の帯だけが違う時は、データ更新日と sitemap の日付を前のまま残す（2027-01-02）。
 sitemap の lastmod は中身が変わったページだけ今日の日付になり、ほかは前の sitemap の日付が残る。
 """
 import datetime
@@ -21,7 +22,8 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from site_common import css_link, header_html, footer_html, with_analytics  # noqa: E402  共通ヘッダー・フッター（正本）
+from site_common import css_link, header_html, footer_html, with_analytics, \
+    HEADER_BEGIN, HEADER_END, FOOTER_BEGIN, FOOTER_END  # noqa: E402  共通ヘッダー・フッター（正本）
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(ROOT, "data", "benefittracker", "benefits.json")
@@ -171,9 +173,19 @@ def git_lastmod(relpath):
 UPDATED_LINE_RE = re.compile(r'(<div class="updated">データ更新日: )[0-9-]*')
 
 
+FRAME_RE = re.compile("|".join(
+    re.escape(a) + ".*?" + re.escape(b) for a, b in [(HEADER_BEGIN, HEADER_END), (FOOTER_BEGIN, FOOTER_END)]), re.S)
+
+
+def page_body(page):
+    """「データ更新日」の日付と共通の帯を除いた、ページの中身だけ（比べる用）。"""
+    return FRAME_RE.sub("", UPDATED_LINE_RE.sub(r"\1", page))
+
+
 def write_page_if_changed(path, content):
     """「データ更新日」の日付しか違わないなら書き換えない（辞書の日付が進むだけで全ページが
-    変わると、sitemap の lastmod が信用されなくなる）。書き換えたら True。"""
+    変わると、sitemap の lastmod が信用されなくなる）。共通の帯（ヘッダー・フッター）だけが違う時は、
+    前の「データ更新日」を残して書き、変わったページには数えない。中身を書き換えたら True。"""
     try:
         with open(path, encoding="utf-8") as f:
             old = f.read()
@@ -181,9 +193,14 @@ def write_page_if_changed(path, content):
         old = None
     if old is not None and UPDATED_LINE_RE.sub(r"\1", old) == UPDATED_LINE_RE.sub(r"\1", content):
         return False
+    frame_only = old is not None and page_body(old) == page_body(content)
+    if frame_only:
+        old_date = UPDATED_LINE_RE.search(old)
+        if old_date:
+            content = UPDATED_LINE_RE.sub(lambda m: old_date.group(0), content, count=1)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
-    return True
+    return not frame_only
 
 
 def read_lastmods():
