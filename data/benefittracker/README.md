@@ -5,7 +5,7 @@
 
 1. **ポータルの一覧ページ** `../../benefits.html` … このJSONをfetchして描画
 2. **BenefitTracker アプリ**（優待辞書画面）… 起動時に
-   `https://hirottarow.github.io/hiroai-portal/data/benefittracker/benefits.json`
+   `https://hiroaiplayground.com/data/benefittracker/benefits.json`
    を取得してキャッシュ（オフライン時はキャッシュ→同梱スナップショットの順でフォールバック）
 
 ## 更新手順

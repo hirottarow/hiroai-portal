@@ -10,7 +10,7 @@ import re
 
 from site_icons import icon
 
-BASE_URL = "https://hirottarow.github.io/hiroai-portal/"
+BASE_URL = "https://hiroaiplayground.com/"
 SITE_NAME = "ひろのAI遊び場"
 CONTACT = "hiro.ai.playground@gmail.com"
 
